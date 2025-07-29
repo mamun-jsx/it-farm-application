@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const axiosInstance = axios.create({
-  baseURL: "https://zakerit.vercel.app",
+  baseURL: "http://localhost:3000",
 
   headers: {
     "Content-Type": "application/json",

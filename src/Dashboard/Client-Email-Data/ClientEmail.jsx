@@ -16,7 +16,7 @@ import {
   TableRow,
 } from "../../components/ui/table";
 import { toast } from "sonner";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   Dialog,
   DialogContent,
@@ -29,16 +29,23 @@ import {
 import { Button } from "../../components/ui/button";
 import { Label } from "../../components/ui/label";
 import { Input } from "../../components/ui/input";
-import LoadingScreen from "../../components/Loading-Animation/LoadingScreen";
+
 import axiosInstance from "../../AxiosApi/axiosInstance";
 
 const ClientEmail = () => {
-  const [emails, setEmails] = useState(null);
-
-  if (emails === null) {
-    // show loading screen if email list is null.
-    return <LoadingScreen />;
-  }
+  const [emails, setEmails] = useState([]);
+  //! load all email from backend
+  useEffect(() => {
+    const fetchEmails = async () => {
+      try {
+        const res = await axiosInstance.get("/api/read-email");
+        setEmails(res.data);
+      } catch (error) {
+        console.error("Failed to fetch emails:", error);
+      }
+    };
+    fetchEmails();
+  }, []);
 
   const formatDate = (dateString) => {
     const date = new Date(dateString);
@@ -55,26 +62,6 @@ const ClientEmail = () => {
   const [isDialogOpen, setIsDialogOpen] = useState(false);
 
   const handleAddEmail = async () => {
-    // if (
-    //   newEmail &&
-    //   newEmail.includes("@") &&
-    //   !emails.some((e) => e.email === newEmail)
-    // ) {
-    //   const newEmailObj = {
-    //     id: Math.max(...emails.map((e) => e.id)) + 1,
-    //     created_at: new Date().toISOString(),
-    //     email: newEmail,
-    //   };
-    //   setEmails([...emails, newEmailObj]);
-    //   setNewEmail("");
-    //   setIsDialogOpen(false);
-    //   toast.success("Email added successfully!");
-    // } else if (emails.some((e) => e.email === newEmail)) {
-    //   toast.error("Email already exists!");
-    // } else {
-    //   toast.error("Please enter a valid email address!");
-    // }
-
     try {
       //! get all email list from server side
       const res = await axiosInstance.get("/api/read-email");
@@ -86,8 +73,6 @@ const ClientEmail = () => {
   };
 
   const handleDeleteEmail = async (emailId) => {
-    // setEmails(emails.filter((email) => email.id !== emailId));
-    // toast.success("Email deleted successfully!");
     try {
       await axiosInstance.delete(`/api/delete-email/${emailId}`);
       setEmails(emails.filter((email) => email._id !== emailId)); //!clear or update local state
@@ -190,7 +175,7 @@ const ClientEmail = () => {
               <TableBody>
                 {emails.map((emailObj, index) => (
                   <TableRow
-                    key={emailObj.id}
+                    key={emailObj._id}
                     className="hover:bg-muted/50 transition-colors duration-200"
                   >
                     <TableCell className="text-center font-medium text-muted-foreground">
@@ -203,13 +188,17 @@ const ClientEmail = () => {
                       </div>
                     </TableCell>
                     <TableCell className="text-sm text-muted-foreground">
-                      {formatDate(emailObj.created_at)}
+                      {/* {formatDate(emailObj.created_at)} */}
+                      {emailObj.createdAt
+                        ? formatDate(emailObj.createdAt)
+                        : "N/A"}
+                      {console.log(emails)}
                     </TableCell>
                     <TableCell className="text-center">
                       <Button
                         variant="ghost"
                         size="sm"
-                        onClick={() => handleDeleteEmail(emailObj.id)}
+                        onClick={() => handleDeleteEmail(emailObj._id)}
                         className="h-8 w-8 p-0 text-destructive hover:text-destructive hover:bg-destructive/10"
                       >
                         <Trash2 className="h-4 w-4" />
