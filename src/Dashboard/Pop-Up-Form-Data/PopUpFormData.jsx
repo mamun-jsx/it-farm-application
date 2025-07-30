@@ -12,7 +12,7 @@ const PopUpFormData = () => {
       const res = await axiosInstance.get("/api/read-short-data");
       setFormData(res.data);
     } catch (error) {
-      console.error(error.message);
+      console.error("Fetch error:", error.message);
       toast.error("Failed to load data");
     }
   };

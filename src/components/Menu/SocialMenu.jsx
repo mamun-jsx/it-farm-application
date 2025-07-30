@@ -120,7 +120,7 @@ export default function CircularSocialMenu() {
         )
       })}
 
-      <style jsx>{`
+      <style>{`
         .menu.active .toggle {
           transform: rotate(360deg);
           box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15),

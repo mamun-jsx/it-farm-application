@@ -25,7 +25,7 @@ export default function BlogSection() {
       {/* blogs cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
         {blogs.map((blog) => (
-          <BlogCard blog={blog} key={blog.id} />
+          <BlogCard blog={blog} key={blog._id} />
         ))}
       </div>
     </main>
