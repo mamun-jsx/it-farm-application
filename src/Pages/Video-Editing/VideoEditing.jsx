@@ -11,6 +11,7 @@ import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { video_editing_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Video-Editing-Page/video_editing_page";
 import { video_editing } from "../../assets/All-Json-Apis/Services-Apis/Video_Edit_service";
+import FAQ from "../../components/FAQ/FAQ";
 
 const VideoEditing = () => {
   const [videoData, setVideoData] = useState([]);
@@ -76,6 +77,7 @@ const VideoEditing = () => {
         }
         title={"📞 Ready to Amplify Your Brand with Social Media Advertising?"}
       />
+      <FAQ FAQ={videoEditPage?.FAQ} />
       <EmailCollect />
     </section>
   );

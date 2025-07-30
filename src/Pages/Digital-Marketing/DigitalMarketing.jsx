@@ -8,8 +8,9 @@ import LoadingScreen from "../../components/Loading-Animation/LoadingScreen";
 import { assets } from "../../assets/assets";
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
-import { digital_marketing } from '../../assets/All-Json-Apis/Services-Apis/Digital_Marketing_service';
+import { digital_marketing } from "../../assets/All-Json-Apis/Services-Apis/Digital_Marketing_service";
 import { digital_marketing_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Digital-Marketing-page/digital_marketing";
+import FAQ from "../../components/FAQ/FAQ";
 const DigitalMarketing = () => {
   const [digitalMarketing, setDigitalMarketing] = useState([]);
   const [digitalMarketingPage, setDigitalMarketingPage] = useState(null);
@@ -68,8 +69,6 @@ const DigitalMarketing = () => {
             />
           ))}
         </div>
-    
-   
       </main>
       <ReadyTOBuild
         title={"📞 Ready to Elevate Your Digital Marketing?"}
@@ -80,7 +79,7 @@ const DigitalMarketing = () => {
           "✅ Schedule your FREE digital marketing consultation today!"
         }
       />
-
+      <FAQ FAQ={digitalMarketingPage?.FAQ} />
       <EmailCollect />
     </section>
   );

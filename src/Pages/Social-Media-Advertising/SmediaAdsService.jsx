@@ -63,6 +63,7 @@ const SmediaAdsService = () => {
       />
 
       <IndustriesWeServe items={serviceItem?.industryWeServ} />
+      
       <EmailCollect />
     </section>
   );

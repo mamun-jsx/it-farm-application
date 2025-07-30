@@ -10,8 +10,7 @@ import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { social_media_ads } from "../../assets/All-Json-Apis/Services-Apis/Social_Media_Ads_service";
 import { social_media_advertising_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Social-Media-Ads-Page/social_media_ads_page";
-
-
+import FAQ from "../../components/FAQ/FAQ";
 
 const SocialMediaAdvertising = () => {
   const [socialMediaAds, setSocialMediaAds] = useState([]);
@@ -81,6 +80,8 @@ const SocialMediaAdvertising = () => {
           "Partner with Zaker IT Solutions for expert social media advertising management."
         }
       />
+      <FAQ FAQ={socialMediaAdsPage?.FAQ} />
+      
       <EmailCollect />
     </section>
   );
