@@ -2,15 +2,16 @@ import React from "react";
 import { useNavigate } from "react-router-dom";
 
 const BlogCard = ({ blog }) => {
-  const { id, title, subHeading, shortDescription } = blog;
+  const { _id, title, subHeading, shortDescription } = blog;
 
   const navigate = useNavigate();
   // ! trigger blog id to switch route and find the id
   const handleBlogBtn = (id) => {
     if (id) {
-      navigate(`blog-details/${id}`);
+      navigate(`/blog-details/${id}`);
     }
   };
+  
 
   return (
     <article className="border border-[#04622E] rounded-lg shadow-md p-6 bg-white hover:shadow-lg transition hover:-translate-y-1 flex flex-col justify-between h-full">
@@ -27,7 +28,7 @@ const BlogCard = ({ blog }) => {
       </div>
       <button
         onClick={() => {
-          handleBlogBtn(id);
+          handleBlogBtn(_id);
           scrollTo(0, 0);
         }}
         className="bg-[#04622E] hover:cursor-pointer text-white px-4 py-2 rounded hover:bg-black transition mt-auto"

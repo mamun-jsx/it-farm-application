@@ -1,15 +1,10 @@
-import { useEffect, useState } from "react";
 import Divider from "../Custom-Divider/Divider";
 import { Link } from "react-router-dom";
 import BlogCard from "../Blog-Card-section/BlogCard";
-import { all_blogs } from "../../assets/Blogs/blogs";
+import useAllBlogs from "../../hooks/useAllBlogs";
 
 export default function BlogSection() {
-  const [blogs, setBlogs] = useState([]);
-
-  useEffect(() => {
-    setBlogs(all_blogs?.slice(0, 4) || []);
-  }, []);
+  const { blogs } = useAllBlogs();
   return (
     <main className="my-14">
       <h2 className="text-center text-3xl my-5 font-semibold">

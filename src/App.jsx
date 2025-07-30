@@ -28,6 +28,7 @@ import PrivacyPolicy from "./Pages/Privacy-And-Policy/PrivacyPolicy";
 import BlogDetailsPage from "./Pages/Blog-Pages/BlogDetailsPage";
 import PopUpFormData from "./Dashboard/Pop-Up-Form-Data/PopUpFormData";
 import Login from "./Pages/Admin-Login/Login";
+import UpdateASingleBlog from "./Dashboard/Blog-Pages/UpdateASingleBlog";
 // import ProtectedRoute from "./Pages/Protected-Route/ProtectedRoute";
 
 const App = () => {
@@ -88,6 +89,10 @@ const App = () => {
         <Route path="/dashboard/admin" element={<DashboardLayout />}>
           <Route path="/dashboard/admin/blog-post" element={<PostBlog />} />
           <Route path="/dashboard/admin/blog-update" element={<BlogCRUD />} />
+          <Route
+            path="/dashboard/admin/blog-update/:id"
+            element={<UpdateASingleBlog />}
+          />
           <Route
             path="/dashboard/admin/client-request"
             element={<ContactUsFdata />}
