@@ -69,4 +69,16 @@ export const video_editing_page = {
         "You receive the final video files optimized for your intended platforms.",
     },
   ],
+  FAQ: [
+    {
+      question: "What video formats do you deliver?",
+      answer:
+        "We provide MP4 (H.264) as standard, but can export in any format including MOV, AVI, or social-media optimized formats.",
+    },
+    {
+      question: "Do you provide raw project files?",
+      answer:
+        "Yes, we deliver all source files (Premiere Pro/Final Cut project files) upon request with your final deliverables.",
+    },
+  ],
 };

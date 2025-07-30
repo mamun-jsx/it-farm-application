@@ -83,4 +83,16 @@ export const web_dev_page = {
         "We launch your site to the live server, then provide ongoing support, updates, and training.",
     },
   ],
+  FAQ: [
+    {
+      question: "What technologies do you use for web development?",
+      answer:
+        "We use modern stacks including React/Next.js for frontend, Node.js/Python for backend, and WordPress for CMS solutions.",
+    },
+    {
+      question: "How do you ensure websites are mobile-friendly?",
+      answer:
+        "All our websites are developed with responsive design principles and tested across multiple devices before launch.",
+    },
+  ],
 };
