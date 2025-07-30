@@ -8,6 +8,14 @@ export const digital_marketing = [
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in creating high-performing Pay-Per-Click (PPC) advertising campaigns that deliver immediate results. Whether you want to boost sales, increase leads, or raise brand awareness, our PPC experts craft targeted ads that put your business in front of the right audience at the right time.",
     choseThisService: "Why Choose PPC Advertising?",
+    industryWeServ: [
+      "E-commerce & Retail",
+      "Healthcare & Medical",
+      "Real Estate",
+      "Education & Training",
+      "B2B Services",
+      "Travel & Hospitality",
+    ],
     whyChoose:
       "PPC is one of the fastest ways to get qualified traffic to your website. Unlike organic strategies, PPC ads appear instantly on platforms like Google, Bing, Facebook, and Instagram—driving clicks, leads, and sales efficiently.With PPC, you only pay when someone clicks your ad, ensuring cost-effective marketing with measurable ROI.",
     devService: [
@@ -75,6 +83,15 @@ export const digital_marketing = [
     shortDescription:
       "At Zaker IT Solutions (ZIS), we help your business dominate search results and drive consistent, high-quality traffic to your website. Our SEO services are designed to increase your visibility on Google, attract the right audience, and convert clicks into customers.",
     choseThisService: "Why SEO Matters More Than Ever",
+    industryWeServ: [
+      "🛒 eCommerce Stores",
+      "🧑‍⚕️ Health & Wellness Businesses",
+      "🏢 Local Service Providers",
+      "🎓 Education Platforms",
+      "📈 SaaS Companies",
+      "🌍 Global Agencies",
+    ],
+
     whyChoose:
       "Ranking high on Google isn’t optional—it’s essential. When your potential customers search online, 90% click on results from the first page. If your website isn’t there, you’re losing traffic, leads, and revenue. With ZIS, you don’t just rank—you grow.",
     devService: [
@@ -147,6 +164,14 @@ export const digital_marketing = [
     choseThisService: "Why Content Marketing?",
     whyChoose:
       "Content is king in the digital world. Well-crafted content helps you:",
+    industryWeServ: [
+      "Technology & SaaS",
+      "Healthcare & Wellness",
+      "Education & E-learning",
+      "Finance & Insurance",
+      "Retail & E-commerce",
+      "Real Estate",
+    ],
 
     benefits: [
       "Improve your SEO rankings",
@@ -229,6 +254,14 @@ export const digital_marketing = [
     choseThisService: "Why Email Marketing?",
     whyChoose:
       "Email marketing remains one of the most cost-effective and direct ways to reach your audience. With an average ROI of $42 for every $1 spent, it’s a proven channel to:",
+    industryWeServ: [
+      "E-commerce & Retail",
+      "Healthcare & Wellness",
+      "Education & Training",
+      "Finance & Insurance",
+      "Travel & Hospitality",
+      "B2B Services",
+    ],
     benefits: [
       "Build lasting customer relationships",
       "Increase repeat sales and customer loyalty",
@@ -305,7 +338,14 @@ export const digital_marketing = [
     choseThisService: "Why CRO Matters",
     whyChoose:
       "Driving traffic to your website is only half the battle. If your visitors don’t convert, you’re missing out on revenue. CRO focuses on improving the user experience, removing friction, and guiding visitors to complete actions—making the most of your existing traffic without increasing ad spend.",
-
+    industryWeServ: [
+      "E-commerce & Retail",
+      "SaaS & Technology",
+      "Healthcare & Wellness",
+      "Finance & Insurance",
+      "Education & E-learning",
+      "B2B & Professional Services",
+    ],
     devService: [
       {
         name: "Website & Landing Page Audit",
@@ -372,6 +412,14 @@ export const digital_marketing = [
     shortDescription:
       "At Zaker IT Solutions (ZIS), we help businesses grow by leveraging the power of influencer marketing and affiliate marketing. Our tailored strategies connect your brand with authentic voices and performance-based partners who drive engagement, traffic, and sales.",
     choseThisService: "Why Influencer & Affiliate Marketing?",
+    industryWeServ: [
+      "Fashion & Beauty",
+      "Health & Wellness",
+      "Technology & Gadgets",
+      "Food & Beverage",
+      "Travel & Lifestyle",
+      "E-commerce",
+    ],
     whyChoose:
       "Both influencer and affiliate marketing offer unique ways to reach your target audience through trusted recommendations. They help you:",
     benefits: [
@@ -469,7 +517,14 @@ export const digital_marketing = [
       "Build a trustworthy and credible online presence",
       "Improve customer trust and increase conversions",
     ],
-
+    industryWeServ: [
+      "Healthcare & Medical",
+      "Hospitality & Tourism",
+      "Retail & E-commerce",
+      "Finance & Insurance",
+      "Education & Training",
+      "Professional Services",
+    ],
     devService: [
       {
         name: "Reputation Monitoring & Alerts",

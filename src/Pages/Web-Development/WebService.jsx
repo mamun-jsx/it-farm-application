@@ -7,12 +7,12 @@ import DevService from "../../components/Dev-Service-section/DevService";
 import DevProcess from "../../components/Dev-Process-section/DevProcess";
 import WhyChooseService from "../../components/Why-Choose-Service/WhyChooseService";
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
-import { web_development } from '../../assets/All-Json-Apis/Services-Apis/Web_Development_service';
+import { web_development } from "../../assets/All-Json-Apis/Services-Apis/Web_Development_service";
+import IndustriesWeServe from "../../components/Industries-We-Serve/IndustriesWeServe";
 
 const WebService = () => {
   const { id } = useParams();
   const [serviceItem, setServiceItem] = useState(null);
-
   useEffect(() => {
     //! Find the service that matches the id
     const foundService = web_development.find(
@@ -60,8 +60,8 @@ const WebService = () => {
         altText={"alternative text"}
         process={serviceItem?.devProcess}
       />
-      
-      <EmailCollect/>
+      <IndustriesWeServe items={serviceItem?.industryWeServ} />
+      <EmailCollect />
     </section>
   );
 };

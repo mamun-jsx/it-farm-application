@@ -17,6 +17,15 @@ export const web_development = [
       "Mobile-responsive design",
       "SEO-friendly architecture",
     ],
+    industryWeServ: [
+      "Fashion & Apparel",
+      "Electronics & Gadgets",
+      "Beauty & Personal Care",
+      "Home & Living",
+      "Food & Beverage",
+      "Sports & Outdoors",
+    ],
+
     devService: [
       {
         name: "Custom Shopify Store Development",
@@ -101,6 +110,15 @@ export const web_development = [
       "SEO-friendly architecture with clean URLs and structured content",
       "Easy content management for non-technical users",
       "Mobile responsive design out of the box",
+    ],
+    industryWeServ: [
+      "🛍️ eCommerce & Dropshipping",
+      "🧑‍⚕️ Healthcare & Medical",
+      "🏢 Corporate & Consulting",
+      "🎓 Education & E-learning",
+      "📚 Blogs & News Portals",
+      "🏠 Real Estate",
+      "🎨 Creative Portfolios",
     ],
 
     devService: [
@@ -218,6 +236,16 @@ export const web_development = [
           "From content updates to feature additions, we provide ongoing Webflow website support to keep you running smoothly.",
       },
     ],
+    industryWeServ: [
+      "🛍️ eCommerce & Dropshipping",
+      "🧑‍⚕️ Healthcare & Medical",
+      "🏢 Corporate & Consulting",
+      "🎓 Education & E-learning",
+      "📚 Blogs & News Portals",
+      "🏠 Real Estate",
+      "🎨 Creative Portfolios",
+    ],
+
     processTitle: "Our Web-Flow Development Process",
     devProcess: [
       {
@@ -260,6 +288,14 @@ export const web_development = [
       "Easy to maintain and upgrade",
       "Fast loading and optimized for performance",
       "SEO-friendly with clean URLs and flexible routing",
+    ],
+    industryWeServ: [
+      "E-commerce & Retail",
+      "Finance & Banking",
+      "Healthcare & Medical",
+      "Education & E-learning",
+      "SaaS & Technology",
+      "Logistics & Transportation",
     ],
     devService: [
       {

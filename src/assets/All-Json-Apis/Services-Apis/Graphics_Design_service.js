@@ -17,6 +17,14 @@ export const graphics_design = [
       "Differentiates you from competitors",
       "Creates consistency across all marketing channels",
     ],
+    industryWeServ: [
+      "Startups & Entrepreneurs",
+      "Corporate Businesses",
+      "E-commerce & Retail",
+      "Healthcare & Wellness",
+      "Education & Non-profits",
+      "Technology & Innovation",
+    ],
     devServiceTitle: "Our Logo & Brand Identity Design Services",
     devService: [
       {
@@ -78,6 +86,13 @@ export const graphics_design = [
     whyChooseTitle: "Why Quality Marketing Collateral Matters?",
     whyChooseSubHeading:
       "Well-designed marketing materials are essential tools that:",
+    industryWeServ: [
+      "Corporate & Small Business",
+      "Retail & E-commerce",
+      "Healthcare & Education",
+      "Events & Hospitality",
+      "Non-profits & Government",
+    ],
     whyChoose: [
       "Reinforce your brand’s identity and credibility",
       "Deliver your message clearly and persuasively",
@@ -144,6 +159,14 @@ export const graphics_design = [
     headline: "Engage Your Audience with Stunning Social Media Visuals",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we create eye-catching social media graphics that help your brand stand out and connect with your audience on platforms like Facebook, Instagram, LinkedIn, and more. Our designs boost engagement, increase brand awareness, and support your digital marketing goals.",
+
+    industryWeServ: [
+      "E-commerce & Retail",
+      "Startups & Tech",
+      "Health & Wellness",
+      "Education & Training",
+      "Events & Entertainment",
+    ],
     whyChooseTitle: " Why Social Media Graphics Matter?",
     whyChooseSubHeading: "Compelling social visuals are critical because they:",
     whyChoose: [
@@ -212,6 +235,13 @@ export const graphics_design = [
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in creative packaging and label design that not only protects your product but also captivates your customers. Our designs combine aesthetics and functionality to help your products stand out on the shelf and inspire brand loyalty.",
     whyChooseTitle: "Why Professional Packaging & Label Design Matters?",
+    industryWeServ: [
+      "Food & Beverage",
+      "Cosmetics & Personal Care",
+      "Pharmaceuticals & Healthcare",
+      "Consumer Electronics",
+      "Retail & E-commerce",
+    ],
     whyChooseSubHeading:
       "Great packaging and labels are essential because they:",
     whyChoose: [
@@ -281,6 +311,14 @@ export const graphics_design = [
       "At Zaker IT Solutions (ZIS), we specialize in creating captivating motion graphics that elevate your brand’s message through dynamic visuals and animation. Whether you need animated logos, explainer videos, or social media clips, our creative team delivers engaging content that grabs attention and drives action.",
     whyChooseTitle: "Why Choose Motion Graphics?",
     whyChooseSubHeading: "Motion graphics are powerful because they:",
+
+    industryWeServ: [
+      "Tech Startups & SaaS",
+      "Education & E-learning",
+      "Marketing & Advertising",
+      "Healthcare & Wellness",
+      "Entertainment & Events",
+    ],
     whyChoose: [
       "Simplify complex ideas with clear, visual storytelling",
       "Increase viewer engagement and retention",

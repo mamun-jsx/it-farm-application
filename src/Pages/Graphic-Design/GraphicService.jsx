@@ -9,6 +9,7 @@ import DevProcess from "../../components/Dev-Process-section/DevProcess";
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { graphics_design } from "../../assets/All-Json-Apis/Services-Apis/Graphics_Design_service";
+import IndustriesWeServe from "../../components/Industries-We-Serve/IndustriesWeServe";
 
 const GraphicService = () => {
   const { id } = useParams();
@@ -75,6 +76,7 @@ const GraphicService = () => {
           "Partner with Zaker IT Solutions for creative, high-impact graphic design solutions."
         }
       />
+      <IndustriesWeServe items={serviceItem?.industryWeServ} />
       <EmailCollect />
     </section>
   );

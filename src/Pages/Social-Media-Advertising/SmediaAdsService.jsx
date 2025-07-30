@@ -8,6 +8,7 @@ import WhyChooseService from "../../components/Why-Choose-Service/WhyChooseServi
 import { assets } from "../../assets/assets";
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import { social_media_ads } from "../../assets/All-Json-Apis/Services-Apis/Social_Media_Ads_service";
+import IndustriesWeServe from "../../components/Industries-We-Serve/IndustriesWeServe";
 
 const SmediaAdsService = () => {
   const { id } = useParams();
@@ -60,7 +61,9 @@ const SmediaAdsService = () => {
         picture={assets?.clientVideo}
         altText={"client-video"}
       />
-      <EmailCollect/>
+
+      <IndustriesWeServe items={serviceItem?.industryWeServ} />
+      <EmailCollect />
     </section>
   );
 };
