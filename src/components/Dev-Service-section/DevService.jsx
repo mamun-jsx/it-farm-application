@@ -2,7 +2,7 @@ import React from "react";
 
 const DevService = ({ subTitle, title, devService, picture, altText }) => {
   return (
-    <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-slate-50">
+    <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 py-20">
       <div className="max-w-7xl mx-auto">
         {/* Header Section */}
         <div className="text-center mb-16">
