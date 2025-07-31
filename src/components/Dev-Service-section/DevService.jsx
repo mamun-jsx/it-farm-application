@@ -1,8 +1,9 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const DevService = ({ subTitle, title, devService, picture, altText }) => {
   return (
-    <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 py-20">
+    <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 mt-10 md:mt-20">
       <div className="max-w-7xl mx-auto">
         {/* Header Section */}
         <div className="text-center mb-16">
@@ -41,26 +42,28 @@ const DevService = ({ subTitle, title, devService, picture, altText }) => {
         </div>
 
         {/* Bottom CTA */}
-        <div className="text-center mt-5">
+        <div className="text-center mt-10">
           <p className=" mb-6 text-lg">
             Ready to get started with our services?
           </p>
-          <button className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
-            Contact Us Today
-            <svg
-              className="w-5 h-5"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M17 8l4 4m0 0l-4 4m4-4H3"
-              />
-            </svg>
-          </button>
+          <Link to={'/contact-us'}>
+            <button className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 cursor-pointer">
+              Contact Us Today
+              <svg
+                className="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                />
+              </svg>
+            </button>
+          </Link>
         </div>
       </div>
     </section>
