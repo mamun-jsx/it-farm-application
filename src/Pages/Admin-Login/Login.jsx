@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import axiosInstance from "../../AxiosApi/axiosInstance";
 
 export default function Login() {
   const [email, setEmail] = useState("");
@@ -9,18 +10,21 @@ export default function Login() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log("Email:", email);
-    console.log("Password:", password);
+
     try {
-      const response = await axiosInstance.post("/api/admin/login", {
+      // POST admin login credentials to your backend
+      const response = await axiosInstance.post("/auth/login", {
         email,
         password,
       });
 
+      // Save the JWT token in localStorage
       localStorage.setItem("adminToken", response.data.token);
-      navigate("/dashboard/admin"); // redirect to dashboard after login
+
+      // Redirect to admin dashboard route after successful login
+      navigate("/dashboard/admin/blog-post");
     } catch (error) {
-      // handle login error here
+      // Show error alert if login fails
       alert(error.response?.data?.message || "Login failed");
     }
   };

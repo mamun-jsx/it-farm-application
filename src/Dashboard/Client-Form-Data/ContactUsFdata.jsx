@@ -2,11 +2,10 @@
 import React, { useEffect, useState } from "react";
 import jsPDF from "jspdf";
 import Swal from "sweetalert2";
-import LoadingScreen from "../../components/Loading-Animation/LoadingScreen";
 import axiosInstance from "../../AxiosApi/axiosInstance";
 
 const ContactUsFdata = () => {
-  const [data, setData] = useState(null);
+  const [data, setData] = useState([]);
   // ! Fetch function (can be reused to refetch after delete)
   const fetchClientRequests = async () => {
     try {
@@ -22,10 +21,6 @@ const ContactUsFdata = () => {
   useEffect(() => {
     fetchClientRequests(); // initial fetch on mount
   }, []);
-
-  if (data === null) {
-    return <LoadingScreen />;
-  }
 
   /* ------------------ PDF EXPORT ------------------ */
   const handleExportPDF = () => {
