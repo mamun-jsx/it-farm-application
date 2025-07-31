@@ -69,4 +69,16 @@ export   const graphics_design_page = {
         "You receive print and digital-ready files along with continued support if needed.",
     },
   ],
+  FAQ: [
+    {
+      question: "What's included in your branding package?",
+      answer:
+        "Our standard package includes logo design, color palette, typography system, and basic brand guidelines document.",
+    },
+    {
+      question: "How many design revisions do you allow?",
+      answer:
+        "We include 3 rounds of revisions in all projects, with additional rounds available if needed.",
+    },
+  ],
 };

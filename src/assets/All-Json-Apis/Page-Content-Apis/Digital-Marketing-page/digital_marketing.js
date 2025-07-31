@@ -76,4 +76,16 @@ export const digital_marketing_page = {
         "We deliver clear, actionable reports along with strategic recommendations.",
     },
   ],
+  FAQ: [
+    {
+      question: "Which digital marketing channels yield the best ROI?",
+      answer:
+        "This depends on your audience, but typically a combination of SEO, targeted social ads, and email marketing performs best.",
+    },
+    {
+      question: "How long until we see results from SEO efforts?",
+      answer:
+        "Most sites begin seeing traction in 3-6 months, with full results typically appearing in 6-12 months of consistent optimization.",
+    },
+  ],
 };

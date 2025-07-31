@@ -74,4 +74,16 @@ export const social_media_advertising_page = {
         "You receive detailed reports with actionable insights for future strategies.",
     },
   ],
+  FAQ: [
+    {
+      question: "Which platforms do you recommend for advertising?",
+      answer:
+        "Facebook/Instagram work best for B2C, LinkedIn for B2B, and TikTok for reaching Gen Z audiences.",
+    },
+    {
+      question: "What's your ad creation process?",
+      answer:
+        "We develop concepts, create assets, A/B test variations, then optimize based on real performance data.",
+    },
+  ],
 };

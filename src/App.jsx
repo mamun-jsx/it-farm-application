@@ -28,7 +28,9 @@ import PrivacyPolicy from "./Pages/Privacy-And-Policy/PrivacyPolicy";
 import BlogDetailsPage from "./Pages/Blog-Pages/BlogDetailsPage";
 import PopUpFormData from "./Dashboard/Pop-Up-Form-Data/PopUpFormData";
 import Login from "./Pages/Admin-Login/Login";
+import UpdateASingleBlog from "./Dashboard/Blog-Pages/UpdateASingleBlog";
 import ProtectedRoute from "./Pages/Protected-Route/ProtectedRoute";
+// import ProtectedRoute from "./Pages/Protected-Route/ProtectedRoute";
 
 const App = () => {
   const IsAdminRoute = useMatch("/dashboard/admin/*"); // check the route is belongs from admin or not
@@ -85,46 +87,31 @@ const App = () => {
           element={<SmediaAdsService />}
         />
         {/* -----------------------Admin Dashboard----------------------- */}
-        <Route path="/dashboard/admin" element={<DashboardLayout />}>
+        <Route
+          path="/dashboard/admin"
+          element={
+            <ProtectedRoute>
+              <DashboardLayout />
+            </ProtectedRoute>
+          }
+        >
+          <Route path="/dashboard/admin/blog-post" element={<PostBlog />} />
+          <Route path="/dashboard/admin/blog-update" element={<BlogCRUD />} />
           <Route
-            path="/dashboard/admin/blog-post"
-            element={
-              <ProtectedRoute>
-                <PostBlog />
-              </ProtectedRoute>
-            }
-          />
-          <Route
-            path="/dashboard/admin/blog-update"
-            element={
-              <ProtectedRoute>
-                <BlogCRUD />
-              </ProtectedRoute>
-            }
+            path="/dashboard/admin/blog-update/:id"
+            element={<UpdateASingleBlog />}
           />
           <Route
             path="/dashboard/admin/client-request"
-            element={
-              <ProtectedRoute>
-                <ContactUsFdata />
-              </ProtectedRoute>
-            }
+            element={<ContactUsFdata />}
           />
           <Route
             path="/dashboard/admin/client-email"
-            element={
-              <ProtectedRoute>
-                <ClientEmail />
-              </ProtectedRoute>
-            }
+            element={<ClientEmail />}
           />
           <Route
             path="/dashboard/admin/pop-up-form-data"
-            element={
-              <ProtectedRoute>
-                <PopUpFormData />
-              </ProtectedRoute>
-            }
+            element={<PopUpFormData />}
           />
           <Route path="/dashboard/admin/blog-post" />
         </Route>

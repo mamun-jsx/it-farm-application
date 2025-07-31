@@ -2,11 +2,10 @@
 import React, { useEffect, useState } from "react";
 import jsPDF from "jspdf";
 import Swal from "sweetalert2";
-import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
-import LoadingScreen from "../../components/Loading-Animation/LoadingScreen";
+import axiosInstance from "../../AxiosApi/axiosInstance";
 
 const ContactUsFdata = () => {
-  const [data, setData] = useState(null);
+  const [data, setData] = useState([]);
   // ! Fetch function (can be reused to refetch after delete)
   const fetchClientRequests = async () => {
     try {
@@ -18,13 +17,10 @@ const ContactUsFdata = () => {
     }
   };
 
+  console.log("data is here ---> ", data);
   useEffect(() => {
     fetchClientRequests(); // initial fetch on mount
   }, []);
-
-  if (data === null) {
-    return <LoadingScreen />;
-  }
 
   /* ------------------ PDF EXPORT ------------------ */
   const handleExportPDF = () => {
@@ -136,7 +132,7 @@ const ContactUsFdata = () => {
         {data.length > 0 ? (
           data.map((item) => (
             <div
-              key={item.id}
+              key={item._id}
               className="border border-[#04622E] p-5 rounded-lg shadow-md bg-white hover:shadow-lg transition"
             >
               <h2 className="text-xl font-semibold text-[#04622E] mb-2">
@@ -182,12 +178,19 @@ const ContactUsFdata = () => {
                 {item.consent ? "Yes" : "No"}
               </p>
               <p className="text-sm text-gray-700 mt-1">
-                <span className="font-bold">Created:</span> {item.created}
+                <span className="font-bold">Created:</span>{" "}
+                {new Date(item.createdAt).toLocaleString("en-US", {
+                  year: "numeric",
+                  month: "short",
+                  day: "numeric",
+                  hour: "2-digit",
+                  minute: "2-digit",
+                })}
               </p>
 
               {/* Delete Button */}
               <button
-                onClick={() => handleDelete(item.id)}
+                onClick={() => handleDelete(item._id)}
                 className="hover:cursor-pointer bg-red-500 text-white mt-4 px-3 py-2 w-full rounded hover:bg-red-600 transition"
               >
                 Delete
@@ -200,7 +203,6 @@ const ContactUsFdata = () => {
           </p>
         )}
       </div>
-      <EmailCollect />
     </section>
   );
 };

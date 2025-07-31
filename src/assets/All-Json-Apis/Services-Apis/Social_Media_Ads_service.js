@@ -15,6 +15,13 @@ export const social_media_ads = [
       "Cost-effective advertising with flexible budgets",
       "Seamless integration with Instagram and Messenger for extended reach",
     ],
+    industryWeServ: [
+      "E-commerce & Retail",
+      "Education & Training",
+      "Health & Wellness",
+      "Real Estate & Property",
+      "Technology & Startups",
+    ],
     devService: [
       {
         name: "Campaign Strategy & Planning",
@@ -72,6 +79,13 @@ export const social_media_ads = [
     headline: "Capture Attention & Drive Engagement with Expert Instagram Ads",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in motion graphics and effects integration that add dynamic visuals, animations, and eye-catching effects to your videos. Whether you want to enhance brand storytelling, explain complex ideas, or captivate your audience, our creative team delivers polished animations tailored to your needs.",
+    industryWeServ: [
+      "Fashion & Beauty",
+      "Food & Beverage",
+      "Travel & Hospitality",
+      "Health & Wellness",
+      "Technology & Startups",
+    ],
     choseThisService: "Why Choose Instagram Ads?",
     benefitsT: "Instagram Ads offer:",
     whyChoose: [
@@ -137,6 +151,13 @@ export const social_media_ads = [
     title: "LinkedIn Ads Management Services",
     headline:
       "Connect with Professionals & Grow Your B2B Network with Expert LinkedIn Ads",
+    industryWeServ: [
+      "B2B Services",
+      "Technology & SaaS",
+      "Finance & Consulting",
+      "Education & Professional Training",
+      "Healthcare & Pharmaceuticals",
+    ],
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in crafting targeted LinkedIn Ads campaigns that help your business engage with decision-makers, industry experts, and professionals. Whether you're aiming for lead generation, brand awareness, or event promotion, our data-driven strategies deliver measurable B2B results.",
     choseThisService: "Why Choose LinkedIn Ads?",
@@ -205,6 +226,13 @@ export const social_media_ads = [
     headline: "Amplify Your Brand’s Voice with Targeted Twitter Ads",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in creating and managing effective Twitter Ads campaigns that help your business engage with a fast-paced, global audience. Whether your goal is brand awareness, website traffic, or lead generation, our strategic approach drives real engagement and growth.",
+    industryWeServ: [
+      "Media & Entertainment",
+      "Technology & Startups",
+      "E-commerce & Retail",
+      "Nonprofits & Advocacy",
+      "Events & Conferences",
+    ],
     choseThisService: "Why Choose Twitter Ads?",
     benefitsT: "Twitter Ads provide:",
     whyChoose: [
@@ -267,6 +295,13 @@ export const social_media_ads = [
     id: "motiongraphics&effectsintegrationservice",
     title: "TikTok Ads Management Services",
     headline: "Capture the Viral Wave with Creative TikTok Advertising",
+    industryWeServ: [
+      "Fashion & Beauty",
+      "Entertainment & Media",
+      "Food & Beverage",
+      "Technology Startups",
+      "E-commerce",
+    ],
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in crafting engaging and trend-savvy TikTok Ads campaigns that help your brand connect with millions of active users on one of the fastest-growing social platforms. Whether you want to boost brand awareness, drive traffic, or increase conversions, our innovative strategies deliver results.",
     choseThisService: "Why Choose TikTok Ads?",
@@ -347,6 +382,13 @@ export const social_media_ads = [
       "Targeting by interests, keywords, demographics, and location",
       "Great for driving traffic, especially for lifestyle, fashion, and eCommerce brands",
       "Integration with Pinterest analytics for performance tracking",
+    ],
+    industryWeServ: [
+      "Fashion & Beauty",
+      "Home Decor & Lifestyle",
+      "Food & Beverage",
+      "E-commerce",
+      "Wedding & Events",
     ],
     devService: [
       {

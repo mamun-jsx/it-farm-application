@@ -9,6 +9,13 @@ export const video_editing = [
       "At Zaker IT Solutions (ZIS), we produce professional corporate and promotional videos that showcase your brand’s story, products, and services in a compelling way. Whether you want to build brand awareness, engage clients, or boost sales, our video production team crafts visually stunning content tailored to your goals.",
     choseThisService: " Why Choose ZIS for Corporate & Promotional Videos?",
     benefitsT: "Effective corporate videos help you:",
+    industryWeServ: [
+      "Corporate & Business Services",
+      "Technology & Startups",
+      "Healthcare & Pharmaceuticals",
+      "Education & Training",
+      "Manufacturing & Retail",
+    ],
     whyChoose: [
       "Communicate your brand values clearly and professionally",
       "Build trust and credibility with your audience",
@@ -77,6 +84,13 @@ export const video_editing = [
     headline: "Build a Strong, Memorable Brand Identity That Lasts",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in social media video editing that transforms your raw footage into captivating videos tailored for platforms like Facebook, Instagram, TikTok, LinkedIn, and YouTube. Our edits boost engagement, increase reach, and help your brand stand out in crowded social feeds.",
+    industryWeServ: [
+      "E-commerce & Retail",
+      "Influencers & Creators",
+      "Education & Online Courses",
+      "Entertainment & Events",
+      "Nonprofits & NGOs",
+    ],
     choseThisService: "Why Social Media Video Editing is Essential?",
     benefitsT: "Well-edited social media videos:",
     whyChoose: [
@@ -143,6 +157,13 @@ export const video_editing = [
       "At Zaker IT Solutions (ZIS), we offer expert event and conference video editing services that turn your raw footage into engaging highlights, full-length recordings, or recap videos. Whether it’s a corporate conference, seminar, trade show, or webinar, our skilled editors craft polished videos that capture the essence and energy of your events.",
     choseThisService:
       "Why Professional Event & Conference Video Editing Matters?",
+    industryWeServ: [
+      "Corporate & Business Events",
+      "Trade Shows & Expos",
+      "Educational Seminars & Workshops",
+      "Nonprofit & Fundraising Events",
+      "Virtual & Hybrid Conferences",
+    ],
     benefitsT: "Quality editing helps you:",
     whyChoose: [
       "Create memorable highlight reels that engage viewers",
@@ -208,6 +229,13 @@ export const video_editing = [
       "Enhance Your Videos with Professional Color Grading & Correction",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we offer expert color grading and correction services that elevate the visual quality of your videos. Whether you’re looking to fix lighting issues, create a specific mood, or maintain color consistency across scenes, our skilled colorists use advanced tools to make your footage look cinematic and polished.",
+    industryWeServ: [
+      "Film & Entertainment",
+      "Advertising & Marketing",
+      "Corporate & Training Videos",
+      "Social Media Content",
+      "Event & Conference Footage",
+    ],
     choseThisService: "Why Color Grading & Correction Matters?",
     benefitsT: "Proper color grading and correction help you:",
     whyChoose: [
@@ -276,6 +304,13 @@ export const video_editing = [
     headline: "Professional Sound Editing & Mixing for Crystal Clear Audio",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we provide expert sound editing and mixing services that enhance the audio quality of your videos and productions. Whether you need clean dialogue, balanced background music, or immersive sound effects, our audio engineers deliver clear, polished sound that complements your visuals perfectly.",
+    industryWeServ: [
+      "Film & Television",
+      "Advertising & Marketing",
+      "Corporate & Training Videos",
+      "Podcasts & Audio Content",
+      "Gaming & Multimedia",
+    ],
     choseThisService: "Why Sound Editing & Mixing Matter?",
     benefitsT: "High-quality sound:",
     whyChoose: [
@@ -341,6 +376,13 @@ export const video_editing = [
     title: " Motion Graphics & Effects Integration Services",
     headline:
       "Bring Your Videos to Life with Stunning Motion Graphics & Effects",
+    industryWeServ: [
+      "Marketing & Advertising",
+      "Education & Training",
+      "Corporate Communications",
+      "Entertainment & Media",
+      "Technology & Startups",
+    ],
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in motion graphics and effects integration that add dynamic visuals, animations, and eye-catching effects to your videos. Whether you want to enhance brand storytelling, explain complex ideas, or captivate your audience, our creative team delivers polished animations tailored to your needs.",
     choseThisService: "Why Motion Graphics & Effects Matter?",

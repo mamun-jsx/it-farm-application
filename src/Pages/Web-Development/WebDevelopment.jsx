@@ -11,6 +11,7 @@ import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { web_dev_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Web-Development-Page/web_development_page";
 import { web_development } from "../../assets/All-Json-Apis/Services-Apis/Web_Development_service";
+import FAQ from "../../components/FAQ/FAQ";
 
 // component function
 const WebDevelopment = () => {
@@ -94,6 +95,7 @@ const WebDevelopment = () => {
         subTitle={"✅ Get in touch for a free consultation and website audit."}
       />
       {/* email collection component */}
+      <FAQ FAQ={webDevContent?.FAQ} />
       <EmailCollect />
     </section>
   );

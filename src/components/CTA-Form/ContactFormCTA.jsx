@@ -24,26 +24,16 @@ export default function ContactFormCTA() {
 
   const onSubmit = (data) => {
     console.log("Form submitted:", data);
-    axiosInstance
-      .post("/api/send-short-data", data) //send the data to backend
-      .then((res) => {
-        console.log("Server response", res.data);
-
-        toast
-          .success("Information Submitted Successfully", {
-            position: "top-right",
-            style: {
-              background: "#07612F",
-              color: "white",
-            },
-          })
-          .catch((error) => {
-            console.log("Form submission failed : ", error);
-            toast.error("Failed to submit the form.", {
-              position: "top-right",
-            });
-          });
+    axiosInstance.post("/api/send-short-data", data).then((res) => {
+      console.log("data is here ---> ", res.data);
+      toast.success("Form submitted successfully!", {
+        position: "top-right",
+        style: {
+          background: "#07612F",
+          color: "white",
+        },
       });
+    });
     setIsFormOpen(false);
     reset(); // Reset form after submission
   };
@@ -178,7 +168,8 @@ export default function ContactFormCTA() {
 
             <Button
               type="submit"
-              className="w-full bg-secondary hover:bg-secondary/95 text-white font-bold py-3 rounded-full text-lg">
+              className="w-full bg-secondary hover:bg-secondary/95 text-white font-bold py-3 rounded-full text-lg"
+            >
               GET STARTED {">>"}
             </Button>
 

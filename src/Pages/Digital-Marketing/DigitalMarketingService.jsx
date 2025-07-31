@@ -10,7 +10,7 @@ import DevProcess from "../../components/Dev-Process-section/DevProcess";
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import { digital_marketing } from "../../assets/All-Json-Apis/Services-Apis/Digital_Marketing_service";
 import SeoTwoSection from "../../components/SEO-TWO-Section/SeoTwoSection";
-
+import IndustriesWeServe from "../../components/Industries-We-Serve/IndustriesWeServe";
 
 const DigitalMarketingService = () => {
   const { id } = useParams();
@@ -67,8 +67,9 @@ const DigitalMarketingService = () => {
         picture={assets?.clientVideo}
         altText={"client-video"}
       />
+
+      <IndustriesWeServe items={serviceItem?.industryWeServ} />
       <EmailCollect />
-   
     </section>
   );
 };

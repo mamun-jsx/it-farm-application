@@ -1,5 +1,7 @@
 import React from "react";
 import { useForm } from "react-hook-form";
+import axiosInstance from "../../AxiosApi/axiosInstance";
+import Swal from "sweetalert2";
 
 /**
  * Admin Blog Post Form > Key Notes
@@ -35,8 +37,7 @@ const PostBlog = () => {
   const titleValue = watch("title");
   const longDescValue = watch("longDescription");
 
-  const onSubmit = (data) => {
-    // trim strings & add timestamp (example only)
+  const onSubmit = async (data) => {
     const payload = {
       ...data,
       title: data.title.trim(),
@@ -46,11 +47,30 @@ const PostBlog = () => {
       createdAt: new Date().toISOString(),
     };
 
-    //! data of form
-    console.log(payload);
+    try {
+      const response = await axiosInstance.post("/api/post-blog", payload);
 
-    // reset the form after submit
-    reset();
+      // ✅ Success alert
+      Swal.fire({
+        icon: "success",
+        title: "Blog Posted!",
+        text:
+          response.data.message || "Your blog has been successfully submitted.",
+        confirmButtonColor: "#04622E",
+      });
+
+      reset(); // Clear form after success
+    } catch (error) {
+      // ❌ Error alert
+      Swal.fire({
+        icon: "error",
+        title: "Submission Failed",
+        text:
+          error?.response?.data?.message ||
+          "Something went wrong. Please try again.",
+        confirmButtonColor: "#d33",
+      });
+    }
   };
 
   return (
@@ -181,7 +201,7 @@ const PostBlog = () => {
         {/* SUCCESS MESSAGE */}
         {isSubmitSuccessful && (
           <p className="text-center text-sm text-[#04622E]">
-            Blog data submitted! (Check console.)
+            Blog data submitted!
           </p>
         )}
       </form>

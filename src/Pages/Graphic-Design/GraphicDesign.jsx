@@ -13,6 +13,7 @@ import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 
 import { graphics_design } from "../../assets/All-Json-Apis/Services-Apis/Graphics_Design_service.js";
 import { graphics_design_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Graphics-Design-Page/graphics_design_page.js";
+import FAQ from "../../components/FAQ/FAQ.jsx";
 
 const GraphicDesign = () => {
   const [graphicsData, setGraphicsData] = useState([]);
@@ -83,6 +84,7 @@ const GraphicDesign = () => {
         }
         subTitle={"✅ Contact us today for a FREE graphic design consultation!"}
       />
+      <FAQ FAQ={graphicsPageContent?.FAQ} />
       <EmailCollect />
     </section>
   );

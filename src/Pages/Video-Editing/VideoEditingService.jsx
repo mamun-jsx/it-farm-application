@@ -9,6 +9,7 @@ import WhyChooseService from "../../components/Why-Choose-Service/WhyChooseServi
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { video_editing } from "../../assets/All-Json-Apis/Services-Apis/Video_Edit_service";
+import IndustriesWeServe from "../../components/Industries-We-Serve/IndustriesWeServe";
 
 const VideoEditingService = () => {
   const { id } = useParams();
@@ -68,6 +69,8 @@ const VideoEditingService = () => {
         }
         subTitle={"✅ Contact us now for a FREE video editing consultation!"}
       />
+
+      <IndustriesWeServe items={serviceItem?.industryWeServ} />
       <EmailCollect />
     </section>
   );

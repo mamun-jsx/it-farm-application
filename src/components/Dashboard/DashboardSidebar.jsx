@@ -31,8 +31,13 @@ export default function DashboardSidebar() {
       icon: EditIcon,
     },
     {
-      title: "Client Request",
+      title: "Contact Form",
       url: "client-request",
+      icon: EditIcon,
+    },
+    {
+      title: "Pop Up Form",
+      url: "pop-up-form-data",
       icon: EditIcon,
     },
   ];
