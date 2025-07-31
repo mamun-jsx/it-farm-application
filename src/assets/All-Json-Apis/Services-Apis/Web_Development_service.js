@@ -3,6 +3,7 @@
 export const web_development = [
   {
     id: "shopify",
+    icon: 'https://res.cloudinary.com/domsvgz4h/image/upload/v1753985704/shopify_uypcsb.svg',
     title: "Shopify Development Services",
     headline: "Build Your Dream Online Store with Zaker IT Solutions",
     shortDescription:
@@ -94,6 +95,7 @@ export const web_development = [
   },
   {
     id: "wordpress",
+    icon: 'https://res.cloudinary.com/domsvgz4h/image/upload/v1753985982/wordpress_tgfiag.svg',
     title: "WordPress Development Services",
     headline: "Custom, Scalable, SEO-Friendly WordPress Websites That Perform",
     shortDescription:
@@ -189,6 +191,7 @@ export const web_development = [
   },
   {
     id: "web-flow",
+    icon: 'https://res.cloudinary.com/domsvgz4h/image/upload/v1753986077/webflow_h7m2bf.svg',
     title: "Webflow Development Services",
     headline: "Build Stunning, Responsive Websites Without Limits",
     shortDescription:
@@ -275,6 +278,7 @@ export const web_development = [
   },
   {
     id: "laravel-website",
+    icon: 'https://res.cloudinary.com/domsvgz4h/image/upload/v1753986168/Laravel_mafqnm.svg',
     title: "Laravel Website Development Services",
     headline: "Build Robust, Scalable, and Secure Websites with Laravel",
     shortDescription:

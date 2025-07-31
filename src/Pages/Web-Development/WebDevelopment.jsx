@@ -77,25 +77,25 @@ const WebDevelopment = () => {
           process={webDevContent?.devProcess}
         />
         {/* web development related all Sub-Categories Card  */}
-        <div className="my-10  mt-5 mx-auto  grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
           {webDevData.map((item) => (
             <WebDevCard item={item} key={item.id} />
           ))}
         </div>
+      <FAQ FAQ={webDevContent?.FAQ} />
       </main>
 
       <ReadyTOBuild
-        title={"📞 Ready to Build Something Powerful?"}
+        title={"Ready to Build Something Powerful?"}
         description={
           "Let’s turn your vision into a high-performing website that works around the clock for your business."
         }
         email={"info@zakeritsolutions.com"}
-        address={"📍 Based in Bangladesh, serving clients globally"}
+        address={"Based in Bangladesh, serving clients globally"}
         url={"https://zakeritsolutions.com"}
-        subTitle={"✅ Get in touch for a free consultation and website audit."}
+        subTitle={"Get in touch for a free consultation and website audit."}
       />
       {/* email collection component */}
-      <FAQ FAQ={webDevContent?.FAQ} />
       <EmailCollect />
     </section>
   );

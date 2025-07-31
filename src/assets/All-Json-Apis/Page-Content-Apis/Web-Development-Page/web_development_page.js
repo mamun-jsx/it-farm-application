@@ -17,7 +17,7 @@ export const web_dev_page = {
     " SEO-optimized for higher Google rankings",
     " Secure, scalable, and built using the latest tech stacks",
   ],
-  serviceTitle: "🧑‍💻 Our Web Development Services Include:",
+  serviceTitle: "Our Web Development Services Include:",
   serviceIncludes: [
     {
       name: "Custom Website Development",

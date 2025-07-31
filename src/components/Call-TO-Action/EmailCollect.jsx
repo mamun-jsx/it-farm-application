@@ -1,85 +1,110 @@
-import React, { useState } from "react";
-import { assets } from "../../assets/assets";
+import { useState } from "react";
+import { Mail, Send } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { toast } from "sonner";
 import axiosInstance from "../../AxiosApi/axiosInstance";
-import Swal from "sweetalert2";
 
 const EmailCollect = () => {
   const [email, setEmail] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
 
-  // form event handler
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
     if (!email || email.trim() === "") {
-      Swal.fire({
-        icon: "warning",
-        title: "Email is required!",
-        text: "Please enter your email before submitting.",
+      toast.warning("Email is required!", {
+        description: "Please enter your email before submitting.",
       });
       return;
     }
 
-    axiosInstance
-      .post("/api/send-email", { email }) //!pass email in request body (email as form data)
-      .then((res) => {
-        console.log("Collected Email:", email);
-        console.log("Response:", res.data);
+    setIsLoading(true);
 
-        Swal.fire({
-          icon: "success",
-          title: "Email Sent!",
-          text: "Your email was successfully sent. Thank you!",
-          confirmButtonColor: "#07612F",
-        });
-      })
-      .catch((err) => {
-        console.error("Error:", err);
+    try {
+      const response = await axiosInstance.post("/api/send-email", { email });
+      console.log("Collected Email:", email);
+      console.log("Response:", response.data);
 
-        Swal.fire({
-          icon: "error",
-          title: "Failed to Send",
-          text: "Something went wrong while sending the email.",
-        });
+      toast.success("Email Sent!", {
+        description: "Your email was successfully sent. Thank you!",
       });
+
+      setEmail(""); // Clear the form
+    } catch (error) {
+      console.error("Error:", error);
+      toast.error("Failed to Send", {
+        description: "Something went wrong while sending the email.",
+      });
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
-    <section
-      className="relative mt-10 w-full bg-cover bg-center bg-no-repeat flex items-center justify-center py-16 px-4"
-      style={{
-        backgroundImage: `url(${assets.emailBGimage})`,
-      }}
-    >
-      {/* Green Overlay */}
-      <div className="absolute inset-0  bg-[#04622e4f]"></div>
+    <section className="relative py-20 px-4 overflow-hidden">
+      {/* Background with gradient overlay */}
+      <div className="absolute inset-0 bg-gradient-to-br from-green-600 via-green-700 to-green-800"></div>
+      <div className="absolute inset-0 bg-black/20"></div>
+
+      {/* Decorative elements */}
+      <div className="absolute top-0 left-0 w-full h-full overflow-hidden">
+        <div className="absolute -top-4 -right-4 w-24 h-24 bg-white/10 rounded-full blur-xl"></div>
+        <div className="absolute top-1/2 -left-8 w-32 h-32 bg-white/5 rounded-full blur-2xl"></div>
+        <div className="absolute bottom-0 right-1/4 w-20 h-20 bg-white/10 rounded-full blur-xl"></div>
+      </div>
 
       {/* Content */}
-      <div className="relative w-full max-w-lg text-center text-white">
-        <h2 className="text-3xl md:text-4xl font-bold mb-3 capitalize">
-          Get in Touch with Us
-        </h2>
-        <p className="mb-6 text-white/90 text-sm md:text-base">
-          Stay updated with our latest news and offers. Enter your email and
-          join our community.
-        </p>
-        <form
-          onSubmit={handleSubmit}
-          className="flex flex-col md:flex-row gap-4 justify-center"
-        >
-          <input
-            type="email"
-            required
-            placeholder="Enter your email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            className="w-full md:w-auto flex-1 px-4 py-3 rounded-md text-white placeholder-white bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-white"
-          />
-          <button
-            type="submit"
-            className="px-6 py-3 bg-gray-100 text-green-800 font-semibold rounded-md hover:cursor-pointer hover:bg-black hover:text-white transition duration-300"
-          >
-            Submit
-          </button>
+      <div className="relative max-w-2xl mx-auto text-center">
+        <div className="mb-8">
+          <div className="inline-flex items-center justify-center w-16 h-16 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
+            <Mail className="w-8 h-8 text-white" />
+          </div>
+
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
+            Stay Connected
+          </h2>
+          <p className="text-xl text-white/90 leading-relaxed max-w-lg mx-auto">
+            Join our community and be the first to know about our latest
+            updates, exclusive offers, and industry insights.
+          </p>
+        </div>
+
+        <form onSubmit={handleSubmit} className="space-y-4">
+          <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+            <div className="flex-1">
+              <Input
+                type="email"
+                required
+                placeholder="Enter your email address"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="h-12 px-4 bg-white/95 backdrop-blur-sm border-0 text-gray-900 placeholder:text-gray-500 focus:bg-white focus:ring-2 focus:ring-white/50 transition-all duration-200"
+                disabled={isLoading}
+              />
+            </div>
+            <Button
+              type="submit"
+              disabled={isLoading}
+              className="h-12 px-8 bg-white text-green-700 hover:bg-gray-100 hover:text-green-800 font-semibold transition-all duration-200 shadow-lg hover:shadow-xl disabled:opacity-50"
+            >
+              {isLoading ? (
+                <div className="flex items-center gap-2">
+                  <div className="w-4 h-4 border-2 border-green-700 border-t-transparent rounded-full animate-spin"></div>
+                  Sending...
+                </div>
+              ) : (
+                <div className="flex items-center gap-2">
+                  <Send className="w-4 h-4" />
+                  Subscribe
+                </div>
+              )}
+            </Button>
+          </div>
+
+          <p className="text-sm text-white/70 mt-4">
+            We respect your privacy. Unsubscribe at any time.
+          </p>
         </form>
       </div>
     </section>
