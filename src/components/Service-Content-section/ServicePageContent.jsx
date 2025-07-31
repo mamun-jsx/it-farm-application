@@ -14,7 +14,7 @@ const ServicePageContent = ({ title, descriptions, picture, altText }) => {
         <img
           src={picture}
           alt={altText}
-          className="rounded-lg shadow-lg w-full max-w-md md:max-w-full object-cover"
+          className="rounded-lg w-full max-w-md md:max-w-full object-cover"
         />
       </div>
     </section>

@@ -45,13 +45,15 @@ const WebDevelopment = () => {
           title={webDevContent?.title}
           altText={"client-images"}
           descriptions={webDevContent?.companyDescription}
-          picture={"https://i.ibb.co/sGgnGV4/digital-video-image.png"}
+          picture={"https://i.ibb.co/sd5yXkcx/Web-Develpment-Banner.jpg"}
         />
         {/* second section  */}
         <WhyChooseService
           title={webDevContent?.whyMatters}
           subTitle={webDevContent?.shortDescription}
-          picture={"https://i.ibb.co/YTD3vqw0/png-Artboard-5.png"}
+          picture={
+            "https://i.ibb.co/0jLndL1J/Web-Development-Illustration-1.png"
+          }
           altText={"normal-text"}
           whyChoose={webDevContent?.WWOffer}
           extraSubTitle={webDevContent?.subTitle}
