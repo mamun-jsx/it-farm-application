@@ -33,7 +33,7 @@ const DigitalMarketing = () => {
           "Amplify Your Brand, Reach More Customers, Drive Real Results"
         }
       />
-      <main className="max-w-7xl w-11/12 mx-auto">
+      <main>
         {/* second section  */}
         <WhyChooseService
           title={digitalMarketingPage?.whyMatters}

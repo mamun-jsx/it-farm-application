@@ -22,7 +22,7 @@ export default function Login() {
       localStorage.setItem("adminToken", response.data.token);
 
       // Redirect to admin dashboard route after successful login
-      navigate("/dashboard/admin/blog-post");
+      navigate("/dashboard/admin/client-email");
     } catch (error) {
       // Show error alert if login fails
       alert(error.response?.data?.message || "Login failed");
