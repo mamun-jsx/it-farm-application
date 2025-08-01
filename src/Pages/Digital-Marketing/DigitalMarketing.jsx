@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import ServiceCard from "../../components/Service-Card/ServiceCard";
 import ServiceHero from "../../components/Service-Hero-Section/ServiceHero";
-import WhyChooseService from "../../components/Why-Choose-Service/WhyChooseService";
 import DevService from "../../components/Dev-Service-section/DevService";
 import DevProcess from "../../components/Dev-Process-section/DevProcess";
 import LoadingScreen from "../../components/Loading-Animation/LoadingScreen";
@@ -11,6 +10,7 @@ import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { digital_marketing } from "../../assets/All-Json-Apis/Services-Apis/Digital_Marketing_service";
 import { digital_marketing_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Digital-Marketing-page/digital_marketing";
 import FAQ from "../../components/FAQ/FAQ";
+import WhyThisService from "../../components/WhyThisService/WhyThisService";
 const DigitalMarketing = () => {
   const [digitalMarketing, setDigitalMarketing] = useState([]);
   const [digitalMarketingPage, setDigitalMarketingPage] = useState(null);
@@ -35,11 +35,9 @@ const DigitalMarketing = () => {
       />
       <main>
         {/* second section  */}
-        <WhyChooseService
+        <WhyThisService
           title={digitalMarketingPage?.whyMatters}
           subTitle={digitalMarketingPage?.shortDescription}
-          picture={assets?.clientVideo}
-          altText={"normal-text"}
           whyChoose={digitalMarketingPage?.WWOffer}
           extraSubTitle={digitalMarketingPage?.subTitle}
         />
