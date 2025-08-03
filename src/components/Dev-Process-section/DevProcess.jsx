@@ -16,7 +16,7 @@ const DevProcess = ({ title, process }) => {
           {/* Central vertical line */}
           <div className="absolute left-1/2 transform -translate-x-0.5 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary to-secondary hidden md:block"></div>
 
-          <div className="space-y-12">
+          <div className="space-y-5 md:space-y-0">
             {process?.map((proc, i) => {
               const isEven = i % 2 === 0;
               return (
