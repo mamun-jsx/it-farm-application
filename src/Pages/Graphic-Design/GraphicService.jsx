@@ -49,8 +49,8 @@ const GraphicService = () => {
       <WhyChooseService
         title={serviceItem?.whyChooseTitle}
         subTitle={serviceItem?.whyChooseSubHeading}
-        picture={assets.MarketingImg}
-        altText={"Marketing image"}
+        picture={serviceItem?.image}
+        altText={serviceItem?.altText}
         whyChoose={serviceItem.whyChoose}
       />
 
