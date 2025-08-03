@@ -354,6 +354,9 @@ export const digital_marketing = [
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in Conversion Rate Optimization (CRO) — the art and science of increasing the percentage of website visitors who take desired actions. Whether your goal is more sales, sign-ups, or leads, our CRO experts analyze, test, and optimize every element to maximize your ROI.",
     choseThisService: "Why CRO Matters",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754232981/Conversion-Rate-Optimization-_CRO_noh3jb.jpg",
+    altText: "cro image",
     whyChoose:
       "Driving traffic to your website is only half the battle. If your visitors don’t convert, you’re missing out on revenue. CRO focuses on improving the user experience, removing friction, and guiding visitors to complete actions—making the most of your existing traffic without increasing ad spend.",
     industryWeServ: [
@@ -431,6 +434,9 @@ export const digital_marketing = [
     shortDescription:
       "At Zaker IT Solutions (ZIS), we help businesses grow by leveraging the power of influencer marketing and affiliate marketing. Our tailored strategies connect your brand with authentic voices and performance-based partners who drive engagement, traffic, and sales.",
     choseThisService: "Why Influencer & Affiliate Marketing?",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754236076/Influencer_Marketing_Illustration_vnapfy.svg",
+    altText: "cro image",
     industryWeServ: [
       "Fashion & Beauty",
       "Health & Wellness",

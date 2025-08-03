@@ -11,6 +11,9 @@ export const graphics_design = [
     whyChooseTitle: " Why Invest in Professional Logo & Brand Identity Design?",
     whyChooseSubHeading:
       "Your logo is the face of your business. Together with a cohesive brand identity, it:",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754236911/Logo_Brand_Identity_Illustration_e1st6j.svg",
+    altText: "Logo and brand identity image",
     whyChoose: [
       "Establishes credibility and professionalism",
       "Communicates your values and mission clearly",

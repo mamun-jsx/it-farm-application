@@ -55,7 +55,7 @@ const WhyChooseService = ({
         </div>
 
         {/* Image Section */}
-        <div className="flex justify-center lg:w-1/2 w-full">
+        <div className="flex justify-center lg:w-1/3 mx-auto w-full">
           <img
             src={picture}
             alt={altText}
