@@ -215,19 +215,12 @@ export default function Form() {
                 </div>
                 <div>
                   <div className="flex">
-                    <Select defaultValue="+880">
-                      <SelectTrigger className="w-20">
-                        <SelectValue />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="+1">🇺🇸 +1</SelectItem>
-                        <SelectItem value="+880">🇧🇩 +880</SelectItem>
-                        <SelectItem value="+44">🇬🇧 +44</SelectItem>
-                      </SelectContent>
-                    </Select>
+                    <div className="flex items-center justify-center">
+                      whats App
+                    </div>
                     <Input
                       {...register("phone")}
-                      placeholder="1912-345678"
+                      placeholder="Number"
                       className="flex-1 ml-2"
                     />
                   </div>

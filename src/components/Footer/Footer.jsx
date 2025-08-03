@@ -53,30 +53,27 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             {/* Copyright and Links */}
             <div className="flex flex-col md:flex-row items-center gap-4 text-sm text-gray-400">
-              <span>© 2025 - Thrive Internet Marketing Agency</span>
+              <span>
+                © {new Date().getFullYear()} - ZAKER IT SOLUTION Marketing
+                Agency. All rights reserved.
+              </span>
+
               <div className="flex flex-wrap items-center gap-4 font-bold">
-                <Link href="#" className="hover:text-white transition-colors">
-                  Locations
-                </Link>
                 <span>/</span>
-                <Link href="#" className="hover:text-white transition-colors">
-                  Refer Thrive
-                </Link>
-                <span>/</span>
-                <Link href="#" className="hover:text-white transition-colors">
+                <Link
+                  to="/privacy-and-policy"
+                  onClick={() => scroll(0, 0)}
+                  className="hover:text-white transition-colors"
+                >
                   Terms
                 </Link>
                 <span>/</span>
-                <Link href="#" className="hover:text-white transition-colors">
+                <Link
+                  onClick={() => scroll(0, 0)}
+                  to="/terms-and-conditions"
+                  className="hover:text-white transition-colors"
+                >
                   Privacy Policy
-                </Link>
-                <span>/</span>
-                <Link href="#" className="hover:text-white transition-colors">
-                  Scam Alert
-                </Link>
-                <span>/</span>
-                <Link href="#" className="hover:text-white transition-colors">
-                  Sitemap
                 </Link>
               </div>
             </div>

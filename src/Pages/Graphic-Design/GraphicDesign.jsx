@@ -13,7 +13,7 @@ import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { graphics_design } from "../../assets/All-Json-Apis/Services-Apis/Graphics_Design_service.js";
 import { graphics_design_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Graphics-Design-Page/graphics_design_page.js";
 import FAQ from "../../components/FAQ/FAQ.jsx";
-import WhyThisService from './../../components/WhyThisService/WhyThisService';
+import WhyThisService from "./../../components/WhyThisService/WhyThisService";
 
 const GraphicDesign = () => {
   const [graphicsData, setGraphicsData] = useState([]);
@@ -44,13 +44,17 @@ const GraphicDesign = () => {
           title={graphicsPageContent?.title}
           altText={"client-images"}
           descriptions={graphicsPageContent?.companyDescription}
-          picture={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754151082/Graphic-Design-Banner_rbwtw9.png'}
+          picture={
+            "https://res.cloudinary.com/domsvgz4h/image/upload/v1754151082/Graphic-Design-Banner_rbwtw9.png"
+          }
         />
         {/* second section  */}
         <WhyThisService
           title={graphicsPageContent?.whyMatters}
           subTitle={graphicsPageContent?.shortDescription}
-          picture={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754151573/Graphic-Design-Illustration_goebiz.jpg'}
+          picture={
+            "https://res.cloudinary.com/domsvgz4h/image/upload/v1754151573/Graphic-Design-Illustration_goebiz.jpg"
+          }
           altText={"normal-text"}
           whyChoose={graphicsPageContent?.WWOffer}
           className={"lg:flex-row-reverse"}
@@ -58,7 +62,7 @@ const GraphicDesign = () => {
         />
         {/* 3rd section */}
         <DevService
-          title={"Web Development Related All Services down Below"}
+          title={"Web Graphics Design Related All Services down Below"}
           devService={graphicsPageContent?.serviceIncludes}
           picture={assets?.clientVideo}
           altText={""}

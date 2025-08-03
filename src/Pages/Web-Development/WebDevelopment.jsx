@@ -62,7 +62,7 @@ const WebDevelopment = () => {
         />
         {/* 3rd section */}
         <DevService
-          title={"Web Graphics Design Related All Services down Below"}
+          title={"Our Web Development Related All Services down Below"}
           devService={webDevContent?.serviceIncludes}
           picture={assets?.clientVideo}
           altText={""}
@@ -82,7 +82,7 @@ const WebDevelopment = () => {
             <WebDevCard item={item} key={item.id} />
           ))}
         </div>
-      <FAQ FAQ={webDevContent?.FAQ} />
+        <FAQ FAQ={webDevContent?.FAQ} />
       </main>
 
       <ReadyTOBuild
