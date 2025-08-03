@@ -1,13 +1,12 @@
-import React from "react";
 import { Link } from "react-router-dom";
 
-const DevService = ({ subTitle, title, devService, picture, altText }) => {
+const DevService = ({ subTitle, title, devService, }) => {
   return (
     <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 mt-10 md:mt-20">
       <div className="max-w-7xl mx-auto">
         {/* Header Section */}
-        <div className="text-center mb-16">
-          <h2 className="font-black text-3xl md:text-4xl lg:text-5xl mb-6">
+        <div className="text-center mb-8">
+          <h2 className="font-black text-xl md:text-2xl lg:text-3xl text-secondary">
             Our {title}
           </h2>
           {subTitle && (

@@ -9,6 +9,7 @@ import WhyChooseService from "../../components/Why-Choose-Service/WhyChooseServi
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import { web_development } from "../../assets/All-Json-Apis/Services-Apis/Web_Development_service";
 import IndustriesWeServe from "../../components/Industries-We-Serve/IndustriesWeServe";
+import WhyThisService from './../../components/WhyThisService/WhyThisService';
 
 const WebService = () => {
   const { id } = useParams();
@@ -40,13 +41,13 @@ const WebService = () => {
         headLine={serviceItem.title}
         subHeadLine={serviceItem.headline}
       />
-      <WhyChooseService
+      <WhyThisService
         title={serviceItem?.choseThisService}
         extraSubTitle={serviceItem?.benefitsOfService}
         subTitle={serviceItem?.whyChoose}
         whyChoose={serviceItem?.benefits}
-        picture={assets.clientVideo}
-        altText={"shopify-image"}
+        picture={serviceItem?.image}
+        altText={serviceItem?.altText}
       />
       <DevService
         title={serviceItem?.title}

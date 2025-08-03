@@ -1,6 +1,7 @@
 import { CheckCircle } from "lucide-react"
 
 const DevProcess = ({ title, process }) => {
+  console.log(process);
   return (
     <section className="py-16">
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
@@ -33,7 +34,7 @@ const DevProcess = ({ title, process }) => {
                       <div className="flex items-start gap-3 mb-3">
                         <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
                         <h3 className="text-lg font-bold text-secondary leading-tight">
-                          {proc?.name}
+                          {proc?.step}
                         </h3>
                       </div>
                       <p className="text-gray-600 leading-relaxed text-sm pl-8">
@@ -52,7 +53,7 @@ const DevProcess = ({ title, process }) => {
                             <div className="flex items-start gap-3 mb-3">
                               <CheckCircle className="w-6 h-6 text-primary mt-0.5 flex-shrink-0" />
                               <h3 className="text-xl font-bold text-secondary leading-tight">
-                                {proc?.name}
+                                {proc?.name} {proc?.step}
                               </h3>
                             </div>
                             <p className="text-gray-600 leading-relaxed text-base pl-9">
@@ -93,7 +94,7 @@ const DevProcess = ({ title, process }) => {
                             <div className="flex items-start gap-3 mb-3">
                               <CheckCircle className="w-6 h-6 text-primary mt-0.5 flex-shrink-0" />
                               <h3 className="text-xl font-bold text-secondary leading-tight">
-                                {proc?.name}
+                                {proc?.step} {proc?.name}
                               </h3>
                             </div>
                             <p className="text-gray-600 leading-relaxed text-base pl-9">
@@ -107,19 +108,6 @@ const DevProcess = ({ title, process }) => {
                 </div>
               );
             })}
-          </div>
-        </div>
-
-        {/* Bottom decoration */}
-        <div className="mt-16 flex justify-center">
-          <div className="flex space-x-2">
-            {[...Array(3)].map((_, i) => (
-              <div
-                key={i}
-                className="w-3 h-3 rounded-full bg-gradient-to-r from-primary to-secondary opacity-60"
-                style={{ animationDelay: `${i * 0.2}s` }}
-              ></div>
-            ))}
           </div>
         </div>
       </div>

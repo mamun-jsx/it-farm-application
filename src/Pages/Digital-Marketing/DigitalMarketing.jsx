@@ -40,6 +40,10 @@ const DigitalMarketing = () => {
           subTitle={digitalMarketingPage?.shortDescription}
           whyChoose={digitalMarketingPage?.WWOffer}
           extraSubTitle={digitalMarketingPage?.subTitle}
+          picture={
+            "https://i.ibb.co/RtPC3pG/Digtal-Marketing.png"
+          }
+          altText={"normal-text"}
         />
         {/* 3rd section */}
         <DevService

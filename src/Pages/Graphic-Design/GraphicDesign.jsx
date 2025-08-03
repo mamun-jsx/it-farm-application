@@ -1,9 +1,8 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 // import GraphicsCard from './GraphicsCard'
 import WebDevCard from "../../components/Service-Card/ServiceCard";
 import ServiceHero from "../../components/Service-Hero-Section/ServiceHero";
 import ServicePageContent from "../../components/Service-Content-section/ServicePageContent";
-import WhyChooseService from "../../components/Why-Choose-Service/WhyChooseService";
 import DevService from "../../components/Dev-Service-section/DevService";
 import DevProcess from "../../components/Dev-Process-section/DevProcess";
 import LoadingScreen from "../../components/Loading-Animation/LoadingScreen";
@@ -14,6 +13,7 @@ import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { graphics_design } from "../../assets/All-Json-Apis/Services-Apis/Graphics_Design_service.js";
 import { graphics_design_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Graphics-Design-Page/graphics_design_page.js";
 import FAQ from "../../components/FAQ/FAQ.jsx";
+import WhyThisService from './../../components/WhyThisService/WhyThisService';
 
 const GraphicDesign = () => {
   const [graphicsData, setGraphicsData] = useState([]);
@@ -44,15 +44,16 @@ const GraphicDesign = () => {
           title={graphicsPageContent?.title}
           altText={"client-images"}
           descriptions={graphicsPageContent?.companyDescription}
-          picture={assets?.TeamImg1}
+          picture={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754151082/Graphic-Design-Banner_rbwtw9.png'}
         />
         {/* second section  */}
-        <WhyChooseService
+        <WhyThisService
           title={graphicsPageContent?.whyMatters}
           subTitle={graphicsPageContent?.shortDescription}
-          picture={assets?.clientVideo}
+          picture={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754151573/Graphic-Design-Illustration_goebiz.jpg'}
           altText={"normal-text"}
           whyChoose={graphicsPageContent?.WWOffer}
+          className={"lg:flex-row-reverse"}
           extraSubTitle={graphicsPageContent?.subTitle}
         />
         {/* 3rd section */}

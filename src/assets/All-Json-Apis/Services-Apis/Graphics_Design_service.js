@@ -3,6 +3,7 @@
 export const graphics_design = [
   {
     id: "logo-&-brand",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754152082/branding-logo-design-icon_xojkbr.svg",
     title: " Logo & Brand Identity Design Services",
     headline: "Build a Strong, Memorable Brand Identity That Lasts",
     shortDescription:
@@ -79,6 +80,7 @@ export const graphics_design = [
   },
   {
     id: "marketing-collateral",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754152623/collateral_b3xwye.svg",
     title: "Marketing Collateral Design Services",
     headline: "Professional Marketing Materials That Elevate Your Brand",
     shortDescription:
@@ -155,6 +157,7 @@ export const graphics_design = [
   },
   {
     id: "social-media-graphics",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754152731/share-arrow_qyy2ky.svg",
     title: "Social Media Graphics Design Services",
     headline: "Engage Your Audience with Stunning Social Media Visuals",
     shortDescription:
@@ -230,7 +233,8 @@ export const graphics_design = [
   },
   {
     id: "packaging-&-label",
-    title: " Packaging & Label Design Services",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754152972/packaging_fovjhr.svg",
+    title: "Packaging & Label Design Services",
     headline: "Attractive Packaging That Sells and Builds Trust",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in creative packaging and label design that not only protects your product but also captivates your customers. Our designs combine aesthetics and functionality to help your products stand out on the shelf and inspire brand loyalty.",
@@ -305,6 +309,7 @@ export const graphics_design = [
   },
   {
     id: "motion-graphics",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754153145/motion-graphics_dremh2.svg",
     title: "Motion Graphics Design Services",
     headline: "Bring Your Brand to Life with Stunning Motion Graphics",
     shortDescription:

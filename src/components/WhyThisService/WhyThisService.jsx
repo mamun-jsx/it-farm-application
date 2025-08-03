@@ -1,10 +1,11 @@
 import { CheckCircle2 } from "lucide-react"
-import { Card, CardContent } from "../ui/card";
 
 export default function WhyThisService({
   title,
   subTitle,
   whyChoose = [],
+  picture,
+  altText,
   extraSubTitle,
   className,
 }) {
@@ -14,25 +15,36 @@ export default function WhyThisService({
       aria-labelledby="why-choose-title"
     >
       <div
-        className={`flex flex-col ${className} items-center gap-12 lg:gap-20`}
+        className={`flex flex-col items-center gap-12 lg:gap-20`}
       >
         {/* Header Content */}
-        <div className="leading-relaxed w-full text-center max-w-4xl">
-          <h2
-            id="why-choose-title"
-            className="font-extrabold text-4xl md:text-5xl lg:text-6xl text-foreground mb-4 md:mb-6 tracking-tight"
-          >
-            {title}
-          </h2>
-          <p className="text-muted-foreground text-lg md:text-xl leading-relaxed mb-6 md:mb-8">
-            {subTitle}
-          </p>
-          {extraSubTitle && (
-            <p
-              className="text-foreground text-base md:text-lg font-medium leading-relaxed"
-              dangerouslySetInnerHTML={{ __html: extraSubTitle }}
+        <div className={`leading-relaxed flex flex-col lg:flex-row ${className} items-center gap-8 lg:gap-12`}>
+          {/* Content */}
+          <div className="lg:w-1/2 w-full">
+            <h2
+              id="why-choose-title"
+              className="font-black text-xl md:text-3xl text-secondary mb-5"
+            >
+              {title}
+            </h2>
+            <p className="text-muted-foreground text-lg md:text-xl leading-relaxed mb-6 md:mb-8">
+              {subTitle}
+            </p>
+            {extraSubTitle && (
+              <p
+                className="text-foreground text-base md:text-lg font-medium leading-relaxed"
+                dangerouslySetInnerHTML={{ __html: extraSubTitle }}
+              />
+            )}
+          </div>
+          {/* Image Div */}
+          <div className="flex justify-center lg:w-1/2 w-full">
+            <img
+              src={picture}
+              alt={altText}
+              className="rounded-lg w-full max-w-md md:max-w-full object-cover"
             />
-          )}
+          </div>
         </div>
 
         {/* Why Choose Grid */}

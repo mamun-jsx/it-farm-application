@@ -3,6 +3,10 @@
 export const digital_marketing = [
   {
     id: "pay-per-click",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754206529/Pay-Per-Click-Advertising-_PPC_-Banner_hlfsg8.png",
+    altText: "Pay-Per-Click Advertising",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754195683/PPC_Icon_k8lnbe.svg",
     title: " Pay-Per-Click Advertising (PPC) Services",
     headline: "Get Instant Traffic and Maximize ROI with Expert PPC Campaigns",
     shortDescription:
@@ -78,11 +82,15 @@ export const digital_marketing = [
   },
   {
     id: "seo",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754197205/seo_hjmthf.svg",
     title: "Search Engine Optimization (SEO) Services",
     headline: "Get Found. Get Ranked. Get Results.",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we help your business dominate search results and drive consistent, high-quality traffic to your website. Our SEO services are designed to increase your visibility on Google, attract the right audience, and convert clicks into customers.",
     choseThisService: "Why SEO Matters More Than Ever",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754207688/Search-Engine-Optimization-_SEO_tgag4c.png",
+    altText: "Search Engine Optimization",
     industryWeServ: [
       "🛒 eCommerce Stores",
       "🧑‍⚕️ Health & Wellness Businesses",
@@ -157,13 +165,18 @@ export const digital_marketing = [
   },
   {
     id: "content-marketing",
-    title: " Content Marketing Services",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754197319/content-marketing-management_vnu8jy.svg",
+    title: "Content Marketing Services",
     headline: "Engage Your Audience with Powerful, Results-Driven Content.",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we create compelling content marketing strategies that attract, educate, and convert your target audience. Whether you need blog posts, articles, infographics, or video scripts, our expert content team crafts high-quality content that builds trust and drives business growth.",
     choseThisService: "Why Content Marketing?",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754209217/Content-Marketing-Illustration_hocffv.png",
+    altText: "Content Marketing",
     whyChoose:
       "Content is king in the digital world. Well-crafted content helps you:",
+
     industryWeServ: [
       "Technology & SaaS",
       "Healthcare & Wellness",
@@ -247,8 +260,12 @@ export const digital_marketing = [
   },
   {
     id: "email-marketing",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754197700/email-marketing_s4ilgv.svg",
     title: "Email Marketing Services",
     headline: "Connect, Engage, and Convert with Powerful Email Campaigns.",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754210305/Email-Marketing-Illustration_z0xzvw.svg",
+    altText: "Email Marketing",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we design and execute effective email marketing campaigns that nurture leads, retain customers, and drive revenue. Whether you want to welcome new subscribers, promote products, or run personalized automation, our email marketing experts deliver messages that get opened and acted upon.",
     choseThisService: "Why Email Marketing?",
@@ -331,6 +348,7 @@ export const digital_marketing = [
   },
   {
     id: "cro",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754198028/CRO_wmuq2h.svg",
     title: "Conversion Rate Optimization (CRO) Services",
     headline: "Turn More Visitors into Customers with Expert CRO Strategies",
     shortDescription:
@@ -406,6 +424,7 @@ export const digital_marketing = [
   },
   {
     id: " influencer&affiliatemarketing",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754198502/affiliate-marketing_d5i7z9.png",
     title: "Influencer & Affiliate Marketing Services",
     headline:
       "Amplify Your Brand with Trusted Influencers and Strategic Partnerships",
@@ -502,6 +521,7 @@ export const digital_marketing = [
   },
   {
     id: " onlinereputationmanagement",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754198638/feedback_7732485_bohr3w.png",
     title: "Online Reputation Management Services",
     headline: "Protect and Enhance Your Brand’s Online Image",
     shortDescription:

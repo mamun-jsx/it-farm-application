@@ -47,8 +47,8 @@ const DigitalMarketingService = () => {
       <WhyChooseService
         subTitle={serviceItem?.whyChoose}
         title={serviceItem?.choseThisService}
-        picture={assets.clientVideo}
-        altText={"client-video"}
+        picture={serviceItem?.image}
+        altText={serviceItem?.altText}
         whyChoose={serviceItem?.benefits}
         extraSubTitle={serviceItem?.benefitsT}
       />

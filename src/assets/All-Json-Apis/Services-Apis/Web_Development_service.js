@@ -3,7 +3,7 @@
 export const web_development = [
   {
     id: "shopify",
-    icon: 'https://res.cloudinary.com/domsvgz4h/image/upload/v1753985704/shopify_uypcsb.svg',
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1753985704/shopify_uypcsb.svg",
     title: "Shopify Development Services",
     headline: "Build Your Dream Online Store with Zaker IT Solutions",
     shortDescription:
@@ -18,6 +18,9 @@ export const web_development = [
       "Mobile-responsive design",
       "SEO-friendly architecture",
     ],
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754153368/setup-shopify-store_hkzhbc.png",
+    altText: "shopify-image",
     industryWeServ: [
       "Fashion & Apparel",
       "Electronics & Gadgets",
@@ -95,7 +98,7 @@ export const web_development = [
   },
   {
     id: "wordpress",
-    icon: 'https://res.cloudinary.com/domsvgz4h/image/upload/v1753985982/wordpress_tgfiag.svg',
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1753985982/wordpress_tgfiag.svg",
     title: "WordPress Development Services",
     headline: "Custom, Scalable, SEO-Friendly WordPress Websites That Perform",
     shortDescription:
@@ -104,6 +107,9 @@ export const web_development = [
     whyChoose:
       "WordPress powers over 43% of all websites—and for good reason. It’s flexible, scalable, easy to manage, and SEO-ready. With thousands of plugins, themes, and integrations, WordPress is the perfect platform for businesses that want control, speed, and growth.",
     benefitsOfService: "Benefits of Our WordPress Development Services",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754192804/Worpress-Banner_kzbltw.png",
+    altText: "wordpress-image",
     benefits: [
       "Open source and cost-effective platform",
       "Customizable themes and scalable architecture",
@@ -191,7 +197,7 @@ export const web_development = [
   },
   {
     id: "web-flow",
-    icon: 'https://res.cloudinary.com/domsvgz4h/image/upload/v1753986077/webflow_h7m2bf.svg',
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1753986077/webflow_h7m2bf.svg",
     title: "Webflow Development Services",
     headline: "Build Stunning, Responsive Websites Without Limits",
     shortDescription:
@@ -199,6 +205,9 @@ export const web_development = [
     choseThisService: "Why Choose Webflow?",
     whyChoose:
       "Webflow combines the flexibility of custom web design with the ease of a no-code platform. It offers:",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754195067/Webflow-Banner_zxvjib.png",
+    altText: "webflow-image",
     benefits: [
       "Visually-driven website building",
       "Clean, semantic, SEO-friendly code",
@@ -278,7 +287,7 @@ export const web_development = [
   },
   {
     id: "laravel-website",
-    icon: 'https://res.cloudinary.com/domsvgz4h/image/upload/v1753986168/Laravel_mafqnm.svg',
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1753986168/Laravel_mafqnm.svg",
     title: "Laravel Website Development Services",
     headline: "Build Robust, Scalable, and Secure Websites with Laravel",
     shortDescription:
@@ -286,6 +295,9 @@ export const web_development = [
     choseThisService: "Why Choose Laravel for Your Website?",
     whyChoose:
       "Laravel is one of the most popular PHP frameworks thanks to its elegant syntax, powerful features, and developer-friendly tools. It helps build websites that are:",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754194664/Laravel-Banner_ndxczq.png",
+    altText: "laravel-image",
     benefits: [
       "Highly scalable and flexible",
       "Secure with built-in protection against common vulnerabilities",

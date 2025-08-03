@@ -5,7 +5,6 @@ import { Link } from "react-router-dom";
 const ServiceCard = ({ item, basePath = "web-development" }) => {
   const { id, title, headline, shortDescription, icon } = item || {};
   const linkTo = `/${basePath}/${id}`;
-  console.log(icon)
 
   return (
     <div className="group bg-white rounded-xl border border-gray-200 p-6 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
