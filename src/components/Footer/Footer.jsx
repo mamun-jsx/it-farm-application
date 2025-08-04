@@ -82,7 +82,7 @@ export default function Footer() {
       </div>
 
       {/* Accessibility Button - Bottom Left */}
-      <div className="fixed bottom-0 left-0">
+      <div className="fixed bottom-0 left-0 hidden lg:block">
         <CircularSocialMenu />
       </div>
 
