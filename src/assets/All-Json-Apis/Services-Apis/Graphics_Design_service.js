@@ -91,6 +91,9 @@ export const graphics_design = [
     whyChooseTitle: "Why Quality Marketing Collateral Matters?",
     whyChooseSubHeading:
       "Well-designed marketing materials are essential tools that:",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754248019/Pay-Per-Click-Advertising-_PPC_-Banner_c0q9y7.png",
+    altText: "Marketing Collateral Design Services image",
     industryWeServ: [
       "Corporate & Small Business",
       "Retail & E-commerce",

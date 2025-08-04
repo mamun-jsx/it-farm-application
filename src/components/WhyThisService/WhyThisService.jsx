@@ -15,7 +15,7 @@ export default function WhyThisService({
       aria-labelledby="why-choose-title"
     >
       <div
-        className={`flex flex-col items-center gap-12 lg:gap-20`}
+        className={`flex flex-col items-center gap-5 lg:gap-8`}
       >
         {/* Header Content */}
         <div className={`leading-relaxed flex flex-col lg:flex-row ${className} items-center gap-8 lg:gap-12`}>
