@@ -85,7 +85,7 @@ const IndustriesWeServe = ({ items }) => {
         <Link to={"/contact-us"}>
           <button
             onClick={() => scrollTo(0, 0)}
-            className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 cursor-pointer"
+            className="inline-flex animate-bounce items-center gap-2 bg-primary text-white font-semibold px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 cursor-pointer"
           >
             Get Started Todays
             <svg
