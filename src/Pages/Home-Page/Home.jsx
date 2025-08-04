@@ -15,13 +15,14 @@ const Home = () => {
   return (
     <section>
       <HomeHero />
-      <ReviewSection/>
+      <ReviewSection />
       <ClientResult />
       <WhatOurClientSay />
       <ServiceArea />
       <CallTOAction />
-      <BlogSection/>
+      <BlogSection />
       <EmailCollect />
+     
     </section>
   );
 };

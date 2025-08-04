@@ -13,10 +13,10 @@ const ServiceArea = () => {
         Our Digital Service Expertise
       </h2>
       <p className="md:text-center max-w-4xl mx-auto  p-1 md:p-2">
-        Thrive offers data-driven digital marketing solutions that get you
-        results that matter. From small startups to enterprise-level brands, our
-        B2C and B2B internet marketing agency brings the tools, technology and
-        talent needed to deliver real business growth.
+        Zaker It Solution offers data-driven digital marketing solutions that
+        get you results that matter. From small startups to enterprise-level
+        brands, our B2C and B2B internet marketing agency brings the tools,
+        technology and talent needed to deliver real business growth.
       </p>
 
       <main className="w-full my-10 grid grid-cols-1 md:grid-cols-3 gap-6">

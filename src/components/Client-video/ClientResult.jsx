@@ -18,8 +18,8 @@ const ClientResult = () => {
         <div className="">
           <br />
           <p>
-            Thrive Internet Marketing Agency is an industry-leading digital
-            marketing service provider that delivers performance-driven
+            Zaker-It-Solution Internet Marketing Agency is an industry-leading
+            digital marketing service provider that delivers performance-driven
             marketing strategies. We have generated{" "}
             <strong>+2.4M conversions for SEO clients</strong> and over{" "}
             <strong> $14.6 million in revenue for eCommerce businesses</strong>
@@ -95,9 +95,9 @@ const ClientResult = () => {
           </div>
         </div>
         <div className="flex justify-center mt-8 text-lg md:text-xl">
-          <button className="cursor-pointer bg-[#04622E] text-white font-bold rounded-full px-5 py-3 hover:bg-black hover:border-2 hover:border-transparent hover:text-white transition- duration-300">
+          {/* <button className="cursor-pointer bg-[#04622E] text-white font-bold rounded-full px-5 py-3 hover:bg-black hover:border-2 hover:border-transparent hover:text-white transition- duration-300">
             WORK WITH A TRUSTED MARKETING AGENCY
-          </button>
+          </button> */}
         </div>
       </main>
     </section>
