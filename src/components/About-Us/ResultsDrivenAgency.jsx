@@ -72,19 +72,21 @@ export default function ResultsDrivenAgency() {
           {services.map((service, index) => (
             <div key={index} className="text-center">
               {/* Icon */}
-              <div className="w-16 h-16 md:w-20 md:h-20 mx-auto mb-4 md:mb-6 bg-gray-200/50 rounded-md flex items-center justify-center">
-                <div className="text-2xl md:text-3xl text-white">
-                  {service.icon}
-                </div>
+              <div>
+                <div className="text-2xl md:text-3xl text-white"></div>
               </div>
 
               {/* Title */}
-              <h3 className="text-lg md:text-xl font-black text-[#04622E] mb-3 md:mb-4 underline decoration-lime-700/80 decoration-2 underline-offset-2 hover:text-lime-700/90 transition-colors cursor-pointer">
+              <h3 className="text-lg  md:text-xl font-black text-[#04622E] mb-3 md:mb-4 text-left">
+                <span className="border-1 mr-2 border-black rounded-full p-1">
+                  {" "}
+                  {service.icon}{" "}
+                </span>
                 {service.title}
               </h3>
 
               {/* Description */}
-              <p className="text-sm md:text-base text-gray-600 leading-relaxed">
+              <p className="text-sm md:text-base text-gray-600 leading-relaxed text-left">
                 {service.description}
               </p>
             </div>
