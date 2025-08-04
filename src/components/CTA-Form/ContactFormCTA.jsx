@@ -44,7 +44,7 @@ export default function ContactFormCTA() {
       {!isFormOpen && (
         <Button
           onClick={toggleForm}
-          className="fixed bottom-28 right-4 flex  items-center gap-3 bg-transparent hover:bg-transparent z-50"
+          className="fixed bottom-10 right-4 flex  items-center gap-3 bg-transparent hover:bg-transparent z-50"
         >
           <span className="bg-[#04622E] hover:bg-black text-white text-sm px-2 py-1 rounded-md rounded-br-none -mt-4 relative -mr-7">
             Get your free proposal!

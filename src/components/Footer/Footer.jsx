@@ -2,8 +2,11 @@ import { Heart } from "lucide-react";
 import { Link } from "react-router-dom";
 import CircularSocialMenu from "../Menu/SocialMenu";
 import ContactFormCTA from "../CTA-Form/ContactFormCTA";
+import { navItems } from './../Menu/NavBar';
 
 export default function Footer() {
+  const footerItems = navItems
+  console.log(footerItems);
   const cities = [
     // Column 1
     ["ARLINGTON", "ATLANTA", "AUSTIN", "BALTIMORE", "CHICAGO"],

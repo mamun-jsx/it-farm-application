@@ -19,7 +19,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 
 // Navigation data structure with different layouts
-const navItems = [
+export const navItems = [
   {
     name: "SERVICES",
     href: "/services",
@@ -90,10 +90,10 @@ const navItems = [
               name: "Influencer & Affiliate Marketing",
               href: "/digital-marketing/%20influencer&affiliatemarketing",
             },
-            {
-              name: "Online Reputation Management",
-              href: "/%20onlinereputationmanagement",
-            },
+            // {
+            //   name: "Online Reputation Management",
+            //   href: "/%20onlinereputationmanagement",
+            // },
           ],
         },
         {
@@ -185,47 +185,47 @@ const navItems = [
       ],
     },
   },
-  {
-    name: "LOCAL",
-    href: "/local",
-    layout: "promotional", // Changed from "simple" to "promotional"
-    dropdown: {
-      promotional: {
-        title: "Dominate Local Search",
-        subtitle:
-          "Get found by customers in your area with our proven local SEO strategies",
-        cta: {
-          text: "Get Local SEO Audit",
-          href: "/coming-soon",
-        },
-        features: [
-          "✓ Google My Business optimization",
-          "✓ Local citation building",
-          "✓ Review management included",
-        ],
-      },
-      columns: [
-        {
-          title: "Local SEO Services",
-          links: [
-            { name: "Google My Business", href: "/coming-soon" },
-            { name: "Local Citations", href: "/coming-soon" },
-            { name: "Review Management", href: "/coming-soon" },
-            { name: "Local Content Strategy", href: "/coming-soon" },
-          ],
-        },
-        {
-          title: "Location Marketing",
-          links: [
-            { name: "City Landing Pages", href: "/coming-soon" },
-            { name: "Service Area Pages", href: "/coming-soon" },
-            { name: "Local Link Building", href: "/coming-soon" },
-            { name: "Local PPC Campaigns", href: "/coming-soon" },
-          ],
-        },
-      ],
-    },
-  },
+  // {
+  //   name: "LOCAL",
+  //   href: "/local",
+  //   layout: "promotional", // Changed from "simple" to "promotional"
+  //   dropdown: {
+  //     promotional: {
+  //       title: "Dominate Local Search",
+  //       subtitle:
+  //         "Get found by customers in your area with our proven local SEO strategies",
+  //       cta: {
+  //         text: "Get Local SEO Audit",
+  //         href: "/coming-soon",
+  //       },
+  //       features: [
+  //         "✓ Google My Business optimization",
+  //         "✓ Local citation building",
+  //         "✓ Review management included",
+  //       ],
+  //     },
+  //     columns: [
+  //       {
+  //         title: "Local SEO Services",
+  //         links: [
+  //           { name: "Google My Business", href: "/coming-soon" },
+  //           { name: "Local Citations", href: "/coming-soon" },
+  //           { name: "Review Management", href: "/coming-soon" },
+  //           { name: "Local Content Strategy", href: "/coming-soon" },
+  //         ],
+  //       },
+  //       {
+  //         title: "Location Marketing",
+  //         links: [
+  //           { name: "City Landing Pages", href: "/coming-soon" },
+  //           { name: "Service Area Pages", href: "/coming-soon" },
+  //           { name: "Local Link Building", href: "/coming-soon" },
+  //           { name: "Local PPC Campaigns", href: "/coming-soon" },
+  //         ],
+  //       },
+  //     ],
+  //   },
+  // },
   {
     name: "RESULTS",
     href: "/results",
@@ -302,17 +302,18 @@ const navItems = [
     name: "ABOUT",
     href: "/about-us",
     layout: "simple", // Simple list like LOCAL
-    dropdown: {
-      links: [
-        { name: "Our Story", href: "/coming-soon" },
-        { name: "Our Team", href: "/coming-soon" },
-        { name: "Careers", href: "/coming-soon" },
-        { name: "Culture & Values", href: "/coming-soon" },
-        { name: "Blog", href: "/all-blogs" },
-        { name: "Contact Us", href: "/contact-us" },
-      ],
-    },
+    // dropdown: {
+    //   links: [
+    //     { name: "Our Story", href: "/coming-soon" },
+    //     { name: "Our Team", href: "/coming-soon" },
+    //     { name: "Careers", href: "/coming-soon" },
+    //     { name: "Culture & Values", href: "/coming-soon" },
+    //     { name: "Blog", href: "/all-blogs" },
+    //     // { name: "Contact Us", href: "/contact-us" },
+    //   ],
+    // },
   },
+  { name: "BLOG", href: "/all-blogs" },
   {
     name: "CONTACT",
     href: "/contact-us",
@@ -456,9 +457,8 @@ const DesktopNavItem = ({ item }) => {
         </div>
       </DropdownMenuTrigger>
       <DropdownMenuContent
-        className={`mx-auto p-8 ${
-          item.layout === "simple" ? "w-auto" : "w-screen"
-        }`}
+        className={`mx-auto p-8 ${item.layout === "simple" ? "w-auto" : "w-screen"
+          }`}
         align="start"
         sideOffset={0}
         onOpenAutoFocus={(e) => e.preventDefault()}
@@ -470,67 +470,67 @@ const DesktopNavItem = ({ item }) => {
 };
 
 // Search Component
-const SearchComponent = () => {
-  const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState("");
+// const SearchComponent = () => {
+//   const [isSearchOpen, setIsSearchOpen] = useState(false);
+//   const [searchQuery, setSearchQuery] = useState("");
 
-  const handleSearch = (e) => {
-    e.preventDefault();
-    if (searchQuery.trim()) {
-      // Handle search functionality here
-      console.log("Searching for:", searchQuery);
-      // You can redirect to search results page or perform search
-      window.location.href = `/search?q=${encodeURIComponent(searchQuery)}`;
-    }
-  };
+//   const handleSearch = (e) => {
+//     e.preventDefault();
+//     if (searchQuery.trim()) {
+//       // Handle search functionality here
+//       console.log("Searching for:", searchQuery);
+//       // You can redirect to search results page or perform search
+//       window.location.href = `/search?q=${encodeURIComponent(searchQuery)}`;
+//     }
+//   };
 
-  return (
-    <div className="relative">
-      {/* Search Button - Always visible */}
-      <button
-        onClick={() => setIsSearchOpen(!isSearchOpen)}
-        className="flex items-center justify-center w-10 h-10 bg-primary hover:bg-primary/90 cursor-pointer text-white rounded-full transition-colors duration-200"
-      >
-        <Search className="h-5 w-5" />
-      </button>
+//   return (
+//     <div className="relative">
+//       {/* Search Button - Always visible */}
+//       <button
+//         onClick={() => setIsSearchOpen(!isSearchOpen)}
+//         className="flex items-center justify-center w-10 h-10 bg-primary hover:bg-primary/90 cursor-pointer text-white rounded-full transition-colors duration-200"
+//       >
+//         <Search className="h-5 w-5" />
+//       </button>
 
-      {/* Search Input - Appears below button */}
-      {isSearchOpen && (
-        <div className="absolute top-12 right-0 z-50 bg-white shadow-lg rounded-md border border-gray-200 p-2">
-          <form onSubmit={handleSearch} className="flex items-center">
-            <div className="relative">
-              <input
-                type="text"
-                placeholder="Search this website"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-64 px-4 py-2 pr-12 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
-                autoFocus
-                onBlur={() => {
-                  // Close search if clicking outside and no query
-                  setTimeout(() => {
-                    if (!searchQuery.trim()) {
-                      setIsSearchOpen(false);
-                    }
-                  }, 150);
-                }}
-              />
-              <button
-                type="submit"
-                className="absolute right-1 top-1 bottom-1 px-3 bg-green-600 hover:bg-green-700 text-white rounded-md transition-colors duration-200"
-              >
-                <Search className="h-4 w-4" />
-              </button>
-            </div>
-          </form>
-        </div>
-      )}
-    </div>
-  );
-};
+//       {/* Search Input - Appears below button */}
+//       {isSearchOpen && (
+//         <div className="absolute top-12 right-0 z-50 bg-white shadow-lg rounded-md border border-gray-200 p-2">
+//           <form onSubmit={handleSearch} className="flex items-center">
+//             <div className="relative">
+//               <input
+//                 type="text"
+//                 placeholder="Search this website"
+//                 value={searchQuery}
+//                 onChange={(e) => setSearchQuery(e.target.value)}
+//                 className="w-64 px-4 py-2 pr-12 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
+//                 autoFocus
+//                 onBlur={() => {
+//                   // Close search if clicking outside and no query
+//                   setTimeout(() => {
+//                     if (!searchQuery.trim()) {
+//                       setIsSearchOpen(false);
+//                     }
+//                   }, 150);
+//                 }}
+//               />
+//               <button
+//                 type="submit"
+//                 className="absolute right-1 top-1 bottom-1 px-3 bg-green-600 hover:bg-green-700 text-white rounded-md transition-colors duration-200"
+//               >
+//                 <Search className="h-4 w-4" />
+//               </button>
+//             </div>
+//           </form>
+//         </div>
+//       )}
+//     </div>
+//   );
+// };
 
 // Mobile Navigation Item Component
-const MobileNavItem = ({ item, isOpen, onToggle }) => {
+const MobileNavItem = ({ item, isOpen, onToggle, closeMenu }) => {
   return (
     <div className="border-b border-gray-200">
       {item.dropdown ? (
@@ -541,16 +541,14 @@ const MobileNavItem = ({ item, isOpen, onToggle }) => {
           >
             <span className="font-medium">{item.name}</span>
             <ChevronRight
-              className={`h-5 w-5 transition-transform duration-200 ${
-                isOpen ? "rotate-90" : ""
-              }`}
+              className={`h-5 w-5 transition-transform duration-200 ${isOpen ? "rotate-90" : ""
+                }`}
             />
           </button>
 
           <div
-            className={`overflow-hidden transition-all duration-300 ${
-              isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
-            }`}
+            className={`overflow-hidden transition-all duration-300 ${isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+              }`}
           >
             <div className="bg-gray-50 px-4 py-2">
               {item.layout === "simple" ? (
@@ -558,6 +556,7 @@ const MobileNavItem = ({ item, isOpen, onToggle }) => {
                   {item.dropdown.links.map((link, linkIndex) => (
                     <li key={linkIndex}>
                       <Link
+                        onClick={closeMenu}
                         to={link.href}
                         className="text-sm text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-1 pl-2"
                       >
@@ -585,13 +584,14 @@ const MobileNavItem = ({ item, isOpen, onToggle }) => {
                   </div>
                   {item.dropdown.columns.map((column, columnIndex) => (
                     <div key={columnIndex} className="mb-4 last:mb-0">
-                      <h4 className="text-sm font-semibold text-gray-900 mb-2">
+                      <Link onClick={closeMenu} to={column.url} className="text-sm font-semibold text-gray-900 mb-2">
                         {column.title}
-                      </h4>
+                      </Link>
                       <ul className="space-y-1">
                         {column.links.map((link, linkIndex) => (
                           <li key={linkIndex}>
                             <Link
+                              onClick={closeMenu}
                               to={link.href}
                               className="text-sm text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-1 pl-2"
                             >
@@ -613,6 +613,7 @@ const MobileNavItem = ({ item, isOpen, onToggle }) => {
                       {column.links.map((link, linkIndex) => (
                         <li key={linkIndex}>
                           <Link
+                            onClick={closeMenu}
                             to={link.href}
                             className="text-sm text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-1 pl-2"
                           >
@@ -635,12 +636,13 @@ const MobileNavItem = ({ item, isOpen, onToggle }) => {
           </div>
         </>
       ) : (
-        <a
-          href={item.href}
+        <Link
+          onClick={closeMenu}
+          to={item.href}
           className="block px-4 py-3 text-gray-700 hover:text-blue-600 hover:bg-gray-50 transition-colors duration-200 font-medium"
         >
           {item.name}
-        </a>
+        </Link>
       )}
     </div>
   );
@@ -663,6 +665,9 @@ export default function Navbar() {
     if (!isMobileMenuOpen) {
       setMobileDropdowns({});
     }
+  };
+  const closeMobileMenu = () => {
+    setIsMobileMenuOpen(false);
   };
 
   return (
@@ -696,7 +701,7 @@ export default function Navbar() {
             </a>
 
             {/* Search Component */}
-            <SearchComponent />
+            {/* <SearchComponent /> */}
           </div>
 
           {/* Mobile menu button */}
@@ -717,11 +722,10 @@ export default function Navbar() {
 
       {/* Mobile Navigation Menu */}
       <div
-        className={`md:hidden bg-white border-t border-gray-200 transition-all duration-300 ${
-          isMobileMenuOpen
-            ? "max-h-screen opacity-100"
-            : "max-h-0 opacity-0 overflow-hidden"
-        }`}
+        className={`md:hidden bg-white border-t border-gray-200 transition-all duration-300 ${isMobileMenuOpen
+          ? "max-h-screen opacity-100"
+          : "max-h-0 opacity-0 overflow-hidden"
+          }`}
       >
         {/* Mobile Phone and Search */}
         <div className="px-4 py-3 border-b border-gray-200 bg-gray-50">
@@ -733,7 +737,7 @@ export default function Navbar() {
               <Phone className="h-4 w-4 mr-2" />
               <span className="font-medium">843-353-6383</span>
             </Link>
-            <SearchComponent />
+            {/* <SearchComponent /> */}
           </div>
         </div>
 
@@ -744,6 +748,7 @@ export default function Navbar() {
               item={item}
               isOpen={mobileDropdowns[index]}
               onToggle={() => item.dropdown && toggleMobileDropdown(index)}
+              closeMenu={closeMobileMenu}
             />
           ))}
         </div>

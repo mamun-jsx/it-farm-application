@@ -11,7 +11,6 @@ const AboutUs = () => {
       <ReviewSection />
       <RelationshipsResultsSection />
       <ResultsDrivenAgency />
-      <ThriveHeader />
     </section>
   );
 }
