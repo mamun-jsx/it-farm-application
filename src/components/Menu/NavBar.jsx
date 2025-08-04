@@ -671,7 +671,7 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="bg-white shadow-md relative">
+    <nav className="bg-white shadow-md static top-0 z-50">
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
         <div className="flex justify-between items-center py-5">
           {/* Logo */}

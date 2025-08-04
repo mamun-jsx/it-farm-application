@@ -34,7 +34,7 @@ const DevProcess = ({ title, process }) => {
                       <div className="flex items-start gap-3 mb-3">
                         <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
                         <h3 className="text-lg font-bold text-secondary leading-tight">
-                          {proc?.step}
+                          {proc?.step} {proc?.name}
                         </h3>
                       </div>
                       <p className="text-gray-600 leading-relaxed text-sm pl-8">
