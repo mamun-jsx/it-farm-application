@@ -38,7 +38,7 @@ const IndustriesWeServe = ({ items }) => {
         {items?.map((item, i) => (
           <div
             key={i}
-            className="group relative bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-2xl hover:border-gray-200 transition-all duration-300 hover:-translate-y-2 overflow-hidden"
+            className="group relative bg-white rounded-2xl p-6 shadow-sm border border-gray-100   overflow-hidden"
           >
             {/* Decorative gradient bar */}
             <div
@@ -50,7 +50,7 @@ const IndustriesWeServe = ({ items }) => {
             {/* Decorative circle */}
             <div className="relative mb-4">
               <div
-                className={`w-16 h-16 rounded-full bg-gradient-to-br ${getColorClasses(
+                className={`w-16 h-16 rounded-full animate-pulse bg-gradient-to-br ${getColorClasses(
                   i
                 )} opacity-10 group-hover:opacity-20 transition-opacity duration-300`}
               />
