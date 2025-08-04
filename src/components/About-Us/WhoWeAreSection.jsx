@@ -13,7 +13,8 @@ export default function WhoWeAreSection() {
               Who We Are
             </h2>
             <p className="text-lg md:text-xl text-white/90 leading-relaxed">
-              Your Trusted Digital Marketing Partner
+              Turning ideas into innovation. Tech isn’t just what we do—it’s who
+              we are.
             </p>
           </div>
 

@@ -56,15 +56,23 @@ export default function ResultsDrivenAgency() {
         {/* Header Section */}
         <div className="text-center mb-12 md:mb-16">
           <h2 className="text-3xl font-black text-stone-700 mb-5">
-            We're a Results-Driven Digital Marketing Agency
+            📍Our Mission and 🌍 Our Vision
           </h2>
           <p className="text-base text-stone-600 max-w-4xl mx-auto leading-relaxed">
-            At <span className="text-[#04622E] font-medium">Thrive</span>, we
-            take a strategy-first approach to show you real results. Our digital
-            marketing team goes above and beyond to ensure our web marketing
-            campaigns do not just drum up new business for our clients but also
-            support sustainable success.
+            To empower businesses with smart, affordable, and future-proof
+            technology. And To be the go-to digital force for innovation-led
+            transformation—locally and globally.
           </p>
+          <h2 className="my-2 text-black font-semibold">
+            💡 What Makes Us Different?
+          </h2>
+          <ul className="flex flex-wrap md:flex-nowrap gap-1">
+            <li>💻 Custom-built tech solutions</li>
+            <li>🚀 Scalable strategies that grow with you</li>
+            <li>🧠 AI-driven innovation</li>
+            <li>⏱️ Lightning-fast delivery</li>
+            <li>🔐 Total transparency & security</li>
+          </ul>
         </div>
 
         {/* Services Grid */}

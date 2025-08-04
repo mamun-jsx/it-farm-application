@@ -6,10 +6,10 @@ export default function MarketingApproach() {
     <section className="py-12">
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 text-center space-y-10">
         <p className="text-lg md:text-xl text-gray-700 max-w-3xl mx-auto">
-          Thrive Internet Marketing Agency is an award-winning digital marketing
-          company that offers a full spectrum of data-driven web marketing
-          services. We develop growth-oriented online marketing campaigns that
-          make a positive impact on businesses.
+          We are a next-gen IT agency built for the bold, the visionary, and the
+          digital-first. At <span className="text-md text-green-900 font-extrabold uppercase">zaker-it-solutions</span> we don’t just build websites,
+          apps, or designs—we build experiences that solve problems and spark
+          growth.
         </p>
 
         {/* Three-Column Feature Icons */}

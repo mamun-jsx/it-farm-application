@@ -11,30 +11,24 @@ export default function RelationshipsResultsSection() {
             <span className="text-green-700">Relationships and Results</span>
           </h2>
           <p className="text-gray-700 text-base leading-relaxed">
-            Established in 2005, Thrive is committed to helping{" "}
+            Our team is a tight-knit squad of developers, designers, marketers,
+            and thinkers who live and
             <span className="text-green-700 font-medium">
-              businesses across industries
+              breathe tech. From startups to enterprise, from Bangladesh to
+              beyond—we help brands scale
             </span>{" "}
-            augment their marketing efforts and gain a competitive edge through
-            comprehensive digital marketing solutions.
+            smarter, faster, and stronger.
           </p>
           <p className="text-gray-700 text-base leading-relaxed">
-            What started as a one-man shop has blossomed into a full-service
-            digital marketing agency that serves thousands of companies
-            worldwide. Today, we have{" "}
+            Whether you're launching a product, growing a business, or just
+            starting out—we bring the
             <span className="font-semibold text-gray-900">
-              thousands of active clients
+              strategy, code, and creative firepower to make it happen. No
+              fluff. Just results.
             </span>{" "}
-            from the United States, Canada and the U.K., among others, who have
-            entrusted their digital success to our team. We work with businesses
-            of all sizes – from startups to large franchises – in most
-            industries and niches.
+   
           </p>
-          <p className="text-gray-700 text-base leading-relaxed">
-            As we grow, we continue to improve our processes and invest in
-            state-of-the-art tools and resources to provide our digital
-            marketing partners with top-notch services.
-          </p>
+
         </div>
 
         {/* Right Video/Image */}
