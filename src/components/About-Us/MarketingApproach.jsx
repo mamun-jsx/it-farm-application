@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { assets } from "../../assets/assets";
 
 export default function MarketingApproach() {
@@ -49,12 +50,20 @@ export default function MarketingApproach() {
 
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row justify-center gap-4 pt-6">
-          <button className="bg-orange-600 text-white font-semibold px-6 py-3 rounded-full hover:bg-orange-700 transition">
+          <Link
+            to="/"
+            onClick={() => scrollTo(0, 0)}
+            className="bg-[#04622E] text-white font-semibold px-6 py-3 rounded-full hover:bg-black  transition"
+          >
             STRATEGY-FIRST AGENCY
-          </button>
-          <button className="border-2 border-orange-600 text-orange-600 font-semibold px-6 py-3 rounded-full hover:bg-orange-50 transition">
+          </Link>
+          <Link
+            to="/contact-us"
+            onClick={() => scrollTo(0, 0)}
+            className="border-2 border-[#04622E] text-[#04622E] font-semibold px-6 py-3 rounded-full hover:bg-black hover:text-white hover:border-black transition"
+          >
             GET MY FREE PROPOSAL
-          </button>
+          </Link>
         </div>
       </div>
     </section>

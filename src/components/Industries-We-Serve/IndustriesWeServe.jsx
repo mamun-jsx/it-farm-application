@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom"
+import { Link } from "react-router-dom";
 
 const IndustriesWeServe = ({ items }) => {
   // Generate a consistent color for each industry based on its index
@@ -16,19 +16,20 @@ const IndustriesWeServe = ({ items }) => {
       "from-cyan-500 to-cyan-600",
       "from-emerald-500 to-emerald-600",
       "from-violet-500 to-violet-600",
-    ]
-    return colors[index % colors.length]
-  }
+    ];
+    return colors[index % colors.length];
+  };
 
   return (
     <section className="py-16 max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
-
       {/* Header */}
       <div className="text-center mb-12">
-        <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Industries We Serve</h2>
+        <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          Industries We Serve
+        </h2>
         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-          We deliver tailored solutions across diverse industries, bringing expertise and innovation to every sector
-          we serve.
+          We deliver tailored solutions across diverse industries, bringing
+          expertise and innovation to every sector we serve.
         </p>
       </div>
 
@@ -40,17 +41,27 @@ const IndustriesWeServe = ({ items }) => {
             className="group relative bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-2xl hover:border-gray-200 transition-all duration-300 hover:-translate-y-2 overflow-hidden"
           >
             {/* Decorative gradient bar */}
-            <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${getColorClasses(i)}`} />
+            <div
+              className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${getColorClasses(
+                i
+              )}`}
+            />
 
             {/* Decorative circle */}
             <div className="relative mb-4">
               <div
-                className={`w-16 h-16 rounded-full bg-gradient-to-br ${getColorClasses(i)} opacity-10 group-hover:opacity-20 transition-opacity duration-300`}
+                className={`w-16 h-16 rounded-full bg-gradient-to-br ${getColorClasses(
+                  i
+                )} opacity-10 group-hover:opacity-20 transition-opacity duration-300`}
               />
               <div
-                className={`absolute top-2 left-2 w-12 h-12 rounded-full bg-gradient-to-br ${getColorClasses(i)} opacity-80 flex items-center justify-center`}
+                className={`absolute top-2 left-2 w-12 h-12 rounded-full bg-gradient-to-br ${getColorClasses(
+                  i
+                )} opacity-80 flex items-center justify-center`}
               >
-                <span className="text-white font-bold text-lg">{(i + 1).toString().padStart(2, "0")}</span>
+                <span className="text-white font-bold text-lg">
+                  {(i + 1).toString().padStart(2, "0")}
+                </span>
               </div>
             </div>
 
@@ -68,10 +79,14 @@ const IndustriesWeServe = ({ items }) => {
       {/* Call to action */}
       <div className="text-center mt-12">
         <p className="text-gray-600 mb-6">
-          Don't see your industry? We adapt our solutions to meet your specific needs.
+          Don't see your industry? We adapt our solutions to meet your specific
+          needs.
         </p>
-        <Link to={'/contact-us'}>
-          <button className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 cursor-pointer">
+        <Link to={"/contact-us"}>
+          <button
+            onClick={() => scrollTo(0, 0)}
+            className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 cursor-pointer"
+          >
             Get Started Todays
             <svg
               className="w-5 h-5"
@@ -90,7 +105,7 @@ const IndustriesWeServe = ({ items }) => {
         </Link>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default IndustriesWeServe
+export default IndustriesWeServe;

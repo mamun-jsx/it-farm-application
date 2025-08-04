@@ -49,14 +49,14 @@ export default function RelationshipsResultsSection() {
         </div>
       </div>
       {/* Buttons */}
-      <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
-        <button className="bg-orange-600 text-white font-bold px-6 py-3 rounded-full hover:bg-orange-700 transition">
+      {/* <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
+        <button className="bg-[#04622E] text-white font-bold px-6 py-3 rounded-full  transition">
           OUR PORTFOLIO
         </button>
-        <button className="border-2 border-orange-600 text-orange-600 font-bold px-6 py-3 rounded-full hover:bg-orange-50 transition">
+        <button className="border-2 border-[#04622E] text-black font-bold px-6 py-3 rounded-full  transition">
           CLIENT SUCCESS STORIES
         </button>
-      </div>
+      </div> */}
     </section>
   );
 }
