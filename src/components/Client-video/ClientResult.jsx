@@ -1,7 +1,7 @@
 import React from "react";
 import { assets } from "../../assets/assets";
 import Divider from "../Custom-Divider/Divider";
-import { Button } from "../ui/button";
+// import { Button } from "../ui/button";
 
 const ClientResult = () => {
   return (
