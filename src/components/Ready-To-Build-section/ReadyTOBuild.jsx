@@ -1,6 +1,6 @@
-import { Mail, Globe, MapPin, ArrowRight } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { Card } from "@/components/ui/card"
+import { Mail, Globe, MapPin, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 
 const ReadyToBuild = ({ title, description, subTitle }) => {
@@ -15,7 +15,7 @@ const ReadyToBuild = ({ title, description, subTitle }) => {
       {/* Animated background elements */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-20 left-20 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiply filter blur-xl animate-pulse" />
-        <div className="absolute bottom-20 right-20 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-1000" />
+        <div className="absolute bottom-20   right-20 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-1000" />
       </div>
 
       {/* Main content */}
@@ -33,7 +33,7 @@ const ReadyToBuild = ({ title, description, subTitle }) => {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           <Card className="bg-white/10 backdrop-blur-md border-white/20 p-6 hover:bg-white/15 transition-all duration-300 group">
             <div className="flex items-center space-x-4">
-              <div className="p-3 bg-blue-500/20 rounded-full group-hover:bg-blue-500/30 transition-colors">
+              <div className="p-3 animate-pulse  bg-blue-500/20 rounded-full group-hover:bg-blue-500/30 transition-colors">
                 <Mail className="w-6 h-6 text-blue-400" />
               </div>
               <div className="flex-1">
@@ -54,7 +54,7 @@ const ReadyToBuild = ({ title, description, subTitle }) => {
 
           <Card className="bg-white/10 backdrop-blur-md border-white/20 p-6 hover:bg-white/15 transition-all duration-300 group">
             <div className="flex items-center space-x-4">
-              <div className="p-3 bg-green-500/20 rounded-full group-hover:bg-green-500/30 transition-colors">
+              <div className="p-3 bg-green-500/20 animate-pulse  rounded-full group-hover:bg-green-500/30 transition-colors">
                 <Globe className="w-6 h-6 text-green-400" />
               </div>
               <div className="flex-1">
@@ -75,7 +75,7 @@ const ReadyToBuild = ({ title, description, subTitle }) => {
 
           <Card className="bg-white/10 backdrop-blur-md border-white/20 p-6 hover:bg-white/15 transition-all duration-300 group">
             <div className="flex items-center space-x-4">
-              <div className="p-3 bg-purple-500/20 rounded-full group-hover:bg-purple-500/30 transition-colors">
+              <div className="p-3 animate-pulse  bg-purple-500/20 rounded-full group-hover:bg-purple-500/30 transition-colors">
                 <MapPin className="w-6 h-6 text-purple-400" />
               </div>
               <div className="flex-1">
@@ -95,26 +95,13 @@ const ReadyToBuild = ({ title, description, subTitle }) => {
           <p className="text-lg md:text-xl text-slate-200 mb-8 font-medium">
             {subTitle}
           </p>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Link to={"/contact-us"}>
-              <Button
-                size="lg"
-                className="bg-primary text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all duration-300 group"
-              >
-                Get Started Today
-                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </Button>
-            </Link>
-
-            <Button
-              variant="outline"
-              size="lg"
-              className="border-white/30 text-white hover:bg-white/10 px-8 py-3 rounded-full font-semibold backdrop-blur-sm transition-all duration-300 bg-transparent"
-            >
-              View Our Work
-            </Button>
-          </div>
+          <Link
+            className="text-white border-2 border-white p-3 rounded"
+            to="/contact-us"
+            onClick={() => scrollTo(0, 0)}
+          >
+            Contact-Us
+          </Link>
         </div>
 
         {/* Decorative elements */}
@@ -123,6 +110,6 @@ const ReadyToBuild = ({ title, description, subTitle }) => {
       </div>
     </section>
   );
-}
+};
 
-export default ReadyToBuild
+export default ReadyToBuild;

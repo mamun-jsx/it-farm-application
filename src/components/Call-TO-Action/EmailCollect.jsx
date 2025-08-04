@@ -57,8 +57,8 @@ const EmailCollect = () => {
       {/* Content */}
       <div className="relative max-w-2xl mx-auto text-center">
         <div className="mb-8">
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
-            <Mail className="w-8 h-8 text-white" />
+          <div className="inline-flex items-center animate-pulse  justify-center w-16 h-16 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
+            <Mail className="w-8 h-8  text-white" />
           </div>
 
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
