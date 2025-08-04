@@ -100,6 +100,7 @@ const TermsAndConditions = () => {
           <div className="mt-10">
             <Link
               to="/"
+              onClick={()=>scrollTo(0,0)}
               className="inline-block px-6 py-2 rounded-md border-2"
               style={{ borderColor: "#07612F", color: "#07612F" }}
             >

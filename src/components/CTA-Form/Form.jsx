@@ -17,6 +17,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import { Textarea } from "../ui/textarea";
 import { InputContext } from "../../appContext/InputContext";
 import axiosInstance from "../../AxiosApi/axiosInstance";
+import { Link } from "react-router-dom";
 
 const formSchema = z.object({
   firstName: z.string().min(1, "First name is required"),
@@ -370,9 +371,13 @@ export default function Form() {
         SMS-based appointment reminders from Thrive Ideas at the phone number
         provided. Msg & data rates may apply. Msg frequency varies. Unsubscribe
         at any time by replying STOP. Reply HELP for help.{" "}
-        <a href="#" className="underline">
+        <Link
+          onClick={() => scrollTo(0, 0)}
+          to="/terms-and-conditions"
+          className="underline"
+        >
           Privacy Policy & Terms.
-        </a>
+        </Link>
         .
       </div>
     </div>

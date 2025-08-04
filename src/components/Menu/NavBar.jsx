@@ -31,7 +31,7 @@ export const navItems = [
           "Get comprehensive digital marketing solutions that drive real results",
         cta: {
           text: "Get Free Consultation",
-          href: "/consultation",
+          href: "/contact-us",
         },
         features: [
           "✓ 30-day money-back guarantee",
