@@ -3,6 +3,7 @@
 export const video_editing = [
   {
     id: "corporate-promotional-video",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754419951/Corporate_Promotional_Video_Production_Icon_vhtifd.png",
     title: "Corporate & Promotional Video Production Services",
     headline: "Elevate Your Brand with Powerful Corporate & Promotional Videos",
     shortDescription:
@@ -83,6 +84,7 @@ export const video_editing = [
   },
   {
     id: "social-media-video",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754420063/Social_Media_Video_Icon_azlsmd.png",
     title: "Social Media Video Editing Services",
     headline: "Build a Strong, Memorable Brand Identity That Lasts",
     shortDescription:
@@ -156,6 +158,7 @@ export const video_editing = [
   },
   {
     id: "event-conference",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754420164/Event_Conference_Video_Editing_Icon_mu4cvj.png",
     title: "Event & Conference Video Editing Services",
     headline:
       "Preserve and Showcase Your Events with Professional Video Editing",
@@ -233,6 +236,7 @@ export const video_editing = [
   },
   {
     id: "color-grading",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754420311/Color_Grading_Correction_Icon_deeinq.png",
     title: "Color Grading & Correction Services",
     headline:
       "Enhance Your Videos with Professional Color Grading & Correction",
@@ -312,6 +316,7 @@ export const video_editing = [
   },
   {
     id: "sound-editing",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754420318/Sound_Editing_Mixing_Icon_mohdcg.png",
     title: "Sound Editing & Mixing Services",
     headline: "Professional Sound Editing & Mixing for Crystal Clear Audio",
     shortDescription:
@@ -388,6 +393,7 @@ export const video_editing = [
   },
   {
     id: "motion-graphics",
+    icon: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754420365/Motion_Graphics_Effects_Integration_Icon_egrzot.png",
     title: " Motion Graphics & Effects Integration Services",
     headline:
       "Bring Your Videos to Life with Stunning Motion Graphics & Effects",

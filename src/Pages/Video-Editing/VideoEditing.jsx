@@ -4,8 +4,6 @@ import ServiceHero from "../../components/Service-Hero-Section/ServiceHero";
 import { assets } from "../../assets/assets";
 import DevProcess from "../../components/Dev-Process-section/DevProcess";
 import DevService from "../../components/Dev-Service-section/DevService";
-import WhyChooseService from "../../components/Why-Choose-Service/WhyChooseService";
-
 import LoadingScreen from "../../components/Loading-Animation/LoadingScreen";
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
