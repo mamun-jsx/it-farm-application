@@ -2,7 +2,6 @@ import { Route, Routes, useMatch } from "react-router-dom";
 import Home from "./Pages/Home-Page/Home";
 import AboutUs from "./Pages/About-Us/AboutUs";
 import ContactUs from "./Pages/Contact-Us/ContactUs";
-import NavBar from "./components/Menu/NavBar";
 import WebDevelopment from "./Pages/Web-Development/WebDevelopment";
 import DigitalMarketing from "./Pages/Digital-Marketing/DigitalMarketing";
 import GraphicDesign from "./Pages/Graphic-Design/GraphicDesign";
@@ -30,6 +29,7 @@ import PopUpFormData from "./Dashboard/Pop-Up-Form-Data/PopUpFormData";
 import Login from "./Pages/Admin-Login/Login";
 import UpdateASingleBlog from "./Dashboard/Blog-Pages/UpdateASingleBlog";
 import ProtectedRoute from "./Pages/Protected-Route/ProtectedRoute";
+import Navbar from "./components/Menu/Navbar/Navbar";
 // import ProtectedRoute from "./Pages/Protected-Route/ProtectedRoute";
 
 const App = () => {
@@ -40,7 +40,7 @@ const App = () => {
       {/* Website menu || Navbar */}
       <nav className={`${IsAdminRoute ? "hidden" : "block"}`}>
         {/* hide the public nav if it is admin */}
-        <NavBar />
+        <Navbar />
       </nav>
       {/*__________________ Website routes______________________  */}
       <Routes>
