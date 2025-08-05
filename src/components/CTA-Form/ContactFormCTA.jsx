@@ -49,11 +49,10 @@ export default function ContactFormCTA() {
           <span className="bg-[#04622E] hover:bg-black text-white text-sm px-2 py-1 rounded-md rounded-br-none -mt-4 relative -mr-7">
             Get your free proposal!
           </span>
-          <div className="w-16 h-16 rounded-full overflow-hidden">
+          <div className="w-14 h-14 rounded-full p-3 bg-white border-2">
             <img
-              src={assets.Avatar}
+              src={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754413631/Message_Icon_vswz3x.svg'}
               alt="Contact representative"
-              className="w-full h-full object-cover"
             />
           </div>
         </Button>
@@ -71,13 +70,6 @@ export default function ContactFormCTA() {
               <X className="w-5 h-5" />
             </Button>
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-full overflow-hidden">
-                <img
-                  src={assets.Avatar}
-                  alt="Contact representative"
-                  className="w-full h-full object-cover"
-                />
-              </div>
               <div>
                 <h3 className="font-bold text-lg">Experience Real Results.</h3>
                 <p className="text-sm opacity-90">
