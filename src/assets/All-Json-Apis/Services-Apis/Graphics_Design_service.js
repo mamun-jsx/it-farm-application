@@ -92,7 +92,7 @@ export const graphics_design = [
     whyChooseSubHeading:
       "Well-designed marketing materials are essential tools that:",
     image:
-      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754248019/Pay-Per-Click-Advertising-_PPC_-Banner_c0q9y7.png",
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754396373/Marketing-Collateral-Design_vpkc9d.png",
     altText: "Marketing Collateral Design Services image",
     industryWeServ: [
       "Corporate & Small Business",
@@ -168,7 +168,9 @@ export const graphics_design = [
     headline: "Engage Your Audience with Stunning Social Media Visuals",
     shortDescription:
       "At Zaker IT Solutions (ZIS), we create eye-catching social media graphics that help your brand stand out and connect with your audience on platforms like Facebook, Instagram, LinkedIn, and more. Our designs boost engagement, increase brand awareness, and support your digital marketing goals.",
-
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754396176/Social_Media_Graphics_Illustration_n4yx5v.svg",
+    altText: "social media graphics design image",
     industryWeServ: [
       "E-commerce & Retail",
       "Startups & Tech",
@@ -245,6 +247,9 @@ export const graphics_design = [
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in creative packaging and label design that not only protects your product but also captivates your customers. Our designs combine aesthetics and functionality to help your products stand out on the shelf and inspire brand loyalty.",
     whyChooseTitle: "Why Professional Packaging & Label Design Matters?",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754398686/Branding-Image_tkoog0.png",
+    altText: "packaging and label design image",
     industryWeServ: [
       "Food & Beverage",
       "Cosmetics & Personal Care",
@@ -321,6 +326,9 @@ export const graphics_design = [
     shortDescription:
       "At Zaker IT Solutions (ZIS), we specialize in creating captivating motion graphics that elevate your brand’s message through dynamic visuals and animation. Whether you need animated logos, explainer videos, or social media clips, our creative team delivers engaging content that grabs attention and drives action.",
     whyChooseTitle: "Why Choose Motion Graphics?",
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754396246/Pngtree_geometry_5643834_m9wk88.png",
+    altText: "Motion Graphics Design Services image",
     whyChooseSubHeading: "Motion graphics are powerful because they:",
 
     industryWeServ: [
