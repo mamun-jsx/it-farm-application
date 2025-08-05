@@ -42,7 +42,7 @@ export default function Navbar() {
                     <div className="hidden md:block">
                         <div className="flex">
                             {navItems.map((item, index) => (
-                                <DesktopNavItem key={index} item={item} />
+                                <DesktopNavItem closeMenu={closeMobileMenu} key={index} item={item} />
                             ))}
                         </div>
                     </div>

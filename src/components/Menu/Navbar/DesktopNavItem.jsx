@@ -4,11 +4,14 @@ import { Link } from "react-router-dom"
 
 export default function DesktopNavItem({ item }) {
     const [isHovered, setIsHovered] = useState(false)
-    console.log(item);
+    const handleLinkClick = () => {
+        setIsHovered(false)
+    }
 
     if (!item.dropdown) {
         return (
             <Link
+                onClick={handleLinkClick}
                 to={item.href}
                 className="flex items-center px-4 py-2 text-sm font-bold text-gray-700 hover:bg-gray-100 rounded-md transition-colors duration-200"
             >
@@ -34,6 +37,7 @@ export default function DesktopNavItem({ item }) {
                                 ))}
                             </div>
                             <Link
+                                onClick={handleLinkClick}
                                 to={item.dropdown.promotional.cta.href}
                                 className="inline-flex items-center px-4 py-2 bg-green-700 text-white rounded-md hover:bg-black transition-colors duration-200 text-sm font-medium"
                             >
@@ -48,13 +52,14 @@ export default function DesktopNavItem({ item }) {
                                 {item.dropdown.columns.map((column, columnIndex) => (
                                     <div key={columnIndex}>
                                         <div className="text-lg font-semibold text-gray-900 mb-4">
-                                            <Link to={column.url} className="hover:text-blue-600">
+                                            <Link to={column.url} className="hover:text-blue-600" onClick={handleLinkClick}>
                                                 {column.title}
                                             </Link>
                                         </div>
                                         <div className="space-y-1">
                                             {column.links.map((link, linkIndex) => (
                                                 <Link
+                                                    onClick={handleLinkClick}
                                                     key={linkIndex}
                                                     to={link.href}
                                                     className="text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-2 px-2 rounded"
@@ -79,6 +84,7 @@ export default function DesktopNavItem({ item }) {
                                     key={linkIndex}
                                     to={link.href}
                                     className="text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-2 px-3 rounded"
+                                    onClick={handleLinkClick}
                                 >
                                     {link.name}
                                 </Link>
@@ -104,6 +110,7 @@ export default function DesktopNavItem({ item }) {
                                             key={linkIndex}
                                             to={link.href}
                                             className="text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-2 px-2 rounded group"
+                                            onClick={handleLinkClick}
                                         >
                                             <div className="flex flex-col">
                                                 <span>{link.name}</span>
