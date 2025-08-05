@@ -21,7 +21,7 @@ export default function DesktopNavItem({ item }) {
         switch (item.layout) {
             case "promotional":
                 return (
-                    <div className="mx-auto w-screen grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div className="mx-auto w-full max-w-screen-xl px-4 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
                         {/* Left promotional section */}
                         <div className="bg-gradient-to-br from-blue-50 to-indigo-100 p-6 rounded-lg">
                             <h3 className="text-xl font-bold text-gray-900 mb-2">{item.dropdown.promotional.title}</h3>
@@ -41,31 +41,34 @@ export default function DesktopNavItem({ item }) {
                                 <ArrowRight className="ml-2 h-4 w-4" />
                             </Link>
                         </div>
+
                         {/* Right columns */}
-                        <div className="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                            {item.dropdown.columns.map((column, columnIndex) => (
-                                <div key={columnIndex}>
-                                    <div className="text-lg font-semibold text-gray-900 mb-4">
-                                        <Link to={column.url} className="hover:text-blue-600">
-                                            {column.title}
-                                        </Link>
-                                    </div>
-                                    <div className="space-y-1">
-                                        {column.links.map((link, linkIndex) => (
-                                            <Link
-                                                key={linkIndex}
-                                                to={link.href}
-                                                className="text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-2 px-2 rounded"
-                                            >
-                                                {link.name}
+                        <div className="lg:col-span-2 overflow-x-auto">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                                {item.dropdown.columns.map((column, columnIndex) => (
+                                    <div key={columnIndex}>
+                                        <div className="text-lg font-semibold text-gray-900 mb-4">
+                                            <Link to={column.url} className="hover:text-blue-600">
+                                                {column.title}
                                             </Link>
-                                        ))}
+                                        </div>
+                                        <div className="space-y-1">
+                                            {column.links.map((link, linkIndex) => (
+                                                <Link
+                                                    key={linkIndex}
+                                                    to={link.href}
+                                                    className="text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-2 px-2 rounded"
+                                                >
+                                                    {link.name}
+                                                </Link>
+                                            ))}
+                                        </div>
                                     </div>
-                                </div>
-                            ))}
+                                ))}
+                            </div>
                         </div>
                     </div>
-                )
+                );
 
             case "simple":
                 return (
