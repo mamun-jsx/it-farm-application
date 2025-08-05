@@ -24,7 +24,9 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 mb-12">
           {footerItem.map((category, categoryIndex) => (
             <div key={categoryIndex}>
-              <h3 className="text-lg font-semibold mb-3">{category.title}</h3>
+              <Link to={category.url} onClick={() => scroll(0, 0)}>
+                <h3 className="text-lg font-semibold mb-3">{category.title}</h3>
+              </Link>
               <ul className="space-y-2">
                 {category.links.map((link, linkIndex) => (
                   <li key={linkIndex}>
