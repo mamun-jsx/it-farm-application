@@ -45,8 +45,8 @@ const VideoEditingService = () => {
 
       <WhyChooseService
         title={serviceItem?.choseThisService}
-        picture={assets.clientVideo}
-        altText={"client-video"}
+        picture={serviceItem?.picture}
+        altText={serviceItem?.altText}
         whyChoose={serviceItem?.whyChoose}
         subTitle={serviceItem?.benefitsT}
       />

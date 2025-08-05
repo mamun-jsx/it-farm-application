@@ -23,6 +23,9 @@ export const video_editing = [
       "Boost engagement on your website and social media channels",
       "Drive leads and conversions through impactful storytelling",
     ],
+    picture:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754408443/Corporate_Promotional_Video_Production_Services_ywzdug.svg",
+    altText: "corporate-promotional-video",
     processSubTitle: "Our Video Production Process",
     devService: [
       {
@@ -100,6 +103,9 @@ export const video_editing = [
       "Increase shares, likes, and follower growth",
       "Optimize content for platform-specific requirements",
     ],
+    picture:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754408599/Social_Media_Video_Editing_Services_lqjiwp.svg",
+    altText: "social-media-video-editing",
     devService: [
       {
         name: "Short-Form Video Editing",
@@ -172,6 +178,9 @@ export const video_editing = [
       "Promote future events with compelling recap videos",
       "Share your message effectively with online audiences",
     ],
+    picture:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754409188/Event_Conference_Video_Editing_Services_atsx20.png",
+    altText: "event-conference-video-editing",
     devService: [
       {
         name: "Highlight Reels",
@@ -245,6 +254,9 @@ export const video_editing = [
       "Enhance storytelling by reinforcing mood and style",
       "Ensure your video looks great on all screens and platforms",
     ],
+    picture:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754409375/Color_Grading_Correction_Services_eyborg.png",
+    altText: "color-grading-correction",
     devService: [
       {
         name: "Color Correction",
@@ -320,6 +332,9 @@ export const video_editing = [
       "Creates an immersive and professional audio experience",
       "Enhances overall production value and brand perception",
     ],
+    picture:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754409570/Sound_Editing_Mixing_Services_g64ouo.png",
+    altText: "sound-editing-mixing",
     processSubTitle: "Our Sound Editing & Mixing Process",
     devService: [
       {
@@ -394,6 +409,9 @@ export const video_editing = [
       "Improve viewer retention with dynamic visual storytelling",
       "Stand out on digital platforms with professional, polished content",
     ],
+    picture:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754410171/Motion_Graphics_Effects_Integration_Services_xvrm2v.png",
+    altText: "motion-graphics-effects-integration",
     devService: [
       {
         name: "Animated Logos & Intros",
