@@ -12,6 +12,7 @@ import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { video_editing_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Video-Editing-Page/video_editing_page";
 import { video_editing } from "../../assets/All-Json-Apis/Services-Apis/Video_Edit_service";
 import FAQ from "../../components/FAQ/FAQ";
+import WhyThisService from "../../components/WhyThisService/WhyThisService";
 
 const VideoEditing = () => {
   const [videoData, setVideoData] = useState([]);
@@ -37,10 +38,10 @@ const VideoEditing = () => {
         }
       />
       <main className="max-w-7xl w-11/12 mx-auto">
-        <WhyChooseService
+        <WhyThisService
           title={videoEditPage?.whyMatters}
           subTitle={videoEditPage?.shortDescription}
-          picture={assets?.clientVideo}
+          picture={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754399746/Video-editing_nqqpku.jpg'}
           altText={"normal-text"}
           whyChoose={videoEditPage?.WWOffer}
           extraSubTitle={videoEditPage?.subTitle}
