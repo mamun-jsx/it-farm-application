@@ -62,7 +62,7 @@ export default function Navbar() {
                     <div className="md:hidden">
                         <button
                             onClick={toggleMobileMenu}
-                            className="text-gray-700 hover:text-blue-600 focus:outline-none focus:text-blue-600 transition-colors duration-200 p-2"
+                            className="text-gray-700 hover:text-primary focus:outline-none focus:text-primary transition-colors duration-200 p-2"
                             aria-label="Toggle mobile menu"
                             type="button"
                         >

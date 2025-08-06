@@ -52,7 +52,7 @@ export default function DesktopNavItem({ item }) {
                                 {item.dropdown.columns.map((column, columnIndex) => (
                                     <div key={columnIndex}>
                                         <div className="text-lg font-semibold text-gray-900 mb-4">
-                                            <Link to={column.url} className="hover:text-blue-600" onClick={handleLinkClick}>
+                                            <Link to={column.url} className="hover:text-primary" onClick={handleLinkClick}>
                                                 {column.title}
                                             </Link>
                                         </div>
@@ -62,7 +62,7 @@ export default function DesktopNavItem({ item }) {
                                                     onClick={handleLinkClick}
                                                     key={linkIndex}
                                                     to={link.href}
-                                                    className="text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-2 px-2 rounded"
+                                                    className="text-gray-600 hover:text-primary transition-colors duration-200 block py-2 px-2 rounded"
                                                 >
                                                     {link.name}
                                                 </Link>
@@ -83,7 +83,7 @@ export default function DesktopNavItem({ item }) {
                                 <Link
                                     key={linkIndex}
                                     to={link.href}
-                                    className="text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-2 px-3 rounded"
+                                    className="text-gray-600 hover:text-primary transition-colors duration-200 block py-2 px-3 rounded"
                                     onClick={handleLinkClick}
                                 >
                                     {link.name}
@@ -109,7 +109,7 @@ export default function DesktopNavItem({ item }) {
                                         <Link
                                             key={linkIndex}
                                             to={link.href}
-                                            className="text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-2 px-2 rounded group"
+                                            className="text-gray-600 hover:text-primary transition-colors duration-200 block py-2 px-2 rounded group"
                                             onClick={handleLinkClick}
                                         >
                                             <div className="flex flex-col">

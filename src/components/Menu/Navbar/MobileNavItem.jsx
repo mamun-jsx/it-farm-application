@@ -8,7 +8,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                 <>
                     <button
                         onClick={onToggle}
-                        className="flex items-center justify-between w-full px-4 py-3 text-left text-gray-700 hover:text-blue-600 hover:bg-gray-50 transition-colors duration-200"
+                        className="flex items-center justify-between w-full px-4 py-3 text-left text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors duration-200"
                     >
                         <span className="font-medium">{item.name}</span>
                         <ChevronRight
@@ -27,7 +27,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                                             <Link
                                                 onClick={closeMenu}
                                                 to={link.href}
-                                                className="text-sm text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-1 pl-2"
+                                                className="text-sm text-gray-600 hover:text-primary transition-colors duration-200 block py-1 pl-2"
                                             >
                                                 {link.name}
                                             </Link>
@@ -42,7 +42,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                                         <p className="text-xs text-gray-600 mb-2">{item.dropdown.promotional.subtitle}</p>
                                         <Link
                                             to={item.dropdown.promotional.cta.href}
-                                            className="text-xs text-blue-600 font-medium"
+                                            className="text-xs text-primary font-medium"
                                             onClick={closeMenu}
                                         >
                                             {item.dropdown.promotional.cta.text} →
@@ -53,7 +53,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                                             <Link
                                                 onClick={closeMenu}
                                                 to={column.url}
-                                                className="text-sm font-semibold text-gray-900 mb-2 block hover:text-blue-600"
+                                                className="text-sm font-semibold text-gray-900 mb-2 block hover:text-primary"
                                             >
                                                 {column.title}
                                             </Link>
@@ -63,7 +63,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                                                         <Link
                                                             onClick={closeMenu}
                                                             to={link.href}
-                                                            className="text-sm text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-1 pl-2"
+                                                            className="text-sm text-gray-600 hover:text-primary transition-colors duration-200 block py-1 pl-2"
                                                         >
                                                             {link.name}
                                                         </Link>
@@ -83,7 +83,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                                                     <Link
                                                         onClick={closeMenu}
                                                         to={link.href}
-                                                        className="text-sm text-gray-600 hover:text-blue-600 transition-colors duration-200 block py-1 pl-2"
+                                                        className="text-sm text-gray-600 hover:text-primary transition-colors duration-200 block py-1 pl-2"
                                                     >
                                                         <div>
                                                             <span>{link.name}</span>
@@ -103,7 +103,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                 <Link
                     onClick={closeMenu}
                     to={item.href}
-                    className="block px-4 py-3 text-gray-700 hover:text-blue-600 hover:bg-gray-50 transition-colors duration-200 font-medium"
+                    className="block px-4 py-3 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors duration-200 font-medium"
                 >
                     {item.name}
                 </Link>
