@@ -21,7 +21,7 @@ const IndustriesWeServe = ({ items }) => {
   };
 
   return (
-    <section className="py-16 max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
+    <section className=" max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
       {/* Header */}
       <div className="text-center mb-12">
         <h2 className="text-4xl md:text-5xl md:text-center text-left font-bold text-gray-900 mb-4">

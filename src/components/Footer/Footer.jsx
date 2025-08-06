@@ -22,14 +22,14 @@ export default function Footer() {
           {footerItem.map((category, categoryIndex) => (
             <div key={categoryIndex}>
               <Link to={category.url} onClick={() => scroll(0, 0)}>
-                <h3 className="text-[14px] font-semibold text-gray-400 hover:text-white mb-3">{category.title}</h3>
+                <h3 className="text-[14px] font-semibold text-gray-300 hover:text-white mb-3">{category.title}</h3>
               </Link>
               <ul className="space-y-2">
                 {category.links.map((link, linkIndex) => (
                   <li key={linkIndex}>
                     <Link
                       to={link.href}
-                      className="text-sm text-gray-500 hover:text-white transition-colors"
+                      className="text-sm text-gray-400 hover:text-white hover:underline transition-colors"
                       onClick={() => scroll(0, 0)}
                     >
                       {link.name}
