@@ -26,7 +26,7 @@ export default function RelationshipsResultsSection() {
               strategy, code, and creative firepower to make it happen. No
               fluff. Just results.
             </span>{" "}
-   
+
           </p>
 
         </div>
@@ -35,7 +35,7 @@ export default function RelationshipsResultsSection() {
         <div className="lg:w-1/2 rounded-2xl overflow-hidden shadow-md">
           <div className="relative">
             <img
-              src={assets.Relationships} // Replace with your image path or dynamic asset
+              src={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754456877/About_Us_taxzxp.jpg'} // Replace with your image path or dynamic asset
               alt="Team video thumbnail"
               className="w-full h-auto object-cover"
             />
