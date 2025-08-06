@@ -77,7 +77,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                                 item.dropdown.columns.map((column, columnIndex) => (
                                     <div key={columnIndex} className="mb-4 last:mb-0">
                                         <h4 className="text-sm font-semibold text-gray-900 mb-2">{column.title}</h4>
-                                        <ul className="space-y-1">
+                                        {/* <ul className="space-y-1">
                                             {column.links.map((link, linkIndex) => (
                                                 <li key={linkIndex}>
                                                     <Link
@@ -92,7 +92,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                                                     </Link>
                                                 </li>
                                             ))}
-                                        </ul>
+                                        </ul> */}
                                     </div>
                                 ))
                             )}

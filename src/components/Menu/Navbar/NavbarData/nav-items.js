@@ -213,66 +213,91 @@ export const navItems = [
       columns: [
         {
           title: "Case Studies",
-          image: "/placeholder.svg?height=120&width=200",
-          links: [
-            {
-              name: "E-commerce Success",
-              href: "//coming-soon",
-              metric: "300% ROI increase",
-            },
-            {
-              name: "Local Business Growth",
-              href: "/coming-soon",
-              metric: "150% more leads",
-            },
-            {
-              name: "SaaS Marketing",
-              href: "/coming-soon",
-              metric: "250% user growth",
-            },
-          ],
+          image:
+            "https://res.cloudinary.com/domsvgz4h/image/upload/v1754454729/menu-casestudy_ssndyi.webp",
+          // links: [
+          //   {
+          //     name: "E-commerce Success",
+          //     href: "//coming-soon",
+          //     metric: "300% ROI increase",
+          //   },
+          //   {
+          //     name: "Local Business Growth",
+          //     href: "/coming-soon",
+          //     metric: "150% more leads",
+          //   },
+          //   {
+          //     name: "SaaS Marketing",
+          //     href: "/coming-soon",
+          //     metric: "250% user growth",
+          //   },
+          // ],
         },
         {
-          title: "Client Success",
-          image: "/placeholder.svg?height=120&width=200",
-          links: [
-            {
-              name: "Client Reviews",
-              href: "/coming-soon",
-              metric: "4.9/5 rating",
-            },
-            {
-              name: "Success Stories",
-              href: "/coming-soon",
-              metric: "500+ clients",
-            },
-            {
-              name: "Industry Awards",
-              href: "/coming-soon",
-              metric: "15+ awards",
-            },
-          ],
+          title: "Client Testimonials",
+          image:
+            "https://res.cloudinary.com/domsvgz4h/image/upload/v1754454728/client-testimonial_gkukda.webp",
+          // links: [
+          //   {
+          //     name: "Client Reviews",
+          //     href: "/coming-soon",
+          //     metric: "4.9/5 rating",
+          //   },
+          //   {
+          //     name: "Success Stories",
+          //     href: "/coming-soon",
+          //     metric: "500+ clients",
+          //   },
+          //   {
+          //     name: "Industry Awards",
+          //     href: "/coming-soon",
+          //     metric: "15+ awards",
+          //   },
+          // ],
         },
         {
-          title: "Performance",
-          image: "/placeholder.svg?height=120&width=200",
-          links: [
-            {
-              name: "ROI Reports",
-              href: "/coming-soon",
-              metric: "Average 280% ROI",
-            },
-            {
-              name: "Traffic Growth",
-              href: "/coming-soon",
-              metric: "400% increase",
-            },
-            {
-              name: "Conversion Rates",
-              href: "/coming-soon",
-              metric: "85% improvement",
-            },
-          ],
+          title: "Design Portfolio",
+          image:
+            "https://res.cloudinary.com/domsvgz4h/image/upload/v1754454728/design-portfolio_nssukl.webp",
+          // links: [
+          //   {
+          //     name: "ROI Reports",
+          //     href: "/coming-soon",
+          //     metric: "Average 280% ROI",
+          //   },
+          //   {
+          //     name: "Traffic Growth",
+          //     href: "/coming-soon",
+          //     metric: "400% increase",
+          //   },
+          //   {
+          //     name: "Conversion Rates",
+          //     href: "/coming-soon",
+          //     metric: "85% improvement",
+          //   },
+          // ],
+        },
+        {
+          title: "Logo Design",
+          image:
+            "https://res.cloudinary.com/domsvgz4h/image/upload/v1754454936/menu-logo-design_birbrn.svg",
+          // links: [
+          //   {
+          //     name: "ROI Reports",
+          //     href: "/coming-soon",
+          //     metric: "Average 280% ROI",
+          //   },
+          //   {
+          //     name: "Traffic Growth",
+          //     href: "/coming-soon",
+          //     metric: "400% increase",
+          //   },
+          //   {
+          //     name: "Conversion Rates",
+          //     href: "/coming-soon",
+          //     metric: "85% improvement",
+          //   },
+          // ],
         },
       ],
     },

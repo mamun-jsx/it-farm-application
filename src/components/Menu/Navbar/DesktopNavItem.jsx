@@ -95,7 +95,7 @@ export default function DesktopNavItem({ item }) {
 
             case "image-columns":
                 return (
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div className="grid md:grid-cols-3 lg:grid-cols-4 gap-3 max-w-[1180px] mx-auto px-4 md:px-6 lg:px-8">
                         {item.dropdown.columns.map((column, columnIndex) => (
                             <div key={columnIndex} className="text-center">
                                 <img
@@ -103,8 +103,8 @@ export default function DesktopNavItem({ item }) {
                                     alt={column.title}
                                     className="w-full h-24 object-cover rounded-lg mb-4"
                                 />
-                                <div className="text-lg font-semibold text-gray-900 mb-4">{column.title}</div>
-                                <div className="space-y-2">
+                                {/* <div className="text-lg font-semibold text-gray-900 mb-4">{column.title}</div> */}
+                                {/* <div className="space-y-2">
                                     {column.links.map((link, linkIndex) => (
                                         <Link
                                             key={linkIndex}
@@ -123,7 +123,7 @@ export default function DesktopNavItem({ item }) {
                                             </div>
                                         </Link>
                                     ))}
-                                </div>
+                                </div> */}
                             </div>
                         ))}
                     </div>
