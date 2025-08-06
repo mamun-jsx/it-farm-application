@@ -5,7 +5,7 @@ import ServiceHero from "../../components/Service-Hero-Section/ServiceHero";
 const TermsAndConditions = () => {
   return (
     <section>
-      <ServiceHero  headLine={'Choose Our Service'} subHeadLine={'Read carefully terms and conditions, if you have any doubts of us'} />
+      <ServiceHero headLine={'Choose Our Service'} subHeadLine={'Read carefully terms and conditions, if you have any doubts of us'} />
       <div className="min-h-screen bg-white text-black">
         {/* 🔥 Full-Width Banner */}
         <div className="w-full bg-black text-white py-6 text-center">
@@ -87,11 +87,11 @@ const TermsAndConditions = () => {
             <p className="font-medium">
               For questions about these terms, please email{" "}
               <a
-                href="mailto:support@example.com"
+                href="mailto:info@zakeritsolutions.com"
                 className="underline"
                 style={{ color: "#07612F" }}
               >
-                support@example.com
+                info@zakeritsolutions.com
               </a>
               .
             </p>
@@ -100,7 +100,7 @@ const TermsAndConditions = () => {
           <div className="mt-10">
             <Link
               to="/"
-              onClick={()=>scrollTo(0,0)}
+              onClick={() => scrollTo(0, 0)}
               className="inline-block px-6 py-2 rounded-md border-2"
               style={{ borderColor: "#07612F", color: "#07612F" }}
             >

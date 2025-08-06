@@ -1,40 +1,248 @@
-import { useEffect, useState } from "react";
+import { useContext, useEffect, useState } from "react";
+import { BarChart3, TrendingUp, Users, Target, Zap, Globe } from 'lucide-react';
 import { assets } from "../../assets/assets";
-import InputWithButton from "./InputWithButton";
+import InputWithButton from './InputWithButton';
+import { useNavigate } from "react-router-dom";
+import { InputContext } from "../../appContext/InputContext";
+
+// function InputWithButton() {
+//   return (
+//     <div className="flex gap-2 max-w-md">
+//       <input
+//         type="email"
+//         placeholder="Enter your email"
+//         className="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#04622E]"
+//       />
+//       <button className="px-6 py-3 bg-[#04622E] text-white rounded-lg hover:bg-[#035a29] transition-colors">
+//         Get Started
+//       </button>
+//     </div>
+//   );
+// }
+
 
 export default function HomeHero() {
-  const [heroImage, setHeroImage] = useState();
-  // import all hero images
-  const heroImages = [
-    assets.heroImg1,
-    assets.heroImg2,
-    assets.heroImg3,
-    assets.heroImg4,
-  ];
+  const { inputValue, setInputValue } = useContext(InputContext);
+  const navigate = useNavigate();
+
+  // ! form event trigger
+  const handleInputUrl = (e) => {
+    e.preventDefault();
+
+    if (inputValue.trim() === "") {
+      toast.error("Please enter a URL before continuing.", {
+        position: "top-center",
+      });
+    } else {
+      navigate("/contact-us");
+    }
+  };
+  const [isVisible, setIsVisible] = useState(false);
+
   useEffect(() => {
-    const randomIndex = Math.floor(Math.random() * heroImages.length);
-    setHeroImage(heroImages[randomIndex]);
+    setIsVisible(true);
   }, []);
 
   return (
-    <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 md:flex gap-3 my-10">
-      {/* left column */}
-      <div className="left">
-        <h2 className="text-4 md:text-3xl font-bold   md:text-left text-center  ">
-          Digital Marketing Agency driven by
-        </h2>
-        <h1 className="text-[#04622E] md:font-extrabold text-4xl md:text-left md:text-[80px] my-4  space-y-3 font-bold text-center">
-          RELATIONSHIPS <br /> <span className="text-black">&</span> RESULTS
-        </h1>
-        <br />
-        <InputWithButton />
+    <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 md:flex gap-8 my-10 items-center">
+      {/* left column - Modern Professional Design */}
+      <div className="left flex-1 relative">
+        {/* Background decorative elements */}
+        <div className="absolute -top-4 -left-4 w-20 h-20 bg-gradient-to-br from-[#04622E]/10 to-transparent rounded-full blur-xl"></div>
+        <div className="absolute top-32 -right-8 w-16 h-16 bg-gradient-to-br from-blue-500/10 to-transparent rounded-full blur-lg"></div>
 
-        <br />
-        <img className="mb-4 md:mb-0" src={assets.companyImage} alt="" />
+        {/* Content */}
+        <div className="relative z-10">
+          {/* Badge/Tag */}
+          <div className={`inline-flex items-center gap-2 bg-gradient-to-r from-[#04622E]/10 to-[#04622E]/5 border border-[#04622E]/20 rounded-full px-4 py-2 mb-6 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`}>
+            <div className="w-2 h-2 bg-[#04622E] rounded-full animate-pulse"></div>
+            <span className="text-[#04622E] font-medium text-sm">Digital Marketing Excellence</span>
+          </div>
+
+          {/* Main heading with improved typography */}
+          <div className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`} style={{ animationDelay: '0.2s' }}>
+
+            <h1 className="relative md:text-left text-center mb-8">
+              {/* Background text effect */}
+              <div className="absolute inset-0 bg-gradient-to-r from-[#04622E]/5 to-transparent blur-3xl"></div>
+
+              <span className="relative block text-4xl md:text-6xl lg:text-7xl font-black leading-tight">
+                <span className="bg-gradient-to-r from-[#04622E] to-[#04622E]/80 bg-clip-text text-transparent">
+                  RELATIONSHIPS
+                </span>
+              </span>
+
+              <div className="flex items-center justify-center md:justify-start gap-4 my-2">
+                <div className="h-1 w-12 bg-gradient-to-r from-[#04622E] to-transparent rounded-full"></div>
+                <span className="text-3xl md:text-5xl lg:text-6xl font-black text-gray-800">&</span>
+                <div className="h-1 w-12 bg-gradient-to-l from-[#04622E] to-transparent rounded-full"></div>
+              </div>
+
+              <span className="relative block text-4xl md:text-6xl lg:text-7xl font-black leading-tight">
+                <span className="bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent">
+                  RESULTS
+                </span>
+              </span>
+            </h1>
+          </div>
+
+          {/* Subtitle */}
+          <div className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`} style={{ animationDelay: '0.4s' }}>
+            <p className="text-gray-600 text-lg md:text-xl md:text-left text-center mb-8 max-w-lg leading-relaxed">
+              We don't just run campaigns—we build lasting partnerships that deliver measurable growth for your business.
+            </p>
+          </div>
+
+          {/* Modern CTA Section */}
+          <form onSubmit={handleInputUrl} className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`} style={{ animationDelay: '0.6s' }}>
+            <div className="md:text-left text-center mb-8">
+              <div className="relative inline-block">
+                <div className="absolute inset-0 bg-gradient-to-r from-[#04622E] to-[#035a29] rounded-2xl blur opacity-20"></div>
+                <div className="relative bg-white border border-gray-200 rounded-2xl p-2 shadow-lg hover:shadow-xl transition-all duration-300">
+                  <div className="flex flex-col sm:flex-row gap-3">
+                    <div className="flex-1">
+                      <input
+                        type=""
+                        onChange={(e) => setInputValue(e.target.value)}
+                        value={inputValue}
+                        placeholder="Enter Your Website URL"
+                        className="w-full px-6 py-4 border-0 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#04622E]/20 text-gray-700 placeholder-gray-400 bg-gray-50"
+                      />
+                    </div>
+                    <button className="group px-8 py-4 bg-gradient-to-r from-[#04622E] to-[#035a29] text-white rounded-xl hover:shadow-lg transition-all duration-300 font-semibold flex items-center justify-center gap-2 hover:scale-105">
+                      Get Free Proposal
+                      <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </form>
+          {/* <InputWithButton /> */}
+
+          {/* Company logos with modern styling */}
+          <div className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`} style={{ animationDelay: '0.8s' }}>
+            <div className="md:text-left text-center">
+              <p className="text-sm text-gray-500 mb-4 font-medium">Trusted by industry leaders</p>
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white to-transparent"></div>
+                <img
+                  className="relative grayscale hover:grayscale-0 transition-all duration-500 opacity-60 hover:opacity-100 mx-auto md:mx-0"
+                  src={assets.companyImage || "/placeholder.svg?height=60&width=300&text=Trusted+Company+Logos"}
+                  alt="Trusted by leading companies"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      {/* right column */}
-      <div className="right">
-        <img src={heroImage} alt="" />
+
+      {/* right column - Modern animated elements */}
+      <div className="right flex-1 relative h-[500px] md:h-[600px] mt-8 md:mt-0">
+        {/* Background gradient circles */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className={`absolute animate-pulse top-10 right-10 w-32 h-32 bg-gradient-to-br from-[#04622E]/20 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
+            style={{ animationDelay: '0.2s' }} />
+          <div className={`absolute animate-pulse bottom-20 left-10 w-24 h-24 bg-gradient-to-br from-blue-500/20 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
+            style={{ animationDelay: '0.4s' }} />
+          <div className={`absolute animate-pulse top-1/2 left-1/2 w-40 h-40 bg-gradient-to-br from-purple-500/10 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
+            style={{ animationDelay: '0.6s' }} />
+        </div>
+
+        {/* Floating marketing elements */}
+        <div className="relative h-full">
+          {/* Analytics Chart */}
+          <div className={`absolute top-16 left-8 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+            style={{ animationDelay: '0.3s' }}>
+            <div className="flex items-center gap-3 mb-3">
+              <BarChart3 className="text-[#04622E] w-6 h-6 animate-pulse" />
+              <span className="font-semibold text-sm">Analytics</span>
+            </div>
+            <div className="flex gap-1">
+              {[40, 65, 45, 80, 60, 90, 75].map((height, i) => (
+                <div key={i} className="bg-gradient-to-t from-[#04622E] to-[#04622E]/60 rounded-sm animate-pulse"
+                  style={{
+                    width: '8px',
+                    height: `${height}%`,
+                    animationDelay: `${i * 0.1}s`
+                  }} />
+              ))}
+            </div>
+          </div>
+
+          {/* Growth Metric */}
+          <div className={`absolute top-32 right-12 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+            style={{ animationDelay: '0.5s' }}>
+            <div className="flex items-center gap-3">
+              <TrendingUp className="text-green-500 w-8 h-8 animate-pulse" />
+              <div>
+                <div className="text-2xl font-bold text-green-500">+247%</div>
+                <div className="text-sm text-gray-600">Growth</div>
+              </div>
+            </div>
+          </div>
+
+          {/* Users/Audience */}
+          <div className={`absolute top-80 left-16 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+            style={{ animationDelay: '0.7s' }}>
+            <div className="flex items-center gap-3">
+              <Users className="text-blue-500 w-8 h-8 animate-pulse" />
+              <div>
+                <div className="text-2xl font-bold">50K+</div>
+                <div className="text-sm text-gray-600">Audience</div>
+              </div>
+            </div>
+          </div>
+
+          {/* Target/ROI */}
+          <div className={`absolute bottom-32 right-8 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+            style={{ animationDelay: '0.9s' }}>
+            <div className="flex items-center gap-3">
+              <Target className="text-red-500 w-8 h-8 animate-pulse" />
+              <div>
+                <div className="text-2xl font-bold">300%</div>
+                <div className="text-sm text-gray-600">ROI</div>
+              </div>
+            </div>
+          </div>
+
+          {/* Digital Reach */}
+          <div className={`absolute bottom-16 left-4 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+            style={{ animationDelay: '1.1s' }}>
+            <div className="flex items-center gap-3">
+              <Globe className="text-purple-500 w-8 h-8 animate-pulse" />
+              <div>
+                <div className="text-2xl font-bold">Global</div>
+                <div className="text-sm text-gray-600">Reach</div>
+              </div>
+            </div>
+          </div>
+
+          {/* Performance Lightning */}
+          <div className={`absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gradient-to-br from-[#04622E] to-[#035a29] rounded-full p-8 shadow-2xl transition-all duration-1000 hover:scale-110 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
+            style={{ animationDelay: '0.8s' }}>
+            <Zap className="text-white w-12 h-12 animate-pulse" />
+          </div>
+
+          {/* Connecting lines/dots */}
+          <svg className="absolute inset-0 w-full h-full pointer-events-none">
+            <defs>
+              <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#04622E" stopOpacity="0.3" />
+                <stop offset="100%" stopColor="#04622E" stopOpacity="0.1" />
+              </linearGradient>
+            </defs>
+            {isVisible && (
+              <>
+                <line x1="25%" y1="30%" x2="75%" y2="45%" stroke="url(#lineGradient)" strokeWidth="2" strokeDasharray="5,5" className="animate-pulse" />
+                <line x1="70%" y1="60%" x2="30%" y2="75%" stroke="url(#lineGradient)" strokeWidth="2" strokeDasharray="5,5" className="animate-pulse" />
+                <circle cx="50%" cy="50%" r="3" fill="#04622E" className="animate-ping" />
+              </>
+            )}
+          </svg>
+        </div>
       </div>
     </section>
   );

@@ -109,11 +109,11 @@ const PrivacyPolicy = () => {
             <p className="font-medium">
               If you have questions or concerns about this policy, email us at{" "}
               <a
-                href="mailto:privacy@example.com"
+                href="mailto:info@zakeritsolutions.com"
                 className="underline"
                 style={{ color: "#07612F" }}
               >
-                privacy@example.com
+                info@zakeritsolutions.com
               </a>
               .
             </p>
@@ -122,7 +122,7 @@ const PrivacyPolicy = () => {
           <div className="mt-10">
             <Link
               to="/"
-              onClick={()=>scrollTo(0,0)}
+              onClick={() => scrollTo(0, 0)}
               className="inline-block px-6 py-2 rounded-md border-2"
               style={{ borderColor: "#07612F", color: "#07612F" }}
             >
