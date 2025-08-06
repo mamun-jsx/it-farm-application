@@ -17,7 +17,6 @@ const ContactUsFdata = () => {
     }
   };
 
-  console.log("data is here ---> ", data);
   useEffect(() => {
     fetchClientRequests(); // initial fetch on mount
   }, []);

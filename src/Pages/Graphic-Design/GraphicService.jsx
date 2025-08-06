@@ -15,7 +15,7 @@ const GraphicService = () => {
   const { id } = useParams();
 
   const [serviceItem, setServiceItem] = useState(null);
-  console.log("this is the id of content service item -> ", serviceItem);
+
   useEffect(() => {
     //! Find the service that matches the id
     const foundService = graphics_design.find(

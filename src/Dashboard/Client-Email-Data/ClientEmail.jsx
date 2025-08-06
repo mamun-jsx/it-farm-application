@@ -192,7 +192,7 @@ const ClientEmail = () => {
                       {emailObj.createdAt
                         ? formatDate(emailObj.createdAt)
                         : "N/A"}
-                      {console.log(emails)}
+                     
                     </TableCell>
                     <TableCell className="text-center">
                       <Button

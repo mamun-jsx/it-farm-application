@@ -24,9 +24,8 @@ export default function ContactFormCTA() {
   };
 
   const onSubmit = (data) => {
-    console.log("Form submitted:", data);
     axiosInstance.post("/api/send-short-data", data).then((res) => {
-      console.log("data is here ---> ", res.data);
+      
       toast.success("Form submitted successfully!", {
         position: "top-right",
         style: {
