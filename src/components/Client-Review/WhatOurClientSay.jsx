@@ -23,7 +23,7 @@ const WhatOurClientSay = () => {
         {clientData.map((client) => (
           <article
             key={client.id}
-            className="p-6 bg-white rounded-lg shadow-md text-center flex flex-col h-full"
+            className="p-6 bg-gray-50 rounded-lg shadow-md text-center flex flex-col h-full "
           >
             <img
               src={client.image}

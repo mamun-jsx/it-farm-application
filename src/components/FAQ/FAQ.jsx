@@ -1,22 +1,24 @@
-import { useState } from "react"
-import { ChevronDown } from "lucide-react"
-import { cn } from "@/lib/utils"
+import { useState } from "react";
+import { ChevronDown } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 const FAQ = ({ FAQ }) => {
-  const [openItems, setOpenItems] = useState([])
+  const [openItems, setOpenItems] = useState([]);
 
   const toggleItem = (index) => {
-    setOpenItems((prev) => (prev.includes(index) ? prev.filter((i) => i !== index) : [...prev, index]))
-  }
+    setOpenItems((prev) =>
+      prev.includes(index) ? prev.filter((i) => i !== index) : [...prev, index]
+    );
+  };
 
   return (
-    <section className="mt-10 md:mt-20 mb-10 md:mb-20">
+    <section className="mt-16 lg:mt-24 md:mt-20 mb-10 md:mb-20">
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Frequently Asked Questions
+          <h2 className="text-2xl md:text-4xl lg:6xl text-left md:text-center  font-bold text-gray-900 mb-4">
+            Frequently Asked <strong className="text-primary">Questions</strong>
           </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="text-lg md:text-center text-left text-gray-600 max-w-2xl mx-auto">
             Find answers to common questions about our services and policies
           </p>
         </div>
@@ -31,7 +33,9 @@ const FAQ = ({ FAQ }) => {
                 onClick={() => toggleItem(index)}
                 className="w-full px-6 py-5 text-left bg-white hover:bg-gray-50 transition-colors duration-200 flex items-center justify-between"
               >
-                <span className="text-lg font-semibold text-gray-900 pr-4">
+                <span
+                  className={`text-lg hover:text-primary font-semibold text-gray-900 pr-4`}
+                >
                   {faq.question}
                 </span>
                 <ChevronDown
@@ -60,6 +64,6 @@ const FAQ = ({ FAQ }) => {
       </div>
     </section>
   );
-}
+};
 
-export default FAQ
+export default FAQ;

@@ -5,6 +5,7 @@ import useAllBlogs from "../../hooks/useAllBlogs";
 
 export default function BlogSection() {
   const { blogs } = useAllBlogs();
+
   return (
     <main className="my-16">
       <h2 className="text-center  text-3xl md:text-5xl  my-7 font-semibold">
@@ -24,7 +25,7 @@ export default function BlogSection() {
       <br />
       {/* blogs cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
-        {blogs.map((blog) => (
+        {blogs.slice(0, 4).map((blog) => (
           <BlogCard blog={blog} key={blog._id} />
         ))}
       </div>

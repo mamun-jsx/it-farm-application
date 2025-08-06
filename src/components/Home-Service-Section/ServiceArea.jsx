@@ -42,9 +42,9 @@ const ServiceArea = () => {
               </h3>
               <p className="text-gray-600 text-sm flex-grow">
                 {service.description}{" "}
-                <span className="text-[#04622E] font-extrabold underline">
+                <span className="text-primary animate-pulse font-extrabold underline">
                   {" "}
-                  View Service <span className="animate-pulse">✔️</span>{" "}
+                  View Service 
                 </span>
               </p>
             </div>

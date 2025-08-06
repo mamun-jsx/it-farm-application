@@ -25,8 +25,8 @@ export default function ClientResultsSection() {
   return (
     <section className="lg:px-36 md:px-12 px-4 py-10">
       <div className="container mx-auto">
-        <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-center mb-12 text-primary">
-          Our Clients Get Results
+        <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-center mb-12">
+          Our Clients <strong className="text-primary"> Get Results</strong>
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">

@@ -14,7 +14,7 @@ const BlogCard = ({ blog }) => {
   
 
   return (
-    <article className="border border-primary rounded-lg shadow-md p-6 bg-white hover:shadow-lg transition hover:-translate-y-1 flex flex-col justify-between h-full">
+    <article className="border border-primary rounded-lg shadow-md p-6 bg-gray-50 hover:shadow-lg transition hover:-translate-y-1 flex flex-col justify-between h-full">
       <div>
         <h2 className="text-xl font-bold text-primary mb-2 line-clamp-2">
           {title}
