@@ -35,7 +35,6 @@ const SmediaAdsService = () => {
       </div>
     );
   }
-  console.log(serviceItem);
   return (
     <section>
       <ServiceHero

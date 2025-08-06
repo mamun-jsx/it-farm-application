@@ -35,7 +35,7 @@ const VideoEditingService = () => {
       </div>
     );
   }
-  console.log(serviceItem);
+
   return (
     <section>
       <ServiceHero

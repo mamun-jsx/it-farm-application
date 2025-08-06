@@ -26,7 +26,7 @@ const WebService = () => {
   if (serviceItem === null) {
     return <LoadingScreen />;
   }
-console.log(serviceItem)
+
   // If no service is found
   if (!serviceItem) {
     return (

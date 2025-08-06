@@ -92,8 +92,6 @@ export default function Form() {
     axiosInstance
       .post("/api/send-request", data) //send data to backend
       .then((res) => {
-        console.log("Server response:", res.data);
-
         toast.success("Form submitted successfully!", {
           position: "top-right",
           style: {
@@ -109,7 +107,6 @@ export default function Form() {
           position: "top-right",
         });
       });
-    console.log("Form submitted:", data);
   };
 
   const handleServiceChange = (serviceId, checked) => {

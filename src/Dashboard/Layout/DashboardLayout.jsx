@@ -24,7 +24,7 @@ const DashboardLayout = () => {
   useEffect(() => {
     const fetchAdminDashboard = async () => {
       const token = localStorage.getItem("adminToken");
-      console.log("DashboardLayout Token:", token); // 🔍 Log token here too
+      console.log(token); // 🔍 Log token here too
 
       try {
         const res = await axiosInstance.get("/admin/dashboard");
