@@ -2,6 +2,7 @@ import RelationshipsResultsSection from "../../components/About-Us/Relationships
 import ResultsDrivenAgency from "../../components/About-Us/ResultsDrivenAgency";
 import ReviewSection from "../../components/About-Us/ReviewSection";
 import WhoWeAreSection from "../../components/About-Us/WhoWeAreSection";
+import MarqueSection from "../../components/Marque-Section/MarqueSection";
 
 
 const AboutUs = () => {
@@ -10,6 +11,7 @@ const AboutUs = () => {
       <WhoWeAreSection />
       <ReviewSection />
       <RelationshipsResultsSection />
+      <MarqueSection/>
       <ResultsDrivenAgency />
     </section>
   );

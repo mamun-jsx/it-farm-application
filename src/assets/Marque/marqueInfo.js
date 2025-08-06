@@ -17,7 +17,7 @@ export const marqueItem = [
   },
   {
     img: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754450801/150898105_10529405_r0szb6.png",
-    link: "/",
+    link: "/social-media-advertising/linkedinadsmanagement",
   },
   {
     img: "https://res.cloudinary.com/domsvgz4h/image/upload/v1754420365/Motion_Graphics_Effects_Integration_Icon_egrzot.png",
