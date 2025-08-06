@@ -6,9 +6,9 @@ import useAllBlogs from "../../hooks/useAllBlogs";
 export default function BlogSection() {
   const { blogs } = useAllBlogs();
   return (
-    <main className="my-14">
-      <h2 className="text-center text-3xl my-5 font-semibold">
-        All Latest Blogs Published
+    <main className="my-16">
+      <h2 className="text-center  text-3xl md:text-5xl  my-7 font-semibold">
+        All Latest <span className="text-primary">Blogs Published</span>
       </h2>
       <span className="text-center text-[#04622E] flex items-center justify-center font-semibold underline">
         <Link

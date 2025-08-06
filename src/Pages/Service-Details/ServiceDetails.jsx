@@ -8,7 +8,7 @@ const ServiceDetails = () => {
 
   return (
     <section>
-      <h2 className="text-center bg-green-600 text-2xl text-white">
+      <h2 className="text-center bg-primary text-2xl text-white">
         Service Details Page -- {id}
       </h2>
     </section>

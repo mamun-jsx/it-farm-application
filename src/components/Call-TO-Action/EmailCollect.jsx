@@ -69,7 +69,7 @@ const EmailCollect = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">
             Stay Connected
           </h2>
-          <p className="text-xl text-white leading-relaxed max-w-lg mx-auto drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+          <p className="text-lg  md:text-center text-left text-white leading-relaxed max-w-lg mx-auto drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
             Join our community and be the first to know about our latest
             updates, exclusive offers, and industry insights.
           </p>
@@ -91,11 +91,11 @@ const EmailCollect = () => {
             <Button
               type="submit"
               disabled={isLoading}
-              className="h-12 px-8 bg-white text-green-700 hover:bg-gray-100 hover:text-green-800 font-semibold transition-all duration-200 shadow-lg hover:shadow-xl disabled:opacity-50"
+              className="h-12 px-8 bg-white text-primary hover:bg-gray-100 hover:text-primary font-semibold transition-all duration-200 shadow-lg hover:shadow-xl disabled:opacity-50"
             >
               {isLoading ? (
                 <div className="flex items-center gap-2">
-                  <div className="w-4 h-4 border-2 border-green-700 border-t-transparent rounded-full animate-spin"></div>
+                  <div className="w-4 h-4 border-2 border-primary border-t-transparent rounded-full animate-spin"></div>
                   Sending...
                 </div>
               ) : (
@@ -107,7 +107,7 @@ const EmailCollect = () => {
             </Button>
           </div>
 
-          <p className="text-sm text-white mt-4 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+          <p className="text-sm text-white mt-6  drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
             We respect your privacy. Unsubscribe at any time.
           </p>
         </form>

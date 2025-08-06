@@ -24,10 +24,10 @@ const IndustriesWeServe = ({ items }) => {
     <section className="py-16 max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
       {/* Header */}
       <div className="text-center mb-12">
-        <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-          Industries We Serve
+        <h2 className="text-4xl md:text-5xl md:text-center text-left font-bold text-gray-900 mb-4">
+          Industries <span className="text-primary">We Serve</span>
         </h2>
-        <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+        <p className="text-lg md:text-center text-left text-gray-600 max-w-2xl mx-auto">
           We deliver tailored solutions across diverse industries, bringing
           expertise and innovation to every sector we serve.
         </p>
@@ -78,14 +78,14 @@ const IndustriesWeServe = ({ items }) => {
 
       {/* Call to action */}
       <div className="text-center mt-12">
-        <p className="text-gray-600 mb-6">
+        <p className="text-gray-600 mb-6 md:text-center text-left">
           Don't see your industry? We adapt our solutions to meet your specific
           needs.
         </p>
         <Link to={"/contact-us"}>
           <button
             onClick={() => scrollTo(0, 0)}
-            className="inline-flex animate-bounce items-center gap-2 bg-primary text-white font-semibold px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 cursor-pointer"
+            className="inline-flex mt-2 animate-bounce items-center gap-2 bg-primary text-white font-semibold px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 cursor-pointer"
           >
             Get Started Todays
             <svg

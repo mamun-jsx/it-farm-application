@@ -44,14 +44,14 @@ const ClientResult = () => {
 
             <div className="flex items-center text-center justify-around my-4">
               <div className="">
-                <p className="text-green-700 font-extrabold md:text-6xl text-3xl">
+                <p className="text-primary font-extrabold md:text-6xl text-3xl">
                   +664%
                 </p>
                 <p>Organic Traffic</p>
               </div>
               <div className="h-20 w-1 bg-gray-500"></div>
               <div>
-                <p className="text-green-700 font-extrabold md:text-6xl text-3xl">
+                <p className="text-primary font-extrabold md:text-6xl text-3xl">
                   +360%
                 </p>
                 <p>Online Leads</p>
@@ -73,14 +73,14 @@ const ClientResult = () => {
             {/* bottom content */}
             <div className="flex items-center text-center  justify-around my-4">
               <div className="">
-                <p className="text-green-700 font-extrabold md:text-6xl text-3xl">
+                <p className="text-primary font-extrabold md:text-6xl text-3xl">
                   +664%
                 </p>
                 <p>Organic Traffic</p>
               </div>
               <div className="h-20 w-1 bg-gray-500"></div>
               <div>
-                <p className="text-green-700 font-extrabold md:text-6xl text-3xl">
+                <p className="text-primary font-extrabold md:text-6xl text-3xl">
                   +360%
                 </p>
                 <p>Online Leads</p>

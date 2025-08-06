@@ -10,10 +10,10 @@ const WhatOurClientSay = () => {
 
   return (
     <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 mt-12">
-      <h2 className="text-3xl md:text-5xl font-semibold text-center my-4">
+      <h2 className="text-2xl text-left font-extrabold  md:text-5xl md:font-semibold md:text-center my-4">
         What Our <strong className="text-[#04622E]">Client Are Saying</strong>
       </h2>
-      <p className="text-center p-1 md:p-2">
+      <p className="lg:text-center p-1 md:p-2 md:text-center text-left">
         Don’t just take our word for it. Hear from our clients how our
         full-service marketing <br /> agency has helped them achieve their
         growth goals.
@@ -31,7 +31,7 @@ const WhatOurClientSay = () => {
               className="w-20 h-20 rounded-full mx-auto mb-4 object-cover"
             />
             <h3 className="text-xl font-semibold mb-2">{client.headLine}</h3>
-            <p className="text-gray-600 italic text-sm leading-relaxed mb-4">
+            <p className="text-gray-600 italic md:text-center text-left text-sm leading-relaxed mb-4">
               {client.description}
             </p>
             <div className="mt-auto">

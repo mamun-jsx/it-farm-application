@@ -9,7 +9,7 @@ const CallTOAction = () => {
           READY TO
           <strong> GROW YOUR BUSINESS?</strong>
         </h1>
-        <p className="text-center px-3 md:px-0 max-w-4xl mx-auto pb-4">
+        <p className="md:text-center px-3 md:px-0 max-w-4xl mx-auto pb-4">
           If you’re looking for the best marketing agency that delivers real
           results — not just clicks and impressions — you’re in the right place.
           Contact us to work with a results-driven digital marketing agency.

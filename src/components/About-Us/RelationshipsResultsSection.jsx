@@ -8,12 +8,12 @@ export default function RelationshipsResultsSection() {
         <div className="lg:w-1/2 space-y-6">
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-gray-800 leading-snug">
             We’re All About <br />
-            <span className="text-green-700">Relationships and Results</span>
+            <span className="text-primary">Relationships and Results</span>
           </h2>
           <p className="text-gray-700 text-base leading-relaxed">
             Our team is a tight-knit squad of developers, designers, marketers,
             and thinkers who live and
-            <span className="text-green-700 font-medium">
+            <span className="text-primary font-medium">
               breathe tech. From startups to enterprise, from Bangladesh to
               beyond—we help brands scale
             </span>{" "}
