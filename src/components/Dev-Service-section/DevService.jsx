@@ -10,7 +10,7 @@ const DevService = ({ subTitle, title, devService }) => {
             Our {title}
           </h2>
           {subTitle && (
-            <p className="mt-4 text-sm font-semibold text-primary uppercase tracking-wider mb-4 inline-block px-4 py-2 bg-blue-100 rounded-full">
+            <p className=" mt-4 text-[10px] md:text-sm font-semibold text-primary uppercase tracking-wider mb-4 inline-block px-4 py-2 bg-blue-100 rounded-full">
               {subTitle}
             </p>
           )}
