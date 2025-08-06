@@ -108,7 +108,7 @@ export const footerItem = [
     ],
   },
   {
-    title: "Social Media Advertising",
+    title: "Social Media Ads",
     url: "/social-media-advertising",
     links: [
       {
@@ -134,6 +134,32 @@ export const footerItem = [
       {
         name: "Pinterest Ads",
         href: "/social-media-advertising/printerestadsmanagmentservices",
+      },
+    ],
+  },
+  {
+    title: "Saker-It-Solutions",
+    url: "/",
+    links: [
+      {
+        name: "About Us",
+        href: "/about-us",
+      },
+      {
+        name: "Contact Us",
+        href: "/contact-us",
+      },
+      {
+        name: "Blogs",
+        href: "/all-blogs",
+      },
+      {
+        name: "Privacy Policy",
+        href: "/privacy-and-policy",
+      },
+      {
+        name: "Terms & Conditions",
+        href: "/terms-and-conditions",
       },
     ],
   },

@@ -3,7 +3,7 @@ const ServicePageContent = ({ title, descriptions, picture, altText }) => {
     <section className="my-10 flex flex-col lg:flex-row gap-10 max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 items-center">
       {/* Text Content */}
       <div className="leading-relaxed lg:w-1/2 w-full">
-        <h2 className="font-black text-xl md:text-3xl text-secondary mb-5">
+        <h2 className="font-black text-[18px]  md:text-3xl text-secondary mb-5">
           {title}
         </h2>
         <p className="leading-7">{descriptions}</p>

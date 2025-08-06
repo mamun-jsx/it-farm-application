@@ -19,7 +19,7 @@ const WhyChooseService = ({
         <div className="leading-relaxed lg:w-1/2 w-full">
           <h2
             id="why-choose-title"
-            className="font-black text-xl md:text-2xl lg:text-3xl text-secondary mb-4 md:mb-6"
+            className="font-black text-[17px] md:text-2xl lg:text-3xl text-secondary mb-4 md:mb-6"
           >
             {title}
           </h2>
