@@ -52,7 +52,9 @@ export default function ContactFormCTA() {
           </span>
           <div className="w-14 h-14 rounded-full p-3 bg-white border-2">
             <img
-              src={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754413631/Message_Icon_vswz3x.svg'}
+              src={
+                "https://res.cloudinary.com/domsvgz4h/image/upload/v1754413631/Message_Icon_vswz3x.svg"
+              }
               alt="Contact representative"
             />
           </div>
@@ -74,8 +76,7 @@ export default function ContactFormCTA() {
               <div>
                 <h3 className="font-bold text-lg">Experience Real Results.</h3>
                 <p className="text-sm opacity-90">
-                  Partner with ZAKER IT SOLUTIONS and scale your
-                  business.
+                  Partner with ZAKER IT SOLUTIONS and scale your business.
                 </p>
               </div>
             </div>
@@ -154,7 +155,7 @@ export default function ContactFormCTA() {
               <Input
                 className="text-black"
                 type="text"
-                placeholder="How Did You Hear About Thrive?"
+                placeholder="How Did You Hear About Us?"
                 {...register("source")}
               />
             </div>
@@ -171,7 +172,6 @@ export default function ContactFormCTA() {
                 In a hurry? Call us at{" "}
                 <Link
                   to="tel:+8801540122046"
-
                   className="text-[#04622E] underline font-semibold"
                 >
                   (+880) 1540122046
@@ -179,7 +179,7 @@ export default function ContactFormCTA() {
               </p>
               <p className="text-xs text-gray-500">
                 By submitting your phone number, you agree to receiving texts
-                from Thrive Ideas.
+                from Zaker-It-Solution Ideas.
               </p>
             </div>
           </form>

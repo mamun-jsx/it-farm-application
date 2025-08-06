@@ -7,7 +7,7 @@ export const graphics_design = [
     title: " Logo & Brand Identity Design Services",
     headline: "Build a Strong, Memorable Brand Identity That Lasts",
     shortDescription:
-      "At Zaker IT Solutions (ZIS), we specialize in creating distinctive logo and brand identity designs that set your business apart. A well-crafted brand identity builds trust, evokes emotion, and creates lasting impressions — helping your business grow and thrive.",
+      "At Zaker IT Solutions (ZIS), we specialize in creating distinctive logo and brand identity designs that set your business apart. A well-crafted brand identity builds trust, evokes emotion, and creates lasting impressions — helping your business grow and Zaker-It-Solution.",
     whyChooseTitle: " Why Invest in Professional Logo & Brand Identity Design?",
     whyChooseSubHeading:
       "Your logo is the face of your business. Together with a cohesive brand identity, it:",

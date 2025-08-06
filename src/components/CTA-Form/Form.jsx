@@ -235,10 +235,7 @@ export default function Form() {
                   name="companySize"
                   control={control}
                   render={({ field }) => (
-                    <Select
-                      onValueChange={field.onChange}
-                      value={field.value}
-                    >
+                    <Select onValueChange={field.onChange} value={field.value}>
                       <SelectTrigger className={"w-full"}>
                         <SelectValue placeholder="Company Size*" />
                       </SelectTrigger>
@@ -263,7 +260,7 @@ export default function Form() {
                         value={field.value}
                       >
                         <SelectTrigger className={"w-full"}>
-                          <SelectValue placeholder="How did you hear about Thrive?" />
+                          <SelectValue placeholder="How did you hear about Us?" />
                         </SelectTrigger>
                         <SelectContent>
                           {hearAboutOptions.map((option) => (
@@ -365,9 +362,9 @@ export default function Form() {
       </div>
       <div className="text-xs text-white mt-4 leading-relaxed">
         By checking the box above, you consent to receive informational SMS and
-        SMS-based appointment reminders from Thrive Ideas at the phone number
-        provided. Msg & data rates may apply. Msg frequency varies. Unsubscribe
-        at any time by replying STOP. Reply HELP for help.{" "}
+        SMS-based appointment reminders from Zaker-It-Solution Ideas at the
+        phone number provided. Msg & data rates may apply. Msg frequency varies.
+        Unsubscribe at any time by replying STOP. Reply HELP for help.{" "}
         <Link
           onClick={() => scrollTo(0, 0)}
           to="/terms-and-conditions"
