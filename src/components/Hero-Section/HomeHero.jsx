@@ -44,7 +44,7 @@ export default function HomeHero() {
   }, []);
 
   return (
-    <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 md:flex gap-8 my-10 items-center">
+    <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 lg:flex gap-8 my-10 items-center">
       {/* left column - Modern Professional Design */}
       <div className="left flex-1 relative">
         {/* Background decorative elements */}
@@ -140,32 +140,32 @@ export default function HomeHero() {
       </div>
 
       {/* right column - Modern animated elements */}
-      <div className="right flex-1 relative h-[500px] md:h-[600px] mt-8 md:mt-0">
+      <div className="right flex-1 relative h-[400px] sm:h-[500px] md:h-[600px] mt-8 md:mt-0">
         {/* Background gradient circles */}
         <div className="absolute inset-0 overflow-hidden">
-          <div className={`absolute animate-pulse top-10 right-10 w-32 h-32 bg-gradient-to-br from-[#04622E]/20 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
+          <div className={`absolute animate-pulse top-4 sm:top-10 right-4 sm:right-10 w-16 h-16 sm:w-24 sm:h-24 md:w-32 md:h-32 bg-gradient-to-br from-[#04622E]/20 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
             style={{ animationDelay: '0.2s' }} />
-          <div className={`absolute animate-pulse bottom-20 left-10 w-24 h-24 bg-gradient-to-br from-blue-500/20 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
+          <div className={`absolute animate-pulse bottom-16 sm:bottom-20 left-4 sm:left-10 w-12 h-12 sm:w-16 sm:h-16 md:w-24 md:h-24 bg-gradient-to-br from-blue-500/20 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
             style={{ animationDelay: '0.4s' }} />
-          <div className={`absolute animate-pulse top-1/2 left-1/2 w-40 h-40 bg-gradient-to-br from-purple-500/10 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
+          <div className={`absolute animate-pulse top-1/2 left-1/2 w-20 h-20 sm:w-28 sm:h-28 md:w-40 md:h-40 bg-gradient-to-br from-purple-500/10 to-transparent rounded-full transition-all duration-1000 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
             style={{ animationDelay: '0.6s' }} />
         </div>
 
         {/* Floating marketing elements */}
         <div className="relative h-full">
           {/* Analytics Chart */}
-          <div className={`absolute top-16 left-8 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+          <div className={`absolute top-8 sm:top-12 md:top-16 left-2 sm:left-4 md:left-8 bg-white rounded-xl sm:rounded-2xl shadow-xl p-3 sm:p-4 md:p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
             style={{ animationDelay: '0.3s' }}>
-            <div className="flex items-center gap-3 mb-3">
-              <BarChart3 className="text-[#04622E] w-6 h-6 animate-pulse" />
-              <span className="font-semibold text-sm">Analytics</span>
+            <div className="flex items-center gap-2 sm:gap-3 mb-2 sm:mb-3">
+              <BarChart3 className="text-[#04622E] w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 animate-pulse" />
+              <span className="font-semibold text-xs sm:text-sm">Analytics</span>
             </div>
             <div className="flex gap-1">
               {[40, 65, 45, 80, 60, 90, 75].map((height, i) => (
                 <div key={i} className="bg-gradient-to-t from-[#04622E] to-[#04622E]/60 rounded-sm animate-pulse"
                   style={{
-                    width: '8px',
-                    height: `${height}%`,
+                    width: '6px',
+                    height: `${Math.max(height * 0.6, 20)}px`,
                     animationDelay: `${i * 0.1}s`
                   }} />
               ))}
@@ -173,61 +173,61 @@ export default function HomeHero() {
           </div>
 
           {/* Growth Metric */}
-          <div className={`absolute top-32 right-12 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+          <div className={`absolute top-20 sm:top-28 md:top-32 right-2 sm:right-6 md:right-12 bg-white rounded-xl sm:rounded-2xl shadow-xl p-3 sm:p-4 md:p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
             style={{ animationDelay: '0.5s' }}>
-            <div className="flex items-center gap-3">
-              <TrendingUp className="text-green-500 w-8 h-8 animate-pulse" />
+            <div className="flex items-center gap-2 sm:gap-3">
+              <TrendingUp className="text-green-500 w-5 h-5 sm:w-6 sm:h-6 md:w-8 md:h-8 animate-pulse" />
               <div>
-                <div className="text-2xl font-bold text-green-500">+247%</div>
-                <div className="text-sm text-gray-600">Growth</div>
+                <div className="text-lg sm:text-xl md:text-2xl font-bold text-green-500">+247%</div>
+                <div className="text-xs sm:text-sm text-gray-600">Growth</div>
               </div>
             </div>
           </div>
 
           {/* Users/Audience */}
-          <div className={`absolute top-80 left-16 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+          <div className={`absolute top-48 sm:top-64 md:top-80 left-4 sm:left-8 md:left-16 bg-white rounded-xl sm:rounded-2xl shadow-xl p-3 sm:p-4 md:p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
             style={{ animationDelay: '0.7s' }}>
-            <div className="flex items-center gap-3">
-              <Users className="text-blue-500 w-8 h-8 animate-pulse" />
+            <div className="flex items-center gap-2 sm:gap-3">
+              <Users className="text-blue-500 w-5 h-5 sm:w-6 sm:h-6 md:w-8 md:h-8 animate-pulse" />
               <div>
-                <div className="text-2xl font-bold">50K+</div>
-                <div className="text-sm text-gray-600">Audience</div>
+                <div className="text-lg sm:text-xl md:text-2xl font-bold">50K+</div>
+                <div className="text-xs sm:text-sm text-gray-600">Audience</div>
               </div>
             </div>
           </div>
 
           {/* Target/ROI */}
-          <div className={`absolute bottom-32 right-8 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+          <div className={`absolute bottom-20 sm:bottom-28 md:bottom-32 right-2 sm:right-4 md:right-8 bg-white rounded-xl sm:rounded-2xl shadow-xl p-3 sm:p-4 md:p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
             style={{ animationDelay: '0.9s' }}>
-            <div className="flex items-center gap-3">
-              <Target className="text-red-500 w-8 h-8 animate-pulse" />
+            <div className="flex items-center gap-2 sm:gap-3">
+              <Target className="text-red-500 w-5 h-5 sm:w-6 sm:h-6 md:w-8 md:h-8 animate-pulse" />
               <div>
-                <div className="text-2xl font-bold">300%</div>
-                <div className="text-sm text-gray-600">ROI</div>
+                <div className="text-lg sm:text-xl md:text-2xl font-bold">300%</div>
+                <div className="text-xs sm:text-sm text-gray-600">ROI</div>
               </div>
             </div>
           </div>
 
           {/* Digital Reach */}
-          <div className={`absolute bottom-16 left-4 bg-white rounded-2xl shadow-xl p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+          <div className={`absolute bottom-8 sm:bottom-12 md:bottom-16 left-1 sm:left-2 md:left-4 bg-white rounded-xl sm:rounded-2xl shadow-xl p-3 sm:p-4 md:p-6 transition-all duration-1000 hover:scale-105 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
             style={{ animationDelay: '1.1s' }}>
-            <div className="flex items-center gap-3">
-              <Globe className="text-purple-500 w-8 h-8 animate-pulse" />
+            <div className="flex items-center gap-2 sm:gap-3">
+              <Globe className="text-purple-500 w-5 h-5 sm:w-6 sm:h-6 md:w-8 md:h-8 animate-pulse" />
               <div>
-                <div className="text-2xl font-bold">Global</div>
-                <div className="text-sm text-gray-600">Reach</div>
+                <div className="text-lg sm:text-xl md:text-2xl font-bold">Global</div>
+                <div className="text-xs sm:text-sm text-gray-600">Reach</div>
               </div>
             </div>
           </div>
 
-          {/* Performance Lightning */}
-          <div className={`absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gradient-to-br from-[#04622E] to-[#035a29] rounded-full p-8 shadow-2xl transition-all duration-1000 hover:scale-110 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
+          {/* Performance Lightning - Center element */}
+          <div className={`absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gradient-to-br from-[#04622E] to-[#035a29] rounded-full p-4 sm:p-6 md:p-8 shadow-2xl transition-all duration-1000 hover:scale-110 ${isVisible ? 'scale-100 opacity-100' : 'scale-0 opacity-0'}`}
             style={{ animationDelay: '0.8s' }}>
-            <Zap className="text-white w-12 h-12 animate-pulse" />
+            <Zap className="text-white w-6 h-6 sm:w-8 sm:h-8 md:w-12 md:h-12 animate-pulse" />
           </div>
 
-          {/* Connecting lines/dots */}
-          <svg className="absolute inset-0 w-full h-full pointer-events-none">
+          {/* Connecting lines/dots - Hidden on very small screens */}
+          <svg className="absolute inset-0 w-full h-full pointer-events-none hidden sm:block">
             <defs>
               <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
                 <stop offset="0%" stopColor="#04622E" stopOpacity="0.3" />
