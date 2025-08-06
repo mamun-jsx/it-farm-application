@@ -33,8 +33,10 @@ html {
   border-top: 12px solid #07612f; /* Triangle color */
   margin: 0 10px;
 }
-
-
+/* overflow for vertical will be hidden  */
+body {
+  overflow-x: hidden;
+}
 
 /* custom divider ends here */
 
