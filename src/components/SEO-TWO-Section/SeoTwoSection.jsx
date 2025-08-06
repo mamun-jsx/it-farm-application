@@ -4,7 +4,7 @@ const SeoTwoSection = () => {
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row gap-8 md:gap-16">
         {/* On-Page SEO */}
         <div className="flex-1 bg-white shadow-md rounded-2xl p-6">
-          <h2 className="text-2xl font-bold text-green-800 mb-4">
+          <h2 className="text-2xl font-bold text-primary mb-4">
             🔹 On-Page SEO
           </h2>
           <p className="text-gray-700 mb-4">

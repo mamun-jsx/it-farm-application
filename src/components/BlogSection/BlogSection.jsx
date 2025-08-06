@@ -8,7 +8,7 @@ export default function BlogSection() {
   return (
     <main className="my-16">
       <h2 className="text-center  text-3xl md:text-5xl  my-7 font-semibold">
-        All Latest <span className="text-primary">Blogs Published</span>
+        All Latest <strong className="text-primary">Blogs Published</strong>
       </h2>
       <span className="text-center text-primary flex items-center justify-center font-semibold underline">
         <Link

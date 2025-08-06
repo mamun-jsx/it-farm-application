@@ -11,13 +11,13 @@ import IndustriesWeServe from "../../components/Industries-We-Serve/IndustriesWe
 import MarqueSection from "../../components/Marque-Section/MarqueSection";
 
 const Home = () => {
-
   return (
     <section>
       <HomeHero />
       <ReviewSection />
       {/* <ClientResult /> */}
-      <MarqueSection/>
+      {/* our popular service section is----> marqueSection */}
+      <MarqueSection />
       <br /> <br />
       <WhatOurClientSay />
       <ServiceArea />
@@ -29,7 +29,8 @@ const Home = () => {
           "Non-Profit Organizations",
           "Technology & Startups",
           "Marketing & Advertising",
-          "Entertainment & Event Management","Video Editing Industry"
+          "Entertainment & Event Management",
+          "Video Editing Industry",
         ]}
       />
       <CallTOAction />

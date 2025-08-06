@@ -21,10 +21,10 @@ const MarqueSection = () => {
   }
 
   return (
-    <section className="w-full my-14">
-      <h2 className="text-center text-3xl md:text-4xl font-bold mb-5 text-primary drop-shadow-[0_1px_2px_rgba(0,0,0,0.25)]">
+    <section className="w-full my-16">
+      <h2 className="text-center text-3xl md:text-5xl  font-bold mb-5  drop-shadow-[0_1px_2px_rgba(0,0,0,0.25)]">
         {" "}
-        Our Popular Services
+        Our Popular <strong className="text-primary">Services</strong>
       </h2>
       <br />
       <Divider /> <br /> <br />

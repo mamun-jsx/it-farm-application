@@ -25,7 +25,7 @@ const IndustriesWeServe = ({ items }) => {
       {/* Header */}
       <div className="text-center mb-12">
         <h2 className="text-4xl md:text-5xl md:text-center text-left font-bold text-gray-900 mb-4">
-          Industries <span className="text-primary">We Serve</span>
+          Industries <strong className="text-primary">We Serve</strong>
         </h2>
         <p className="text-lg md:text-center text-left text-gray-600 max-w-2xl mx-auto">
           We deliver tailored solutions across diverse industries, bringing

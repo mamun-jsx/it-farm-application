@@ -11,7 +11,7 @@ const ServiceArea = () => {
     <section className="w-full bg-gray-50 my-24 py-10">
       <main className=" max-w-[1280px]  mx-auto px-4 md:px-6 lg:px-8">
         <h2 className="text-2xl text-left  md:text-5xl font-extrabold md:font-semibold md:text-center my-4">
-          Our Digital <span className="text-primary">Service Expertise</span>
+          Our Digital <strong className="text-primary">Service Expertise</strong>
         </h2>
         <p className="md:text-center max-w-4xl mx-auto  p-1 md:p-2">
           Zaker It Solution offers data-driven digital marketing solutions that
@@ -28,7 +28,7 @@ const ServiceArea = () => {
                 scrollTo(0, 0);
               }}
               key={service.id}
-              className="p-6 border-3 border-l-black border-b-black border-primary hover:cursor-pointer bg-white rounded-lg shadow-2xl hover:shadow-lg transition-shadow duration-300 flex flex-col"
+              className="p-6 border-2 border-l-black border-b-black border-primary hover:cursor-pointer bg-white rounded-lg shadow-2xl hover:shadow-lg transition-shadow duration-300 flex flex-col"
             >
               {/* Title as clickable link */}
               <Link
