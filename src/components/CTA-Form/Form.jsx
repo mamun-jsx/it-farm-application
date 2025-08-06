@@ -138,7 +138,7 @@ export default function Form() {
             <p className="text-sm text-gray-600">
               Partner with{" "}
               <span className="text-[#04622E] font-semibold">
-                Thrive Internet Marketing Agency
+                ZAKER IT SOLUTIONS
               </span>{" "}
               and <span className="text-[#04622E] font-semibold">scale</span>{" "}
               your business.
@@ -176,7 +176,7 @@ export default function Form() {
               </div>
 
               {/* Company and Website */}
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <Input
                     {...register("company")}
@@ -200,7 +200,7 @@ export default function Form() {
               </div>
 
               {/* Email and Phone */}
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <Input
                     {...register("email")}
@@ -215,14 +215,10 @@ export default function Form() {
                   )}
                 </div>
                 <div>
-                  <div className="flex">
-                    <div className="flex items-center justify-center">
-                      whats App
-                    </div>
+                  <div>
                     <Input
                       {...register("phone")}
-                      placeholder="Number"
-                      className="flex-1 ml-2"
+                      placeholder="WhatsApp Number"
                     />
                   </div>
                   {errors.phone && (
@@ -234,30 +230,29 @@ export default function Form() {
               </div>
 
               {/* Company Size and Hear About */}
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <Controller
-                    name="companySize"
-                    control={control}
-                    render={({ field }) => (
-                      <Select
-                        onValueChange={field.onChange}
-                        value={field.value}
-                      >
-                        <SelectTrigger>
-                          <SelectValue placeholder="Company Size*" />
-                        </SelectTrigger>
-                        <SelectContent>
-                          {companySizes.map((size) => (
-                            <SelectItem key={size} value={size}>
-                              {size}
-                            </SelectItem>
-                          ))}
-                        </SelectContent>
-                      </Select>
-                    )}
-                  />
-                </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <Controller
+                  name="companySize"
+                  control={control}
+                  render={({ field }) => (
+                    <Select
+                      onValueChange={field.onChange}
+                      value={field.value}
+                    >
+                      <SelectTrigger className={"w-full"}>
+                        <SelectValue placeholder="Company Size*" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {companySizes.map((size) => (
+                          <SelectItem key={size} value={size}>
+                            {size}
+                          </SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  )}
+                />
+
                 <div>
                   <Controller
                     name="hearAbout"
@@ -267,7 +262,7 @@ export default function Form() {
                         onValueChange={field.onChange}
                         value={field.value}
                       >
-                        <SelectTrigger>
+                        <SelectTrigger className={"w-full"}>
                           <SelectValue placeholder="How did you hear about Thrive?" />
                         </SelectTrigger>
                         <SelectContent>
@@ -286,7 +281,7 @@ export default function Form() {
               {/* Services */}
               <div>
                 <h3 className="font-semibold mb-3">Services*</h3>
-                <div className="grid grid-cols-3 gap-3">
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                   {services.map((service) => (
                     <div
                       key={service.id}
@@ -360,7 +355,9 @@ export default function Form() {
 
               <div className="text-center text-xs text-gray-500 mt-4">
                 In a hurry? Call{" "}
-                <span className="text-[#04622E]">866-908-4748</span>
+                <Link className="text-[#04622E]" to="tel:+8801341734714">
+                  (+880) 1341734714
+                </Link>
               </div>
             </form>
           </CardContent>

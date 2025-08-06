@@ -67,10 +67,9 @@ export default function FromSidebar() {
           <div className="flex items-start text-green-100">
             <MapPin className="w-4 h-4 mr-2 mt-0.5 flex-shrink-0" />
             <div>
-              <p>4604 Park Springs Blvd</p>
-              <p>Suite 140</p>
-              <p>Arlington, TX 76017</p>
-              <p className="mt-2">(817) 642-9686</p>
+              <p>Merull 12/4</p>
+              <p>Badda Dhaka-1212</p>
+              <p className="mt-2">(+880) 1540122046</p>
             </div>
           </div>
         </div>
@@ -85,7 +84,7 @@ export default function FromSidebar() {
           <h4 className="font-bold mb-2 mt-4">Main Phone:</h4>
           <div className="flex items-start text-green-100">
             <Phone className="w-4 h-4 mr-2 mt-0.5 flex-shrink-0" />
-            <p>(866) 908-4748</p>
+            <p>(+880) 1540122046</p>
           </div>
         </div>
       </div>

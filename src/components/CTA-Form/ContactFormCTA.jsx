@@ -7,6 +7,7 @@ import { X } from "lucide-react";
 import { assets } from "../../assets/assets";
 import axiosInstance from "../../AxiosApi/axiosInstance";
 import { toast } from "sonner";
+import { Link } from "react-router-dom";
 
 export default function ContactFormCTA() {
   const [isFormOpen, setIsFormOpen] = useState(false);
@@ -168,12 +169,13 @@ export default function ContactFormCTA() {
             <div className="text-center space-y-2">
               <p className="text-sm text-gray-600">
                 In a hurry? Call us at{" "}
-                <a
-                  href="tel:866-908-4748"
+                <Link
+                  to="tel:+8801341734714"
+
                   className="text-[#04622E] underline font-semibold"
                 >
-                  866-908-4748
-                </a>
+                  (+880) 1540122046
+                </Link>
               </p>
               <p className="text-xs text-gray-500">
                 By submitting your phone number, you agree to receiving texts
