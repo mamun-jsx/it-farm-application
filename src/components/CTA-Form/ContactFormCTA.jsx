@@ -74,7 +74,7 @@ export default function ContactFormCTA() {
               <div>
                 <h3 className="font-bold text-lg">Experience Real Results.</h3>
                 <p className="text-sm opacity-90">
-                  Partner with Thrive Internet Marketing Agency and scale your
+                  Partner with ZAKER IT SOLUTIONS and scale your
                   business.
                 </p>
               </div>
@@ -170,7 +170,7 @@ export default function ContactFormCTA() {
               <p className="text-sm text-gray-600">
                 In a hurry? Call us at{" "}
                 <Link
-                  to="tel:+8801341734714"
+                  to="tel:+8801540122046"
 
                   className="text-[#04622E] underline font-semibold"
                 >

@@ -15,7 +15,7 @@ export default function MobileMenu({
                 }`}
         >
             {/* Mobile Phone */}
-            <div className="px-4 py-3 border-b border-gray-200 bg-gray-50">
+            {/* <div className="px-4 py-3 border-b border-gray-200 bg-gray-50">
                 <Link
                     to="tel:843-353-6383"
                     className="flex items-center text-green-700 hover:text-black transition-colors duration-200"
@@ -23,7 +23,7 @@ export default function MobileMenu({
                     <Phone className="h-4 w-4 mr-2" />
                     <span className="font-medium">843-353-6383</span>
                 </Link>
-            </div>
+            </div> */}
 
             {/* Mobile Navigation Items with Scrollable Container */}
             <div className="py-2 max-h-96 overflow-y-auto">

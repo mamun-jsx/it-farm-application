@@ -15,7 +15,7 @@ export default function Footer() {
           </h2>
           <p className="text-xl text-gray-300 flex items-center justify-center gap-2">
             Made with{" "}
-            <Heart className="w-5 h-5 animate-pulse  text-red-500 fill-current" />{" "}
+            ❤️
             in 25 services around the world
           </p>
         </div>

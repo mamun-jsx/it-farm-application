@@ -355,8 +355,8 @@ export default function Form() {
 
               <div className="text-center text-xs text-gray-500 mt-4">
                 In a hurry? Call{" "}
-                <Link className="text-[#04622E]" to="tel:+8801341734714">
-                  (+880) 1341734714
+                <Link className="text-[#04622E]" to="tel:+8801540122046">
+                  (+880) 1540122046
                 </Link>
               </div>
             </form>

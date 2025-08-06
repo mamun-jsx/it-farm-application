@@ -56,23 +56,23 @@ export const footerItem = [
     url: "/graphic-design",
     links: [
       {
-        name: "Logo & Brand Identity Design",
+        name: "Logo & Brand Identity",
         href: "/graphic-design/logo-&-brand",
       },
       {
-        name: "Marketing Collateral Design",
+        name: "Marketing Collateral",
         href: "/graphic-design/marketing-collateral",
       },
       {
-        name: "Social Media Graphics Design",
+        name: "Social Media Graphics",
         href: "/graphic-design/social-media-graphics",
       },
       {
-        name: "Packaging & Label Design",
+        name: "Packaging & Label",
         href: "/graphic-design/packaging-&-label",
       },
       {
-        name: "Motion Graphics Design",
+        name: "Motion Graphics",
         href: "/graphic-design/motion-graphics",
       },
     ],
@@ -112,27 +112,27 @@ export const footerItem = [
     url: "/social-media-advertising",
     links: [
       {
-        name: "Facebook Ads Management",
+        name: "Facebook Ads",
         href: "/social-media-advertising/facebookadsmanagementservice",
       },
       {
-        name: "Instagram Ads Management",
+        name: "Instagram Ads",
         href: "/social-media-advertising/instagramadsmanagementservice",
       },
       {
-        name: "LinkedIn Ads Management",
+        name: "LinkedIn Ads",
         href: "/social-media-advertising/linkedinadsmanagement",
       },
       {
-        name: "Twitter Ads Management",
+        name: "Twitter Ads",
         href: "/social-media-advertising/twitteradsmanagmentservice",
       },
       {
-        name: "TikTok Ads Management",
+        name: "TikTok Ads",
         href: "/social-media-advertising/motiongraphics&effectsintegrationservice",
       },
       {
-        name: "Pinterest Ads Management",
+        name: "Pinterest Ads",
         href: "/social-media-advertising/printerestadsmanagmentservices",
       },
     ],
