@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { toast } from "sonner";
 import axiosInstance from "../../AxiosApi/axiosInstance";
+import { assets } from "../../assets/assets";
 
 const EmailCollect = () => {
   const [email, setEmail] = useState("");
@@ -42,10 +43,14 @@ const EmailCollect = () => {
   };
 
   return (
-    <section className="relative py-20 px-4 overflow-hidden">
-      {/* Background with gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-green-600 via-green-700 to-green-800"></div>
-      <div className="absolute inset-0 bg-black/20"></div>
+    <section
+      className="relative py-20 px-4 overflow-hidden bg-cover bg-center"
+      style={{
+        backgroundImage: `url(${assets.CTABG})`, // Replace with the actual key name
+      }}
+    >
+      {/* Dark overlay */}
+      <div className="absolute inset-0 bg-black/70"></div>
 
       {/* Decorative elements */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden">
@@ -57,14 +62,14 @@ const EmailCollect = () => {
       {/* Content */}
       <div className="relative max-w-2xl mx-auto text-center">
         <div className="mb-8">
-          <div className="inline-flex items-center animate-pulse  justify-center w-16 h-16 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
-            <Mail className="w-8 h-8  text-white" />
+          <div className="inline-flex items-center animate-pulse justify-center w-16 h-16 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
+            <Mail className="w-8 h-8 text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]" />
           </div>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">
             Stay Connected
           </h2>
-          <p className="text-xl text-white/90 leading-relaxed max-w-lg mx-auto">
+          <p className="text-xl text-white leading-relaxed max-w-lg mx-auto drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
             Join our community and be the first to know about our latest
             updates, exclusive offers, and industry insights.
           </p>
@@ -102,7 +107,7 @@ const EmailCollect = () => {
             </Button>
           </div>
 
-          <p className="text-sm text-white/70 mt-4">
+          <p className="text-sm text-white mt-4 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
             We respect your privacy. Unsubscribe at any time.
           </p>
         </form>

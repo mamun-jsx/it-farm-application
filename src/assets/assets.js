@@ -28,6 +28,7 @@ import serviceDynamic from "./service.jpg";
 import emailBGimage from "./emailCTA.jpg";
 import readyToBuild from './readyToBuild.jpg'
 import ReadyTOBuild from "../components/Ready-To-Build-section/ReadyTOBuild";
+import CTABG from './CTABG.jpg'
 export const assets = {
   companyImage,
   //hero images
@@ -59,4 +60,5 @@ export const assets = {
   serviceDynamic,
   emailBGimage,
   readyToBuild,
+  CTABG
 };
