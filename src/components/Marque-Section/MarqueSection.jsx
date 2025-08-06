@@ -30,8 +30,8 @@ const MarqueSection = () => {
       <Divider /> <br /> <br />
       <Marquee pauseOnHover className="gap-6">
         <MarqueeContent>
-          {marqueData?.map((marque) => (
-            <MarqueeItem key={marque.link} className="mx-4">
+          {marqueData?.map((marque, idx) => (
+            <MarqueeItem key={idx} className="mx-4">
               <Link
                 onClick={() => scrollTo(0, 0)}
                 className="flex items-center justify-center gap-3"
