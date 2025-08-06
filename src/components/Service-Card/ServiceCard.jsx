@@ -17,8 +17,8 @@ const ServiceCard = ({ item, basePath = "web-development" }) => {
             className="w-6 h-6"
           />
         </div>
-        <h2 className="text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition-colors">
-          {title}
+        <h2 className="text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition-colors" title={title}>
+          {title.slice(0, 28)}
         </h2>
       </div>
 

@@ -44,8 +44,8 @@ const SmediaAdsService = () => {
       />
       <WhyChooseService
         title={serviceItem?.choseThisService}
-        picture={assets.clientVideo}
-        altText={"client-video"}
+        picture={serviceItem?.image}
+        altText={serviceItem?.altText}
         whyChoose={serviceItem?.whyChoose}
         subTitle={serviceItem?.benefitsT}
       />
@@ -63,7 +63,7 @@ const SmediaAdsService = () => {
       />
 
       <IndustriesWeServe items={serviceItem?.industryWeServ} />
-      
+
       <EmailCollect />
     </section>
   );

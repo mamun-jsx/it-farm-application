@@ -15,6 +15,9 @@ export const social_media_ads = [
       "Cost-effective advertising with flexible budgets",
       "Seamless integration with Instagram and Messenger for extended reach",
     ],
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754422870/Facebook_Ads_Management_gxcyei.svg",
+    altText: "Facebook Ads Management Services",
     industryWeServ: [
       "E-commerce & Retail",
       "Education & Training",
@@ -95,6 +98,9 @@ export const social_media_ads = [
       "Integration with Facebook Ads Manager for seamless campaign management",
       "Strong potential for brand storytelling and influencer collaboration",
     ],
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754423420/66243601_9603064_w0xess.svg",
+    altText: "Instagram Ads Management Services",
     devService: [
       {
         name: "Strategy & Audience Targeting",
@@ -169,6 +175,9 @@ export const social_media_ads = [
       "Strong lead generation and networking opportunities",
       "Integration with LinkedIn Campaign Manager for robust analytics",
     ],
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754450801/150898105_10529405_r0szb6.png",
+    altText: "LinkedIn Ads Management Services",
     devService: [
       {
         name: "Campaign Strategy & Planning",
@@ -242,6 +251,9 @@ export const social_media_ads = [
       "Cost-effective campaigns with scalable budgets",
       "Access to a highly active and mobile-first audience",
     ],
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754450967/107116_prola4.jpg",
+    altText: "Twitter Ads Management Services",
     devService: [
       {
         name: "Campaign Strategy & Planning",
@@ -313,6 +325,9 @@ export const social_media_ads = [
       "Advanced targeting by demographics, interests, and behaviors",
       "Integration with TikTok’s powerful analytics and ad management tools",
     ],
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754451119/pngwing.com_nyh1wu.png",
+    altText: "TikTok Ads Management Services",
     devService: [
       {
         name: "Campaign Strategy & Concept Development",
@@ -413,6 +428,9 @@ export const social_media_ads = [
         description: "Provide transparent reports with actionable insights.",
       },
     ],
+    image:
+      "https://res.cloudinary.com/domsvgz4h/image/upload/v1754451233/Pinterest_logo_zwjc6f.png",
+    altText: "Pinterest Ads Management Services",
     processSubTitle: "Our Pinterest Ads Management Process",
     devProcess: [
       {

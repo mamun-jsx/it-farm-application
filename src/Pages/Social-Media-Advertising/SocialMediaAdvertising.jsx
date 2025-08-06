@@ -1,9 +1,8 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import ServiceCard from "../../components/Service-Card/ServiceCard";
 import ServiceHero from "../../components/Service-Hero-Section/ServiceHero";
 import LoadingScreen from "../../components/Loading-Animation/LoadingScreen";
 import { assets } from "../../assets/assets";
-import WhyChooseService from "../../components/Why-Choose-Service/WhyChooseService";
 import DevService from "../../components/Dev-Service-section/DevService";
 import DevProcess from "../../components/Dev-Process-section/DevProcess";
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
@@ -11,6 +10,7 @@ import ReadyTOBuild from "../../components/Ready-To-Build-section/ReadyTOBuild";
 import { social_media_ads } from "../../assets/All-Json-Apis/Services-Apis/Social_Media_Ads_service";
 import { social_media_advertising_page } from "../../assets/All-Json-Apis/Page-Content-Apis/Social-Media-Ads-Page/social_media_ads_page";
 import FAQ from "../../components/FAQ/FAQ";
+import WhyThisService from './../../components/WhyThisService/WhyThisService';
 
 const SocialMediaAdvertising = () => {
   const [socialMediaAds, setSocialMediaAds] = useState([]);
@@ -37,10 +37,10 @@ const SocialMediaAdvertising = () => {
         }
       />
       <main className="max-w-7xl w-11/12 mx-auto">
-        <WhyChooseService
+        <WhyThisService
           title={socialMediaAdsPage?.whyMatters}
           subTitle={socialMediaAdsPage?.shortDescription}
-          picture={assets?.clientVideo}
+          picture={'https://res.cloudinary.com/domsvgz4h/image/upload/v1754422031/2150063134_w7irsb.jpg'}
           altText={"normal-text"}
           whyChoose={socialMediaAdsPage?.WWOffer}
           extraSubTitle={socialMediaAdsPage?.subTitle}
@@ -81,7 +81,7 @@ const SocialMediaAdvertising = () => {
         }
       />
       <FAQ FAQ={socialMediaAdsPage?.FAQ} />
-      
+
       <EmailCollect />
     </section>
   );
