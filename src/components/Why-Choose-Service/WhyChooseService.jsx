@@ -42,7 +42,7 @@ const WhyChooseService = ({
                   className="flex items-start gap-2 text-gray-800"
                 >
                   <span
-                    className="text-green-600 flex-shrink-0 mt-0.5"
+                    className="text-primary flex-shrink-0 mt-0.5"
                     aria-hidden="true"
                   >
                     ✅

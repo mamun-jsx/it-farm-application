@@ -154,7 +154,7 @@ const ContactUsFdata = () => {
                 <span className="font-bold">Website:</span>{" "}
                 <a
                   href={item.website}
-                  className="text-[#04622E] underline"
+                  className="text-primary underline"
                   target="_blank"
                   rel="noreferrer"
                 >

@@ -4,7 +4,7 @@ export default function FromSidebar() {
   return (
     <div className="text-white">
       <div className="flex items-start mb-6">
-        <div className="bg-white text-[#04622E] rounded-full p-2 mr-3">
+        <div className="bg-white text-primary rounded-full p-2 mr-3">
           <ChevronLeft strokeWidth={3} />
         </div>
         <div>
@@ -20,7 +20,7 @@ export default function FromSidebar() {
 
       <div className="space-y-8">
         <div className="flex items-start">
-          <div className="bg-white text-[#04622E] rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 flex-shrink-0">
+          <div className="bg-white text-primary rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 flex-shrink-0">
             1
           </div>
           <div>
@@ -33,7 +33,7 @@ export default function FromSidebar() {
         </div>
 
         <div className="flex items-start">
-          <div className="bg-white text-[#04622E] rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 flex-shrink-0">
+          <div className="bg-white text-primary rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 flex-shrink-0">
             2
           </div>
           <div>
@@ -48,7 +48,7 @@ export default function FromSidebar() {
         </div>
 
         <div className="flex items-start">
-          <div className="bg-white text-[#04622E] rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 flex-shrink-0">
+          <div className="bg-white text-primary rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 flex-shrink-0">
             3
           </div>
           <div>

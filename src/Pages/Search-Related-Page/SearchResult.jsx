@@ -4,7 +4,7 @@ const SearchResult = () => {
   return (
     <>
       <section>
-        <h2 className="text-center text-2xl text-[#04622E] py-3">
+        <h2 className="text-center text-2xl text-primary py-3">
           this page will show search result{" "}
         </h2>
       </section>

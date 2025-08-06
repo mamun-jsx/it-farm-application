@@ -53,14 +53,14 @@ export default function MarketingApproach() {
           <Link
             to="/"
             onClick={() => scrollTo(0, 0)}
-            className="bg-[#04622E] text-white font-semibold px-6 py-3 rounded-full hover:bg-black  transition"
+            className="bg-primary text-white font-semibold px-6 py-3 rounded-full hover:bg-black  transition"
           >
             STRATEGY-FIRST AGENCY
           </Link>
           <Link
             to="/contact-us"
             onClick={() => scrollTo(0, 0)}
-            className="border-2 border-[#04622E] text-[#04622E] font-semibold px-6 py-3 rounded-full hover:bg-black hover:text-white hover:border-black transition"
+            className="border-2 border-primary text-primary font-semibold px-6 py-3 rounded-full hover:bg-black hover:text-white hover:border-black transition"
           >
             GET MY FREE PROPOSAL
           </Link>

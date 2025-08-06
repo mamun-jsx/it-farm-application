@@ -1,4 +1,4 @@
-import { assets } from "../../assets/assets";
+// import { assets } from "../../assets/assets";
 
 export default function RelationshipsResultsSection() {
   return (
@@ -44,10 +44,10 @@ export default function RelationshipsResultsSection() {
       </div>
       {/* Buttons */}
       {/* <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
-        <button className="bg-[#04622E] text-white font-bold px-6 py-3 rounded-full  transition">
+        <button className="bg-primary text-white font-bold px-6 py-3 rounded-full  transition">
           OUR PORTFOLIO
         </button>
-        <button className="border-2 border-[#04622E] text-black font-bold px-6 py-3 rounded-full  transition">
+        <button className="border-2 border-primary text-black font-bold px-6 py-3 rounded-full  transition">
           CLIENT SUCCESS STORIES
         </button>
       </div> */}

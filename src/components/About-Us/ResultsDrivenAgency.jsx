@@ -85,7 +85,7 @@ export default function ResultsDrivenAgency() {
               </div>
 
               {/* Title */}
-              <h3 className="text-lg  md:text-xl font-black text-[#04622E] mb-3 md:mb-4 text-left">
+              <h3 className="text-lg  md:text-xl font-black text-primary mb-3 md:mb-4 text-left">
                 <span className="border-1 mr-2 border-black rounded-full p-1">
                   {" "}
                   {service.icon}{" "}

@@ -10,9 +10,9 @@ export default function BlogSection() {
       <h2 className="text-center  text-3xl md:text-5xl  my-7 font-semibold">
         All Latest <span className="text-primary">Blogs Published</span>
       </h2>
-      <span className="text-center text-[#04622E] flex items-center justify-center font-semibold underline">
+      <span className="text-center text-primary flex items-center justify-center font-semibold underline">
         <Link
-          className="px-10 py-2 rounded shadow animate-bounce bg-[#04622E] hover:bg-black text-white"
+          className="px-10 py-2 rounded shadow animate-bounce bg-primary hover:bg-black text-white"
           onClick={() => scrollTo(0, 0)}
           to="/all-blogs"
         >

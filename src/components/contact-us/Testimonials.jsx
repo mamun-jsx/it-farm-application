@@ -3,7 +3,7 @@ import { Building2, Cpu } from "lucide-react";
 export default function Testimonials() {
   return (
     <section className="lg:px-36 md:px-12 px-4 py-10 container mx-auto">
-      <h2 className="text-4xl md:text-5xl font-bold text-center mb-12 text-[#04622E]">
+      <h2 className="text-4xl md:text-5xl font-bold text-center mb-12 text-primary">
         Join Our Success Stories
       </h2>
 
@@ -11,7 +11,7 @@ export default function Testimonials() {
         {/* First Testimonial */}
         <div className="bg-gray-100 p-8 rounded-lg">
           <div className="flex justify-center mb-6">
-            <div className="w-16 h-16 bg-[#04622E] rounded-full flex items-center justify-center">
+            <div className="w-16 h-16 bg-primary rounded-full flex items-center justify-center">
               <Building2 className="w-8 h-8 text-white" />
             </div>
           </div>
@@ -30,7 +30,7 @@ export default function Testimonials() {
           </blockquote>
 
           <div className="text-center">
-            <cite className="text-[#04622E] font-semibold not-italic border-b border-[#04622E]">
+            <cite className="text-primary font-semibold not-italic border-b border-primary">
               Multi-Location Property Restoration Company
             </cite>
           </div>
@@ -39,7 +39,7 @@ export default function Testimonials() {
         {/* Second Testimonial */}
         <div className="bg-gray-100 p-8 rounded-lg">
           <div className="flex justify-center mb-6">
-            <div className="w-16 h-16 bg-[#04622E] rounded-full flex items-center justify-center">
+            <div className="w-16 h-16 bg-primary rounded-full flex items-center justify-center">
               <Cpu className="w-8 h-8 text-white" />
             </div>
           </div>
@@ -57,7 +57,7 @@ export default function Testimonials() {
           </blockquote>
 
           <div className="text-center">
-            <cite className="text-[#04622E] font-semibold not-italic border-b border-[#04622E]">
+            <cite className="text-primary font-semibold not-italic border-b border-primary">
               Technology Manufacturer
             </cite>
           </div>

@@ -46,7 +46,7 @@ export default function ContactFormCTA() {
           onClick={toggleForm}
           className="fixed bottom-10 right-4 flex  items-center gap-3 bg-transparent hover:bg-transparent z-50"
         >
-          <span className="bg-[#04622E] hover:bg-black text-white text-sm px-2 py-1 rounded-md rounded-br-none -mt-4 relative -mr-7">
+          <span className="bg-primary hover:bg-black text-white text-sm px-2 py-1 rounded-md rounded-br-none -mt-4 relative -mr-7">
             Get your free proposal!
           </span>
           <div className="w-14 h-14 rounded-full p-3 bg-white border-2">
@@ -63,7 +63,7 @@ export default function ContactFormCTA() {
       {/* Contact Form Modal */}
       {isFormOpen && (
         <div className="fixed bottom-4 right-4 w-96 bg-white rounded-lg shadow-2xl border z-40 overflow-hidden">
-          <div className="bg-gradient-to-r from-[#04622E] to-green-700 p-4 text-white relative">
+          <div className="bg-gradient-to-r from-primary to-green-700 p-4 text-white relative">
             <Button
               onClick={toggleForm}
               className="absolute top-2 right-2 p-2 rounded-full bg-white/20 hover:bg-white/30 text-white"
@@ -171,7 +171,7 @@ export default function ContactFormCTA() {
                 In a hurry? Call us at{" "}
                 <Link
                   to="tel:+8801540122046"
-                  className="text-[#04622E] underline font-semibold"
+                  className="text-primary underline font-semibold"
                 >
                   (+880) 1540122046
                 </Link>

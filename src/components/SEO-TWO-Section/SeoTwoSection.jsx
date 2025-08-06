@@ -23,7 +23,7 @@ const SeoTwoSection = () => {
 
         {/* Technical SEO */}
         <div className="flex-1 bg-white shadow-md rounded-2xl p-6">
-          <h2 className="text-2xl font-bold text-green-800 mb-4">
+          <h2 className="text-2xl font-bold text-primary mb-4">
             🔹 Technical SEO
           </h2>
           <p className="text-gray-700 mb-4">

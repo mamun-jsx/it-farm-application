@@ -7,7 +7,7 @@ const ClientResult = () => {
   return (
     <section className="my-5 max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 mt-10">
       <h2 className="capitalize text-center font-bold text-3xl md:text-5xl">
-        Our Clients <strong className="text-[#04622E]">get results</strong>{" "}
+        Our Clients <strong className="text-primary">get results</strong>{" "}
       </h2>
       <br />
       {/* divider */}
@@ -37,7 +37,7 @@ const ClientResult = () => {
           {/* left column */}
           <div className="LEFT-SIDE border border-gray-400 mb-5 md:mb-0">
             <img src={assets.clientVideo} alt="" />
-            <h2 className="text-center font-bold bg-[#04622E] text-white py-2">
+            <h2 className="text-center font-bold bg-primary text-white py-2">
               "The results speaks for themselves"
             </h2>
             {/* bottom content */}
@@ -67,7 +67,7 @@ const ClientResult = () => {
           {/* right column */}
           <div className="RIGHT-SIDE LEFT-SIDE border border-gray-400 mb-5 md:mb-0">
             <img src={assets.clientVideo} alt="" />
-            <h2 className="text-center font-bold bg-[#04622E] text-white py-2">
+            <h2 className="text-center font-bold bg-primary text-white py-2">
               "The results speaks for themselves"
             </h2>
             {/* bottom content */}
@@ -95,7 +95,7 @@ const ClientResult = () => {
           </div>
         </div>
         <div className="flex justify-center mt-8 text-lg md:text-xl">
-          {/* <button className="cursor-pointer bg-[#04622E] text-white font-bold rounded-full px-5 py-3 hover:bg-black hover:border-2 hover:border-transparent hover:text-white transition- duration-300">
+          {/* <button className="cursor-pointer bg-primary text-white font-bold rounded-full px-5 py-3 hover:bg-black hover:border-2 hover:border-transparent hover:text-white transition- duration-300">
             WORK WITH A TRUSTED MARKETING AGENCY
           </button> */}
         </div>

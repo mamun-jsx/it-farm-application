@@ -129,15 +129,15 @@ export default function Form() {
       <div className="p-1 bg-white/20 rounded-4xl">
         <Card className="bg-white shadow-xl rounded-4xl border-none">
           <CardHeader className="text-center pb-6">
-            <CardTitle className="text-[41px] font-black text-[#04622E] mb-2">
+            <CardTitle className="text-[41px] font-black text-primary mb-2">
               Experience Real Results
             </CardTitle>
             <p className="text-sm text-gray-600">
               Partner with{" "}
-              <span className="text-[#04622E] font-semibold">
+              <span className="text-primary font-semibold">
                 ZAKER IT SOLUTIONS
               </span>{" "}
-              and <span className="text-[#04622E] font-semibold">scale</span>{" "}
+              and <span className="text-primary font-semibold">scale</span>{" "}
               your business.
             </p>
           </CardHeader>
@@ -342,14 +342,14 @@ export default function Form() {
               {/* Submit */}
               <Button
                 type="submit"
-                className="w-full bg-[#04622E] hover:bg-black text-white font-bold py-3 text-lg"
+                className="w-full bg-primary hover:bg-black text-white font-bold py-3 text-lg"
               >
                 SEND MY FREE PROPOSAL
               </Button>
 
               <div className="text-center text-xs text-gray-500 mt-4">
                 In a hurry? Call{" "}
-                <Link className="text-[#04622E]" to="tel:+8801540122046">
+                <Link className="text-primary" to="tel:+8801540122046">
                   (+880) 1540122046
                 </Link>
               </div>

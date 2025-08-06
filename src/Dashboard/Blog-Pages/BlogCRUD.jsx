@@ -90,7 +90,7 @@ const BlogCRUD = () => {
                 </button>
                 <button
                   onClick={() => handleUpdate(_id)}
-                  className="px-4 py-2 bg-green-700 text-white rounded hover:bg-green-800"
+                  className="px-4 py-2 bg-primary text-white rounded hover:bg-black"
                 >
                   Update
                 </button>

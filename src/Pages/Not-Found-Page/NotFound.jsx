@@ -23,7 +23,7 @@ export default function NotFound() {
       <div className="mt-6 flex gap-4">
         <Link
           to="/"
-          className="px-6 py-2 bg-[#04622E] text-white rounded-md hover:bg-lime-700 transition"
+          className="px-6 py-2 bg-primary text-white rounded-md hover:bg-lime-700 transition"
         >
           Go Home
         </Link>
