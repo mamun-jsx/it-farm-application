@@ -12,8 +12,9 @@ export default function Footer() {
           <h2 className="text-xl md:text-5xl font-bold mb-4">
             Growing Businesses Since 2023
           </h2>
-          <p className="md:text-xl  text-gray-400 flex items-center justify-center gap-2">
-            Made with <span className="animate-pulse">❤️</span> in 25 services around the world
+          <p className="md:text-xl text-[15px] text-gray-400 flex items-center justify-center gap-2">
+            Made with <span className="animate-pulse">❤️</span> in 25 services
+            around the world
           </p>
         </div>
 
@@ -22,7 +23,9 @@ export default function Footer() {
           {footerItem.map((category, categoryIndex) => (
             <div key={categoryIndex}>
               <Link to={category.url} onClick={() => scroll(0, 0)}>
-                <h3 className="text-[14px] font-semibold text-gray-300 hover:text-white mb-3">{category.title}</h3>
+                <h3 className="text-[14px] font-semibold text-gray-300 hover:text-white mb-3">
+                  {category.title}
+                </h3>
               </Link>
               <ul className="space-y-2">
                 {category.links.map((link, linkIndex) => (
@@ -50,7 +53,7 @@ export default function Footer() {
                 Agency. All rights reserved.
               </span>
               <div className="flex flex-wrap items-center gap-4 font-bold">
-                <span>|</span>
+                <span className="hidden md:block">|</span>
                 <Link
                   to="/privacy-and-policy"
                   onClick={() => scroll(0, 0)}

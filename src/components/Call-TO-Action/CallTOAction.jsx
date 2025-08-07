@@ -5,7 +5,7 @@ const CallTOAction = () => {
     <section className="bg-primary text-white my-10 py-10">
       <div className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
         {" "}
-        <h1 className="text-xl md:text-4xl my-5 text-center font-semibold">
+        <h1 className="text-3xl md:text-4xl my-5 text-center font-semibold">
           READY TO
           <strong> GROW YOUR BUSINESS?</strong>
         </h1>

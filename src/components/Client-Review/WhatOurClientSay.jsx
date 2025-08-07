@@ -10,7 +10,7 @@ const WhatOurClientSay = () => {
 
   return (
     <section className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8 mt-12">
-      <h2 className="text-2xl text-left font-extrabold  md:text-5xl md:font-semibold md:text-center my-4">
+      <h2 className="text-[20px] text-left font-extrabold  md:text-5xl md:font-semibold md:text-center my-4">
         What Our <strong className="text-primary">Client Are Saying</strong>
       </h2>
       <p className="lg:text-center p-1 md:p-2 md:text-center text-left">

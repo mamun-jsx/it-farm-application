@@ -24,7 +24,7 @@ const IndustriesWeServe = ({ items }) => {
     <section className=" max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
       {/* Header */}
       <div className="text-center mb-12">
-        <h2 className="text-4xl md:text-5xl md:text-center text-left font-bold text-gray-900 mb-4">
+        <h2 className="text-[24px] md:text-5xl md:text-center text-left font-bold text-gray-900 mb-4">
           Industries <strong className="text-primary">We Serve</strong>
         </h2>
         <p className="text-lg md:text-center text-left text-gray-600 max-w-2xl mx-auto">
