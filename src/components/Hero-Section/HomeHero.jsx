@@ -1,6 +1,5 @@
 import { useContext, useEffect, useState } from "react";
-import { BarChart3, TrendingUp, Users, Target, Zap, Globe } from 'lucide-react';
-import { assets } from "../../assets/assets";
+import { BarChart3, TrendingUp, Users, Target, Zap, Globe } from "lucide-react";
 // import InputWithButton from './InputWithButton';
 import { useNavigate } from "react-router-dom";
 import { InputContext } from "../../appContext/InputContext";
@@ -20,10 +19,26 @@ import { InputContext } from "../../appContext/InputContext";
 //   );
 // }
 
-
 export default function HomeHero() {
   const { inputValue, setInputValue } = useContext(InputContext);
   const navigate = useNavigate();
+ const countries = [
+   { name: "America", logo: "🇺🇸" },
+   { name: "Australia", logo: "🇦🇺" },
+   { name: "Canada", logo: "🇨🇦" },
+   { name: "Denmark", logo: "🇩🇰" },
+  //  { name: "United Kingdom", logo: "🇬🇧" },
+   { name: "Germany", logo: "🇩🇪" },
+  //  { name: "France", logo: "🇫🇷" },
+  //  { name: "India", logo: "🇮🇳" },
+  //  { name: "Japan", logo: "🇯🇵" },
+  //  { name: "China", logo: "🇨🇳" },
+  //  { name: "Brazil", logo: "🇧🇷" },
+  //  { name: "South Korea", logo: "🇰🇷" },
+   { name: "Italy", logo: "🇮🇹" },
+  //  { name: "Netherlands", logo: "🇳🇱" },
+   { name: "Sweden", logo: "🇸🇪" },
+ ];
 
   // ! form event trigger
   const handleInputUrl = (e) => {
@@ -175,18 +190,17 @@ export default function HomeHero() {
           >
             <div className="md:text-left text-center">
               <p className="text-sm text-gray-500 mb-4 font-medium">
-                Trusted by industry leaders
+                "Trusted by Clients Worldwide. Countries We've Worked With"
               </p>
               <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white to-transparent"></div>
-                <img
-                  className="relative grayscale hover:grayscale-0 transition-all duration-500 opacity-60 hover:opacity-100 mx-auto md:mx-0"
-                  src={
-                    assets.companyImage ||
-                    "/placeholder.svg?height=60&width=300&text=Trusted+Company+Logos"
-                  }
-                  alt="Trusted by leading companies"
-                />
+                <div className="flex flex-wrap md:flex-nowrap items-center justify-between">
+                  {countries?.map((country, idx) => (
+                    <div className="" key={idx}>
+                      <h2 className="text-4xl">{country?.logo}</h2>
+                      <h1 className="text-[10px]">{country.name}</h1>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
