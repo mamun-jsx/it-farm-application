@@ -1,4 +1,6 @@
 import { Mail, Plus, Trash2 } from "lucide-react";
+import jsPDF from "jspdf";
+import autoTable from "jspdf-autotable";
 import { Badge } from "../../components/ui/badge";
 import {
   Card,
@@ -34,6 +36,28 @@ import axiosInstance from "../../AxiosApi/axiosInstance";
 
 const ClientEmail = () => {
   const [emails, setEmails] = useState([]);
+// download PDF 
+  const handleDownloadPdf = () => {
+    const doc = new jsPDF();
+    doc.setFontSize(16);
+    doc.text("Registered Email List", 14, 20);
+
+    const tableColumn = ["#", "Email", "Date Created"];
+    const tableRows = emails.map((email, index) => [
+      index + 1,
+      email.email,
+      email.createdAt ? formatDate(email.createdAt) : "N/A",
+    ]);
+
+    autoTable(doc, {
+      head: [tableColumn],
+      body: tableRows,
+      startY: 30,
+    });
+
+    doc.save("email-list.pdf");
+  };
+
   //! load all email from backend
   useEffect(() => {
     const fetchEmails = async () => {
@@ -93,11 +117,20 @@ const ClientEmail = () => {
           </p>
         </div>
         <div className="flex items-center gap-3">
-          <Badge variant="secondary" className="flex items-center gap-2 bg-primary text-white">
+          <Badge
+            variant="secondary"
+            className="flex items-center gap-2 bg-primary text-white"
+          >
             <Mail className="h-3 w-3 " />
             {emails.length} emails
           </Badge>
-
+          <Button
+            onClick={handleDownloadPdf}
+            variant="outline"
+            className="gap-2"
+          >
+            <span>Download PDF</span>
+          </Button>
           <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
             <DialogTrigger asChild>
               {/* <Button className="flex items-center gap-2">
@@ -135,9 +168,6 @@ const ClientEmail = () => {
                   onClick={() => setIsDialogOpen(false)}
                 >
                   Cancel
-                </Button>
-                <Button type="submit" onClick={handleAddEmail}>
-                  Add Email
                 </Button>
               </DialogFooter>
             </DialogContent>
@@ -192,7 +222,6 @@ const ClientEmail = () => {
                       {emailObj.createdAt
                         ? formatDate(emailObj.createdAt)
                         : "N/A"}
-                     
                     </TableCell>
                     <TableCell className="text-center">
                       <Button
