@@ -33,7 +33,7 @@ export default function ClientResultsSection() {
           {results.map((result, index) => (
             <div
               key={index}
-              className="bg-[#E6D55A] rounded-lg overflow-hidden shadow-lg"
+              className="bg-primary rounded-lg overflow-hidden shadow-lg"
             >
               <div className="relative h-64 md:h-72">
                 <img
@@ -53,7 +53,7 @@ export default function ClientResultsSection() {
               </div>
 
               <div className="p-6 text-center">
-                <h3 className="text-[#8B9F5E] underline font-bold text-sm md:text-base tracking-wide">
+                <h3 className="text-white underline font-bold text-sm tracking-wide text-left">
                   {result.businessType}
                 </h3>
               </div>
