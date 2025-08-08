@@ -30,6 +30,7 @@ import Login from "./Pages/Admin-Login/Login";
 import UpdateASingleBlog from "./Dashboard/Blog-Pages/UpdateASingleBlog";
 import ProtectedRoute from "./Pages/Protected-Route/ProtectedRoute";
 import Navbar from "./components/Menu/Navbar/Navbar";
+import MongoStats from "./Dashboard/MongoDB/MongoStats";
 // import ProtectedRoute from "./Pages/Protected-Route/ProtectedRoute";
 
 const App = () => {
@@ -49,7 +50,7 @@ const App = () => {
         <Route path="/" element={<Home />} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<ContactUs />} />
-        <Route path="/login-admin-to-dashboard" element={<Login />} />
+        <Route path="/zisport-login-credential" element={<Login />} />
 
         <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
         <Route path="/privacy-and-policy" element={<PrivacyPolicy />} />
@@ -96,6 +97,7 @@ const App = () => {
           }
         >
           <Route path="/dashboard/admin/blog-post" element={<PostBlog />} />
+          <Route path="/dashboard/admin/mongo-stats" element={<MongoStats />} />
           <Route path="/dashboard/admin/blog-update" element={<BlogCRUD />} />
           <Route
             path="/dashboard/admin/blog-update/:id"

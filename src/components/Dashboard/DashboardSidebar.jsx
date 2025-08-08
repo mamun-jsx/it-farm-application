@@ -14,11 +14,7 @@ import {
 
 export default function DashboardSidebar() {
   const items = [
-    {
-      title: "Home",
-      url: "/",
-      icon: Home,
-    },
+    
     {
       title: "Client Email",
       url: "/dashboard/admin/client-email",
@@ -38,6 +34,11 @@ export default function DashboardSidebar() {
     {
       title: "Pop Up Form",
       url: "pop-up-form-data",
+      icon: EditIcon,
+    },
+    {
+      title: "Database Storage",
+      url: "mongo-stats",
       icon: EditIcon,
     },
   ];

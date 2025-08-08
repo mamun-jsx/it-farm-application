@@ -93,17 +93,17 @@ const ClientEmail = () => {
           </p>
         </div>
         <div className="flex items-center gap-3">
-          <Badge variant="secondary" className="flex items-center gap-2">
-            <Mail className="h-3 w-3" />
+          <Badge variant="secondary" className="flex items-center gap-2 bg-primary text-white">
+            <Mail className="h-3 w-3 " />
             {emails.length} emails
           </Badge>
 
           <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
             <DialogTrigger asChild>
-              <Button className="flex items-center gap-2">
+              {/* <Button className="flex items-center gap-2">
                 <Plus className="h-4 w-4" />
                 Add Email
-              </Button>
+              </Button> */}
             </DialogTrigger>
             <DialogContent className="sm:max-w-[425px]">
               <DialogHeader>
@@ -222,7 +222,7 @@ const ClientEmail = () => {
           <CardContent>
             <div className="grid grid-cols-2 gap-4 text-center">
               <div>
-                <div className="text-2xl font-bold">{emails.length}</div>
+                <div className="text-2xl  font-bold">{emails.length}</div>
                 <div className="text-sm text-muted-foreground">
                   Total Emails
                 </div>
