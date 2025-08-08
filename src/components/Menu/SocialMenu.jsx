@@ -54,7 +54,7 @@ export default function VerticalSocialMenu() {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen">
+    <div className="flex items-center justify-center">
       <div
         className={`menu relative flex flex-col items-center ${isActive ? "active" : ""
           }`}

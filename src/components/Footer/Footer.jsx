@@ -50,7 +50,7 @@ export default function Footer() {
       </div>
 
       {/* Social Menu */}
-      <div className="fixed -bottom-10 left-10 hidden lg:block z-50">
+      <div className="fixed bottom-10 left-10 z-50">
         <CircularSocialMenu />
       </div>
 
