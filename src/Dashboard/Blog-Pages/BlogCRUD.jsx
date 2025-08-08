@@ -50,7 +50,7 @@ const BlogCRUD = () => {
   return (
     <section className="max-w-6xl mx-auto px-4 py-8">
       <h2 className="text-center text-2xl font-semibold text-white bg-[#04622E] py-3 rounded mb-6">
-        Admin can delete or update blogs
+       You can delete or update blogs
       </h2>
 
       <div className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
