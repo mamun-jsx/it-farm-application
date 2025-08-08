@@ -120,7 +120,7 @@ const ContactUsFdata = () => {
         </h1>
         <button
           onClick={handleExportPDF}
-          className="bg-[#04622E] text-white px-4 py-2 rounded hover:bg-lime-700 transition w-full sm:w-auto"
+          className="bg-primary hover:bg-black  text-white px-4 py-2 rounded cursor-pointer transition w-full sm:w-auto"
         >
           Download PDF
         </button>

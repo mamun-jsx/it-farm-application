@@ -127,9 +127,9 @@ const ClientEmail = () => {
           <Button
             onClick={handleDownloadPdf}
             variant="outline"
-            className="gap-2"
+            className="gap-2 bg-primary  cursor-pointer  hover:bg-black"
           >
-            <span>Download PDF</span>
+            <span className="text-white">Download PDF</span>
           </Button>
           <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
             <DialogTrigger asChild>
