@@ -112,7 +112,7 @@ const UpdateASingleBlog = () => {
 
         <button
           type="submit"
-          className="bg-primary text-white px-4 py-2 rounded hover:bg-primary"
+          className="bg-primary cursor-pointer text-white px-4 py-2 rounded hover:bg-primary"
         >
           Update Blog
         </button>

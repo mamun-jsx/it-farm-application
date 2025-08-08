@@ -50,7 +50,7 @@ const BlogCRUD = () => {
   return (
     <section className="max-w-6xl mx-auto px-4 py-8">
       <h2 className="text-center text-2xl font-semibold text-white bg-[#04622E] py-3 rounded mb-6">
-        Admin can delete or update blogs
+       You can delete or update blogs
       </h2>
 
       <div className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
@@ -84,13 +84,13 @@ const BlogCRUD = () => {
               <div className="flex gap-3 pt-3">
                 <button
                   onClick={() => handleDelete(_id)}
-                  className="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700"
+                  className="px-4 py-2 bg-red-600 text-white cursor-pointer rounded hover:bg-red-700"
                 >
                   Delete
                 </button>
                 <button
                   onClick={() => handleUpdate(_id)}
-                  className="px-4 py-2 bg-primary text-white rounded hover:bg-black"
+                  className="px-4 py-2 bg-primary cursor-pointer text-white rounded hover:bg-black"
                 >
                   Update
                 </button>
