@@ -84,13 +84,13 @@ const BlogCRUD = () => {
               <div className="flex gap-3 pt-3">
                 <button
                   onClick={() => handleDelete(_id)}
-                  className="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700"
+                  className="px-4 py-2 bg-red-600 text-white cursor-pointer rounded hover:bg-red-700"
                 >
                   Delete
                 </button>
                 <button
                   onClick={() => handleUpdate(_id)}
-                  className="px-4 py-2 bg-primary text-white rounded hover:bg-black"
+                  className="px-4 py-2 bg-primary cursor-pointer text-white rounded hover:bg-black"
                 >
                   Update
                 </button>
