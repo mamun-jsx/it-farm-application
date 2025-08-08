@@ -77,36 +77,7 @@ export const footerItem = [
       },
     ],
   },
-  {
-    title: "Video Editing",
-    url: "/video-editing",
-    links: [
-      {
-        name: "Corporate & Promotional Video Production",
-        href: "/video-editing/corporate-promotional-video",
-      },
-      {
-        name: "Social Media Video Editing",
-        href: "/video-editing/social-media-video",
-      },
-      {
-        name: "Event & Conference Video Editing",
-        href: "/video-editing/event-conference",
-      },
-      {
-        name: "Color Grading & Correction",
-        href: "/video-editing/color-grading",
-      },
-      {
-        name: "Sound Editing & Mixing",
-        href: "/video-editing/sound-editing",
-      },
-      {
-        name: "Motion Graphics & Effects Integration",
-        href: "/video-editing/motion-graphics",
-      },
-    ],
-  },
+
   {
     title: "Social Media Ads",
     url: "/social-media-advertising",
@@ -134,6 +105,36 @@ export const footerItem = [
       {
         name: "Pinterest Ads",
         href: "/social-media-advertising/printerestadsmanagmentservices",
+      },
+    ],
+  },
+  {
+    title: "Video Editing",
+    url: "/video-editing",
+    links: [
+      {
+        name: "Corporate & Promotional Video Production",
+        href: "/video-editing/corporate-promotional-video",
+      },
+      {
+        name: "Social Media Video Editing",
+        href: "/video-editing/social-media-video",
+      },
+      {
+        name: "Event & Conference Video Editing",
+        href: "/video-editing/event-conference",
+      },
+      {
+        name: "Color Grading & Correction",
+        href: "/video-editing/color-grading",
+      },
+      {
+        name: "Sound Editing & Mixing",
+        href: "/video-editing/sound-editing",
+      },
+      {
+        name: "Motion Graphics & Effects Integration",
+        href: "/video-editing/motion-graphics",
       },
     ],
   },
