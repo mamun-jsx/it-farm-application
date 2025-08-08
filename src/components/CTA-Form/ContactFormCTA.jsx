@@ -168,9 +168,9 @@ export default function ContactFormCTA() {
 
             <div className="text-center space-y-2">
               <p className="text-sm text-gray-600">
-                In a hurry? Call us at{" "}
+                Call Or WhatsApp {` `}
                 <Link
-                  to="tel:+8801540122046"
+                  to="https://wa.me/8801540122046"
                   className="text-primary underline font-semibold"
                 >
                   (+880) 1540122046

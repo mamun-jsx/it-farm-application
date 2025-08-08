@@ -2,6 +2,7 @@ import { ChevronRight } from "lucide-react"
 import { Link } from "react-router-dom"
 
 export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
+ 
     return (
         <div className="border-b border-gray-200">
             {item.dropdown ? (
@@ -11,6 +12,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                         className="flex items-center justify-between w-full px-4 py-3 text-left text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors duration-200"
                     >
                         <span className="font-medium">{item.name}</span>
+
                         <ChevronRight
                             className={`h-5 w-5 transition-transform duration-200 ${isOpen ? "rotate-90" : "rotate-0"}`}
                         />
@@ -30,6 +32,7 @@ export default function MobileNavItem({ item, isOpen, onToggle, closeMenu }) {
                                                 className="text-sm text-gray-600 hover:text-primary transition-colors duration-200 block py-1 pl-2"
                                             >
                                                 {link.name}
+                                                
                                             </Link>
                                         </li>
                                     ))}
