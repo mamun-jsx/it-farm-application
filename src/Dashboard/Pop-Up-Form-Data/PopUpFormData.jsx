@@ -7,35 +7,35 @@ import autoTable from "jspdf-autotable";
 
 const PopUpFormData = () => {
   const [formData, setFormData] = useState([]);
-  console.log(formData)
-  // download PDF 
-const handleDownloadPdf = () => {
-  const doc = new jsPDF();
-  doc.setFontSize(16);
-  doc.text("Popup Form Submissions", 14, 20);
 
-  const tableColumn = ["#", "Name", "Email", "Created At"];
-  const tableRows = formData.map((entry, index) => [
-    index + 1,
-    entry.name,
-    entry.email,
-    new Date(entry.createdAt).toLocaleString("en-US", {
-      year: "numeric",
-      month: "short",
-      day: "numeric",
-      hour: "2-digit",
-      minute: "2-digit",
-    }),
-  ]);
+  // download PDF
+  const handleDownloadPdf = () => {
+    const doc = new jsPDF();
+    doc.setFontSize(16);
+    doc.text("Popup Form Submissions", 14, 20);
 
-  autoTable(doc, {
-    head: [tableColumn],
-    body: tableRows,
-    startY: 30,
-  });
+    const tableColumn = ["#", "Name", "Email", "Created At"];
+    const tableRows = formData.map((entry, index) => [
+      index + 1,
+      entry.name,
+      entry.email,
+      new Date(entry.createdAt).toLocaleString("en-US", {
+        year: "numeric",
+        month: "short",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+      }),
+    ]);
 
-  doc.save("popup-form-data.pdf");
-};
+    autoTable(doc, {
+      head: [tableColumn],
+      body: tableRows,
+      startY: 30,
+    });
+
+    doc.save("popup-form-data.pdf");
+  };
 
   // Fetch data from API
   const fetchPopUpFormData = async () => {
@@ -122,7 +122,7 @@ const handleDownloadPdf = () => {
               </div>
               <button
                 onClick={() => handleDeleteFormData(data._id)}
-                className="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600"
+                className="bg-red-500 text-white px-3 py-1 cursor-pointer rounded hover:bg-red-600"
               >
                 Delete
               </button>
