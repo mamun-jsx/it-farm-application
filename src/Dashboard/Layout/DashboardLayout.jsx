@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Outlet } from "react-router-dom";
+import { Outlet, useNavigate } from "react-router-dom";
 import axiosInstance from "../../AxiosApi/axiosInstance"; // Update to your actual path
 
 import {
@@ -19,19 +19,30 @@ import {
 } from "../../components/ui/breadcrumb";
 
 const DashboardLayout = () => {
+  const navigate = useNavigate();
   const [dashboardData, setDashboardData] = useState(null);
+  //  admin logout
+  const handleLogout = () => {
+    console.log("Logging out...");
+    localStorage.removeItem("adminToken");
+    navigate("/zisport-login-credential");
+  };
 
   useEffect(() => {
-    const fetchAdminDashboard = async () => {
-      const token = localStorage.getItem("adminToken");
-      console.log(token); // 🔍 Log token here too
+    const token = localStorage.getItem("adminToken");
+    if (!token) {
+      navigate("/zisport-login-credential");
+      return;
+    }
 
+    const fetchAdminDashboard = async () => {
       try {
         const res = await axiosInstance.get("/admin/dashboard");
         setDashboardData(res.data);
-        console.log("Dashboard Data:", res.data);
       } catch (error) {
         console.error("Failed to fetch admin dashboard:", error);
+        // Optional: Redirect to login if API fails due to auth
+        navigate("/zisport-login-credential");
       }
     };
 
@@ -51,14 +62,17 @@ const DashboardLayout = () => {
             <Separator orientation="vertical" className="mr-2 h-4" />
             <Breadcrumb>
               <BreadcrumbList>
-                <BreadcrumbItem className="hidden md:block">
-                  <BreadcrumbLink href="#">
-                    Building Your First Application
-                  </BreadcrumbLink>
-                </BreadcrumbItem>
+                <BreadcrumbItem className="hidden md:block"></BreadcrumbItem>
                 <BreadcrumbSeparator className="hidden md:block" />
                 <BreadcrumbItem>
-                  <BreadcrumbPage>Date Fetching</BreadcrumbPage>
+                  <BreadcrumbPage>
+                    <button
+                      className="ml-auto text-sm text-white px-2 py-1 rounded cursor-pointer bg-black hover:underline "
+                      onClick={handleLogout}
+                    >
+                      Log out
+                    </button>
+                  </BreadcrumbPage>
                 </BreadcrumbItem>
               </BreadcrumbList>
             </Breadcrumb>
