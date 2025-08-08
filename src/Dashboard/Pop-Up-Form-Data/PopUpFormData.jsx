@@ -7,6 +7,7 @@ import autoTable from "jspdf-autotable";
 
 const PopUpFormData = () => {
   const [formData, setFormData] = useState([]);
+  console.log(formData)
   // download PDF 
 const handleDownloadPdf = () => {
   const doc = new jsPDF();
@@ -76,7 +77,9 @@ const handleDownloadPdf = () => {
   return (
     <section className="p-4">
       <div className="flex justify-between items-center mb-4">
-        <h2 className="text-xl font-semibold">Total Item -  <span>{formData?.length}</span> </h2>
+        <h2 className="text-xl font-semibold">
+          Total Item - <span>{formData?.length}</span>{" "}
+        </h2>
         <button
           onClick={handleDownloadPdf}
           className=" text-white px-3 py-1 rounded cursor-pointer hover:bg-black bg-primary"
@@ -100,6 +103,10 @@ const handleDownloadPdf = () => {
                 </p>
                 <p>
                   <strong>Email:</strong> {data.email}
+                </p>
+                <p className="my-1">
+                  {" "}
+                  <strong>Description</strong> {data?.description}
                 </p>
                 <p>
                   {" "}
