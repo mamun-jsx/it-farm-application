@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import CircularSocialMenu from "../Menu/SocialMenu";
+import CircularSocialMenu, { socialLinks } from "../Menu/SocialMenu";
 import ContactFormCTA from "../CTA-Form/ContactFormCTA";
 import { footerItem } from "./footerLinks";
 
@@ -46,29 +46,46 @@ export default function Footer() {
 
         {/* Bottom Section */}
         <div className="border-t border-gray-700 pt-8 flex justify-center">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <div className="flex flex-col md:flex-row items-center gap-4 text-sm text-gray-400">
-              <span className="text-[10px] md:text-[16px]">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4 w-full px-4 max-w-6xl">
+            <div className="flex flex-col md:flex-row items-center gap-4 text-sm text-gray-400 text-center md:text-left">
+              <span className="text-[10px] md:text-[12px] lg:[16px]">
                 © {new Date().getFullYear()} - ZAKER IT SOLUTION Marketing
                 Agency. All rights reserved.
               </span>
+
               <div className="flex flex-wrap items-center gap-4 font-bold">
-                <span className="hidden md:block">|</span>
+                <span className="hidden lg:block">|</span>
                 <Link
                   to="/privacy-and-policy"
                   onClick={() => scroll(0, 0)}
-                  className="hover:text-white transition-colors"
+                  className="hover:text-white transition-colors lg:text-[16px] text-[12px]"
                 >
                   Privacy Policy
                 </Link>
-                <span>|</span>
+                <span className="hidden lg:block">|</span>
                 <Link
                   to="/terms-and-conditions"
                   onClick={() => scroll(0, 0)}
-                  className="hover:text-white transition-colors"
+                  className="hover:text-white transition-colors lg:text-[16px] text-[12px]"
                 >
                   Terms & Conditions
                 </Link>
+              </div>
+
+              {/* ✅ Social Icons – show on sm & md, hide on lg and above */}
+              <div className="flex gap-3 mt-2 lg:hidden justify-center">
+                {socialLinks?.map((social, idx) => (
+                  <a
+                    key={idx}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xl"
+                    style={{ color: social.color }}
+                  >
+                    <social.icon />
+                  </a>
+                ))}
               </div>
             </div>
           </div>

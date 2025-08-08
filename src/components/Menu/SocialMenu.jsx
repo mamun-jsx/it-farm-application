@@ -1,10 +1,21 @@
-import { useState } from "react"
-import { Share2, Facebook, MessageCircle, Twitter, Code, Linkedin, Instagram, Github, Youtube, X } from "lucide-react"
+import { useState } from "react";
+import {
+  Share2,
+  Facebook,
+  MessageCircle,
+  Twitter,
+  Code,
+  Linkedin,
+  Instagram,
+  Github,
+  Youtube,
+  X,
+} from "lucide-react";
 
-const socialLinks = [
+export const socialLinks = [
   {
     icon: Facebook,
-    href: "https://www.facebook.com/imaryanrajsingh/",
+    href: "https://web.facebook.com/zakeritsolutions",
     color: "#1877f2",
     index: 0,
   },
@@ -16,61 +27,67 @@ const socialLinks = [
   },
   {
     icon: Twitter,
-    href: "#",
+    href: "https://x.com/zakeritsolution",
     color: "#1da1f2",
     index: 2,
   },
   {
     icon: Code,
-    href: "https://codepen.io/uqjvesnj-the-lessful",
+    href: "/contact-us",
     color: "#FF5733",
     index: 3,
   },
   {
     icon: Linkedin,
-    href: "https://www.linkedin.com/in/aryan-singh-5603a7234/",
+    href: "https://www.linkedin.com/in/zaker-it-solutions?fbclid=IwY2xjawMCB8FleHRuA2FlbQIxMABicmlkETBKc2ZBNExVWTF2OFVxa1M3AR6YsKf8NMj9ErHzEn5oTYJXKehBJRF4hDYh209YCrhpp_ji4jcSSzQ9c-_ovg_aem_LwsxsGWSomj7zOY_jE5Jig",
     color: "#0a66c2",
     index: 4,
   },
   {
     icon: Instagram,
-    href: "https://www.instagram.com/imaryanrajsingh/",
+    href: "https://www.instagram.com/zakeritsolutions/?fbclid=IwY2xjawMB8btleHRuA2FlbQIxMQBicmlkETBKc2ZBNExVWTF2OFVxa1M3AR54UsyBSLayj-YuV8CeLn7nLG_1yM31H4FbmRxk841gkBX1eW590BfcLicAvw_aem_603O1lM5bzjXwCbrOR7rQQ",
     color: "#c32aa3",
     index: 5,
   },
   {
     icon: Github,
-    href: "https://github.com/aryansinrajput",
+    href: "https://github.com/ZAKER-IT-SOLUTIONS",
     color: "#1b1e21",
     index: 6,
   },
   {
     icon: Youtube,
-    href: "https://www.youtube.com/@tseriesmusic29/featured",
+    href: "https://www.youtube.com/@zakeritsolutions",
     color: "#ff0000",
     index: 7,
   },
-]
+];
 
 export default function CircularSocialMenu() {
-  const [isActive, setIsActive] = useState(false)
+  const [isActive, setIsActive] = useState(false);
 
   const toggleMenu = () => {
-    setIsActive(!isActive)
-  }
+    setIsActive(!isActive);
+  };
 
   return (
-    <div className={`menu relative w-[280px] h-[280px] flex items-center justify-center ${isActive ? "active" : ""}`}>
+    <div
+      className={`menu relative w-[280px] h-[280px] flex items-center justify-center ${
+        isActive ? "active" : ""
+      }`}
+    >
       {/* Toggle Button */}
       <div
-        className="toggle relative h-[50px] w-[50px] bg-primary rounded-full shadow-md flex items-center justify-center text-white text-2xl cursor-pointer transition-all duration-[1250ms] z-[5] hover:shadow-lg"
+        className="ButtonCustom mt-[80px] toggle  relative h-[50px] w-[50px] bg-primary rounded-full shadow-md flex items-center justify-center text-white text-2xl cursor-pointer transition-all duration-[1250ms] z-[5] hover:shadow-lg"
         onClick={toggleMenu}
       >
         <div className="relative w-6 h-6">
           {/* Share Icon */}
           <div
             className={`absolute inset-0 flex items-center justify-center transition-all duration-500 ${
-              isActive ? "opacity-0 rotate-180 scale-75" : "opacity-100 rotate-0 scale-100"
+              isActive
+                ? "opacity-0 rotate-180 scale-75"
+                : "opacity-100 rotate-0 scale-100"
             }`}
           >
             <Share2 size={18} />
@@ -79,7 +96,9 @@ export default function CircularSocialMenu() {
           {/* Cross Icon */}
           <div
             className={`absolute inset-0 flex items-center justify-center transition-all duration-500 ${
-              isActive ? "opacity-100 rotate-0 scale-100" : "opacity-0 rotate-180 scale-75"
+              isActive
+                ? "opacity-100 rotate-0 scale-100"
+                : "opacity-0 rotate-180 scale-75"
             }`}
           >
             <X size={18} />
@@ -89,20 +108,18 @@ export default function CircularSocialMenu() {
 
       {/* Social Icons */}
       {socialLinks.map((social, index) => {
-        const Icon = social.icon
+        const Icon = social.icon;
         return (
           <li
             key={index}
             className="social-item absolute left-0 list-none transition-all duration-500"
-            style={
-              {
-                "--i": social.index,
-                "--clr": social.color,
-                transform: `rotate(calc(360deg / 8 * ${social.index}))`,
-                transformOrigin: "140px",
-                transitionDelay: `calc(0.05s * ${social.index})`,
-              }
-            }
+            style={{
+              "--i": social.index,
+              "--clr": social.color,
+              transform: `rotate(calc(360deg / 8 * ${social.index}))`,
+              transformOrigin: "140px",
+              transitionDelay: `calc(0.05s * ${social.index})`,
+            }}
           >
             <a
               href={social.href}
@@ -117,7 +134,7 @@ export default function CircularSocialMenu() {
               <Icon size={28} />
             </a>
           </li>
-        )
+        );
       })}
 
       <style>{`
@@ -148,5 +165,5 @@ export default function CircularSocialMenu() {
         }
       `}</style>
     </div>
-  )
+  );
 }
