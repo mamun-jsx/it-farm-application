@@ -10,7 +10,7 @@ export const socialLinks = [
   },
   {
     icon: MessageCircle,
-    href: "https://wa.me/8801540122046",
+    href: "https://wa.me/8801540194688",
     color: "#25d366",
     index: 1,
   },

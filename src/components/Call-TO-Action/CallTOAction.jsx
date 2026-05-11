@@ -24,10 +24,10 @@ const CallTOAction = () => {
           </Link>{" "}
           <button className="text-2xl">OR</button>
           <button
-            onClick={() => (window.location.href = "tel:+8801540122046")}
+            onClick={() => (window.location.href = "tel:+8801540194688")}
             className="px-5 rounded border-1 py-3 font-bold hover:cursor-pointer"
           >
-            Call : +8801540122046
+            Call : +8801540194688
           </button>
         </div>
       </div>

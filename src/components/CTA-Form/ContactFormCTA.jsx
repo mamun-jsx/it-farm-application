@@ -5,7 +5,6 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { X } from "lucide-react";
 import { assets } from "../../assets/assets";
-import axiosInstance from "../../AxiosApi/axiosInstance";
 import { toast } from "sonner";
 import { Link } from "react-router-dom";
 
@@ -24,15 +23,13 @@ export default function ContactFormCTA() {
   };
 
   const onSubmit = (data) => {
-    axiosInstance.post("/api/send-short-data", data).then((res) => {
-      
-      toast.success("Form submitted successfully!", {
-        position: "top-right",
-        style: {
-          background: "#07612F",
-          color: "white",
-        },
-      });
+    console.log("Short form data submitted:", data);
+    toast.success("Form submitted successfully!", {
+      position: "top-right",
+      style: {
+        background: "#07612F",
+        color: "white",
+      },
     });
     setIsFormOpen(false);
     reset(); // Reset form after submission
@@ -170,10 +167,10 @@ export default function ContactFormCTA() {
               <p className="text-sm text-gray-600">
                 Call Or WhatsApp {` `}
                 <Link
-                  to="https://wa.me/8801540122046"
+                  to="https://wa.me/8801540194688"
                   className="text-primary underline font-semibold"
                 >
-                  (+880) 1540122046
+                  (+880) 1540194688
                 </Link>
               </p>
               <p className="text-xs text-gray-500">

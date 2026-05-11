@@ -71,7 +71,7 @@ export default function FromSidebar() {
               <p>Badda Dhaka-1212</p>
               <p className='mt-2'>
 
-                <a href='tel:+8801540122046'>(+880) 1540122046</a>
+                <a href='tel:+8801540194688'>(+880) 1540194688</a>
               </p>
             </div>
           </div>
@@ -87,7 +87,7 @@ export default function FromSidebar() {
           <h4 className="font-bold mb-2 mt-4">Main Phone:</h4>
           <div className="flex items-start text-green-100">
             <Phone className="w-4 h-4 mr-2 mt-0.5 flex-shrink-0" />
-            <a href='tel:+8801540122046'>(+880) 1540122046</a>
+            <a href='tel:+8801540194688'>(+880) 1540194688</a>
           </div>
         </div>
       </div>
