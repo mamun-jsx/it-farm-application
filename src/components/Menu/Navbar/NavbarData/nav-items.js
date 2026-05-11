@@ -317,7 +317,6 @@ export const navItems = [
     //   ],
     // },
   },
-  { name: "BLOG", href: "/all-blogs" },
   {
     name: "CONTACT",
     href: "/contact-us",

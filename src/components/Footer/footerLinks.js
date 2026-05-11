@@ -151,10 +151,6 @@ export const footerItem = [
         href: "/contact-us",
       },
       {
-        name: "Blogs",
-        href: "/all-blogs",
-      },
-      {
         name: "Privacy Policy",
         href: "/privacy-and-policy",
       },

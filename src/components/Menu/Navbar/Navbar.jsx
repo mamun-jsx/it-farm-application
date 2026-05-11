@@ -53,13 +53,14 @@ export default function Navbar() {
           {/* Right Side - Phone */}
           <div className="hidden md:flex items-center space-x-4">
             <Link
-              to="tel:+8801540122046"
+              to="tel:+8801540194688"
               className="flex items-center text-green-700 hover:text-black transition-colors duration-200"
             >
               <Phone className="h-4 w-4 mr-2" />
               <span className="font-medium hidden lg:block">
-                +880 1540-122046
+                +8801540194688
               </span>
+              
             </Link>
           </div>
 

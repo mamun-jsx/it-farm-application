@@ -33,12 +33,6 @@ export const socialLinks = [
     index: 5,
   },
   {
-    icon: Github,
-    href: "https://github.com/ZAKER-IT-SOLUTIONS",
-    color: "#1b1e21",
-    index: 6,
-  },
-  {
     icon: Youtube,
     href: "https://www.youtube.com/@zakeritsolutions",
     color: "#ff0000",

@@ -16,7 +16,6 @@ import {
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import { Textarea } from "../ui/textarea";
 import { InputContext } from "../../appContext/InputContext";
-import axiosInstance from "../../AxiosApi/axiosInstance";
 import { Link } from "react-router-dom";
 
 const formSchema = z.object({
@@ -89,24 +88,14 @@ export default function Form() {
   const selectedServices = watch("services") || [];
   // !form handler
   const onSubmit = (data) => {
-    axiosInstance
-      .post("/api/send-request", data) //send data to backend
-      .then((res) => {
-        toast.success("Form submitted successfully!", {
-          position: "top-right",
-          style: {
-            background: "#07612F",
-            color: "white",
-          },
-        });
-      })
-      .catch((err) => {
-        console.error("Form submission failed:", err);
-
-        toast.error("Failed to submit the form.", {
-          position: "top-right",
-        });
-      });
+    console.log("Form data submitted:", data);
+    toast.success("Form submitted successfully!", {
+      position: "top-right",
+      style: {
+        background: "#07612F",
+        color: "white",
+      },
+    });
   };
 
   const handleServiceChange = (serviceId, checked) => {

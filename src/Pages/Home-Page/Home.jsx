@@ -6,7 +6,6 @@ import CallTOAction from "../../components/Call-TO-Action/CallTOAction";
 
 import EmailCollect from "../../components/Call-TO-Action/EmailCollect";
 import ReviewSection from "../../components/About-Us/ReviewSection";
-import BlogSection from "../../components/BlogSection/BlogSection";
 import IndustriesWeServe from "../../components/Industries-We-Serve/IndustriesWeServe";
 import MarqueSection from "../../components/Marque-Section/MarqueSection";
 
@@ -34,7 +33,6 @@ const Home = () => {
         ]}
       />
       <CallTOAction />
-      <BlogSection />
       <EmailCollect />
     </section>
   );

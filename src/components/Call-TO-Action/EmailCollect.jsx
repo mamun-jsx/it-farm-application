@@ -3,7 +3,6 @@ import { Mail, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { toast } from "sonner";
-import axiosInstance from "../../AxiosApi/axiosInstance";
 import { assets } from "../../assets/assets";
 
 const EmailCollect = () => {
@@ -23,9 +22,8 @@ const EmailCollect = () => {
     setIsLoading(true);
 
     try {
-      const response = await axiosInstance.post("/api/send-email", { email });
+      // Mocking the API call
       console.log("Collected Email:", email);
-      console.log("Response:", response.data);
 
       toast.success("Email Sent!", {
         description: "Your email was successfully sent. Thank you!",
